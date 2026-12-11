@@ -1,0 +1,438 @@
+{
+  "id": 5,
+  "title": "Careers and Dreams",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "die",
+      "word": "Akademie",
+      "translation": "academy",
+      "plural": "die Akademien",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Anzeige",
+      "translation": "advertisement",
+      "plural": "die Anzeigen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Aufnahmeprüfung",
+      "translation": "entrance examination",
+      "plural": "die Aufnahmeprüfungen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Studienplatz",
+      "translation": "study place; university place",
+      "plural": "die Studienplätze",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Berufsausbildung",
+      "translation": "vocational training",
+      "plural": "die Berufsausbildungen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Schule",
+      "translation": "school",
+      "plural": "die Schulen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Lehrer",
+      "translation": "teacher",
+      "plural": "die Lehrer",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Popstar",
+      "translation": "pop star",
+      "plural": "die Popstars",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Sängerin",
+      "translation": "female singer",
+      "plural": "die Sängerinnen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Liedermacher",
+      "translation": "songwriter",
+      "plural": "die Liedermacher",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Gitarre",
+      "translation": "guitar",
+      "plural": "die Gitarren",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Muttersprache",
+      "translation": "mother tongue; native language",
+      "plural": "die Muttersprachen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Chance",
+      "translation": "chance; opportunity",
+      "plural": "die Chancen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Glück",
+      "translation": "luck; happiness",
+      "plural": null,
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Geld",
+      "translation": "money",
+      "plural": "die Gelder",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Buch",
+      "translation": "book",
+      "plural": "die Bücher",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Familie",
+      "translation": "family",
+      "plural": "die Familien",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Führerschein",
+      "translation": "driving licence",
+      "plural": "die Führerscheine",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Musikinstrument",
+      "translation": "musical instrument",
+      "plural": "die Musikinstrumente",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Fremdsprache",
+      "translation": "foreign language",
+      "plural": "die Fremdsprachen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": null,
+      "word": "singen",
+      "translation": "to sing",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "tanzen",
+      "translation": "to dance",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "komponieren",
+      "translation": "to compose music",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "werden",
+      "translation": "to become",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "verdienen",
+      "translation": "to earn",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "heiraten",
+      "translation": "to get married",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "reisen",
+      "translation": "to travel",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "abschließen",
+      "translation": "to complete; to finish",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "anmelden",
+      "translation": "to register",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "sich bewerben",
+      "translation": "to apply",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "bekommen",
+      "translation": "to get; to receive",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "wichtig",
+      "translation": "important",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "beruflich",
+      "translation": "professional; career-related",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "unbedingt",
+      "translation": "definitely; absolutely",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "vielleicht",
+      "translation": "maybe; perhaps",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "auf keinen Fall",
+      "translation": "under no circumstances",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": null,
+      "word": "im Ausland",
+      "translation": "abroad",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": "die",
+      "word": "Welt",
+      "translation": "the world",
+      "plural": "die Welten",
+      "part_of_speech": "noun"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Ich möchte Popstar werden.",
+      "translation": "I would like to become a pop star."
+    },
+    {
+      "expression": "Ich will Sängerin werden.",
+      "translation": "I want to become a singer."
+    },
+    {
+      "expression": "Ich will Liedermacher werden.",
+      "translation": "I want to become a songwriter."
+    },
+    {
+      "expression": "Ich möchte gern ins Fernsehen.",
+      "translation": "I would like to be on television."
+    },
+    {
+      "expression": "Ich möchte gern zum Theater.",
+      "translation": "I would like to work in theatre."
+    },
+    {
+      "expression": "Ich singe gern.",
+      "translation": "I like singing."
+    },
+    {
+      "expression": "Ich schreibe meine Lieder selbst.",
+      "translation": "I write my songs myself."
+    },
+    {
+      "expression": "Ich habe bessere Chancen.",
+      "translation": "I have better chances."
+    },
+    {
+      "expression": "Ich gehe mit meiner Gitarre.",
+      "translation": "I go with my guitar."
+    },
+    {
+      "expression": "Ich kann das auch ohne Schule machen.",
+      "translation": "I can do that without school, too."
+    },
+    {
+      "expression": "Für mich sind Singen und Tanzen besonders wichtig.",
+      "translation": "For me, singing and dancing are especially important."
+    },
+    {
+      "expression": "Was willst du werden?",
+      "translation": "What do you want to become?"
+    },
+    {
+      "expression": "Was willst du beruflich machen?",
+      "translation": "What do you want to do professionally?"
+    },
+    {
+      "expression": "Welche Pläne und Wünsche hast du?",
+      "translation": "What plans and wishes do you have?"
+    },
+    {
+      "expression": "Das will ich unbedingt noch machen.",
+      "translation": "I definitely still want to do that."
+    },
+    {
+      "expression": "Das will ich vielleicht noch machen.",
+      "translation": "I might still want to do that."
+    },
+    {
+      "expression": "Das will ich auf keinen Fall machen.",
+      "translation": "I definitely do not want to do that."
+    },
+    {
+      "expression": "Ich möchte bald richtig Geld verdienen.",
+      "translation": "I would like to earn proper money soon."
+    },
+    {
+      "expression": "Ich habe ein bisschen Angst.",
+      "translation": "I am a little afraid."
+    },
+    {
+      "expression": "Meine Starbrille bringt mir Glück.",
+      "translation": "My star glasses bring me luck."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "mit + Dativ",
+      "explanation": "The preposition mit always takes the dative case. It means 'with'.",
+      "examples": [
+        {
+          "german": "mit der Gitarre",
+          "translation": "with the guitar"
+        },
+        {
+          "german": "mit einer Gitarre",
+          "translation": "with a guitar"
+        },
+        {
+          "german": "mit meiner Gitarre",
+          "translation": "with my guitar"
+        },
+        {
+          "german": "mit ihrer Starbrille",
+          "translation": "with her star glasses"
+        }
+      ]
+    },
+    {
+      "title": "ohne + Akkusativ",
+      "explanation": "The preposition ohne always takes the accusative case. It means 'without'.",
+      "examples": [
+        {
+          "german": "ohne die Gitarre",
+          "translation": "without the guitar"
+        },
+        {
+          "german": "ohne eine Gitarre",
+          "translation": "without a guitar"
+        },
+        {
+          "german": "ohne meine Schule",
+          "translation": "without my school"
+        },
+        {
+          "german": "ohne Angst",
+          "translation": "without fear"
+        }
+      ]
+    },
+    {
+      "title": "Modalverb wollen",
+      "explanation": "Wollen expresses a desire, intention or plan. The conjugated verb is in second position, and the main verb stays in the infinitive at the end of the sentence.",
+      "conjugation": {
+        "ich": "will",
+        "du": "willst",
+        "er/sie/es": "will",
+        "wir": "wollen",
+        "ihr": "wollt",
+        "sie/Sie": "wollen"
+      },
+      "examples": [
+        {
+          "german": "Ich will Liedermacher werden.",
+          "translation": "I want to become a songwriter."
+        },
+        {
+          "german": "Cherry will Sängerin werden.",
+          "translation": "Cherry wants to become a singer."
+        },
+        {
+          "german": "Was wollen Sie werden?",
+          "translation": "What do you want to become?"
+        }
+      ]
+    },
+    {
+      "title": "Verb werden",
+      "explanation": "Werden means 'to become'. It is also used with professions and ambitions. Its conjugated form is followed by the profession or description.",
+      "conjugation": {
+        "ich": "werde",
+        "du": "wirst",
+        "er/sie/es": "wird",
+        "wir": "werden",
+        "ihr": "werdet",
+        "sie/Sie": "werden"
+      },
+      "examples": [
+        {
+          "german": "Ich werde Sängerin.",
+          "translation": "I will become a singer."
+        },
+        {
+          "german": "Er wird Schauspieler.",
+          "translation": "He will become an actor."
+        }
+      ]
+    }
+  ]
+}

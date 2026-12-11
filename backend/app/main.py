@@ -9,7 +9,7 @@ app = FastAPI(
 )
 
 
-app.include_router(lectures.router, prefix="/lectures", tags=["lectures"])
+app.include_router(lectures.router, prefix="/lessons", tags=["lessons"])
 
 @app.get("/")
 def root():

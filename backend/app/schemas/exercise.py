@@ -16,6 +16,7 @@ class ExerciseType(str, Enum):
     READING_COMPREHENSION = "reading_comprehension"
     SENTENCE_CONSTRUCTION = "sentence_construction"
     FREE_WRITING = "free_writing"
+    ROUTINE_ORDERING = "routine_ordering"
 
 
 class MultipleChoiceItem(BaseModel):
@@ -120,6 +121,34 @@ class FreeWritingExercise(BaseModel):
     )
 
 
+class RoutineTask(BaseModel):
+    id: str
+    text: str
+
+
+class RoutineOrderingItem(BaseModel):
+    routine: Literal["morning", "night"]
+    tasks: list[RoutineTask] = Field(min_length=2)
+    correct_order: list[str] = Field(min_length=2)
+
+    @model_validator(mode="after")
+    def correct_order_matches_tasks(self):
+        task_ids = [task.id for task in self.tasks]
+        if len(set(task_ids)) != len(task_ids):
+            raise ValueError("Routine task IDs must be unique")
+        if len(self.correct_order) != len(task_ids) or set(self.correct_order) != set(task_ids):
+            raise ValueError("correct_order must list each task ID exactly once")
+        return self
+
+
+class RoutineOrderingExercise(BaseModel):
+    type: Literal["routine_ordering"]
+    instructions: str
+    items: list[RoutineOrderingItem] = Field(
+        min_length=ITEMS_PER_EXERCISE, max_length=ITEMS_PER_EXERCISE
+    )
+
+
 ExerciseBlock = Annotated[
     MultipleChoiceExercise
     | TrueFalseExercise
@@ -128,7 +157,8 @@ ExerciseBlock = Annotated[
     | WordOrderingExercise
     | ReadingComprehensionExercise
     | SentenceConstructionExercise
-    | FreeWritingExercise,
+    | FreeWritingExercise
+    | RoutineOrderingExercise,
     Field(discriminator="type"),
 ]
 

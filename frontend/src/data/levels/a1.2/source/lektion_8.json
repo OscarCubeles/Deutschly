@@ -1,0 +1,571 @@
+{
+  "id": 8,
+  "title": "Household Chores",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Haushalt",
+      "translation": "household",
+      "plural": "die Haushalte",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Wohngemeinschaft (WG)",
+      "translation": "shared apartment",
+      "plural": "die Wohngemeinschaften (WG)",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Mitbewohner",
+      "translation": "flatmate",
+      "plural": "die Mitbewohner",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Wohnung",
+      "translation": "apartment",
+      "plural": "die Wohnungen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Zimmer",
+      "translation": "room",
+      "plural": "die Zimmer",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Bad",
+      "translation": "bathroom",
+      "plural": "die Bäder",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Küche",
+      "translation": "kitchen",
+      "plural": "die Küchen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Bett",
+      "translation": "bed",
+      "plural": "die Betten",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Tisch",
+      "translation": "table",
+      "plural": "die Tische",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Fenster",
+      "translation": "window",
+      "plural": "die Fenster",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Boden",
+      "translation": "floor",
+      "plural": "die Böden",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Abfall",
+      "translation": "waste, rubbish",
+      "plural": "die Abfälle",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Müll",
+      "translation": "rubbish, garbage",
+      "plural": null,
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Geschirr",
+      "translation": "dishes",
+      "plural": null,
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Spülmaschine",
+      "translation": "dishwasher",
+      "plural": "die Spülmaschinen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Wäsche",
+      "translation": "laundry",
+      "plural": null,
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Unordnung",
+      "translation": "mess, disorder",
+      "plural": "die Unordnungen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Dreck",
+      "translation": "dirt",
+      "plural": null,
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Aufforderung",
+      "translation": "request, instruction",
+      "plural": "die Aufforderungen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Tagebucheintrag",
+      "translation": "diary entry",
+      "plural": "die Tagebucheinträge",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": null,
+      "word": "aufräumen",
+      "translation": "to tidy up",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "das Bett machen",
+      "translation": "to make the bed",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "den Tisch decken",
+      "translation": "to set the table",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "das Geschirr spülen",
+      "translation": "to wash the dishes",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "abwaschen",
+      "translation": "to wash up",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "abtrocknen",
+      "translation": "to dry (dishes)",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "die Spülmaschine ausräumen",
+      "translation": "to empty the dishwasher",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "den Müll rausbringen",
+      "translation": "to take out the rubbish",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "Wäsche waschen",
+      "translation": "to do the laundry",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "Wäsche aufhängen",
+      "translation": "to hang up the laundry",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "das Bad putzen",
+      "translation": "to clean the bathroom",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "die Fenster putzen",
+      "translation": "to clean the windows",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "den Boden wischen",
+      "translation": "to mop the floor",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "schlafen",
+      "translation": "to sleep",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "vergessen",
+      "translation": "to forget",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "rausbringen",
+      "translation": "to take out",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "ausräumen",
+      "translation": "to empty, clear out",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "aufhängen",
+      "translation": "to hang up",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "putzen",
+      "translation": "to clean",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "ordentlich",
+      "translation": "tidy, neat",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "gründlich",
+      "translation": "thoroughly",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "freiwillig",
+      "translation": "voluntarily",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "faul",
+      "translation": "lazy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "nerven",
+      "translation": "to annoy, get on someone's nerves",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "kochen",
+      "translation": "to cook",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "abholen",
+      "translation": "to pick someone up",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "ankommen",
+      "translation": "to arrive",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "zurückrufen",
+      "translation": "to call back",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "einladen",
+      "translation": "to invite",
+      "part_of_speech": "verb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Komm sofort runter!",
+      "translation": "Come downstairs immediately!"
+    },
+    {
+      "expression": "Deck den Tisch!",
+      "translation": "Set the table!"
+    },
+    {
+      "expression": "Schlaf nicht so lange!",
+      "translation": "Don't sleep for so long!"
+    },
+    {
+      "expression": "Vergiss deine Hausaufgaben nicht!",
+      "translation": "Don't forget your homework!"
+    },
+    {
+      "expression": "Bring den Müll raus!",
+      "translation": "Take out the rubbish!"
+    },
+    {
+      "expression": "Räum die Spülmaschine aus!",
+      "translation": "Empty the dishwasher!"
+    },
+    {
+      "expression": "Mach dein Bett!",
+      "translation": "Make your bed!"
+    },
+    {
+      "expression": "Seid nicht so faul!",
+      "translation": "Don't be so lazy!"
+    },
+    {
+      "expression": "Schlaft nicht so lange!",
+      "translation": "Don't sleep for so long!"
+    },
+    {
+      "expression": "Deckt den Tisch!",
+      "translation": "Set the table!"
+    },
+    {
+      "expression": "Spül bitte das Geschirr!",
+      "translation": "Please wash the dishes!"
+    },
+    {
+      "expression": "Deckt bitte den Tisch!",
+      "translation": "Please set the table!"
+    },
+    {
+      "expression": "Sei doch so lieb und ...",
+      "translation": "Please be so kind and ..."
+    },
+    {
+      "expression": "Ruf ihn doch bitte zurück!",
+      "translation": "Please call him back!"
+    },
+    {
+      "expression": "Holst du mich bitte ab?",
+      "translation": "Could you please pick me up?"
+    },
+    {
+      "expression": "Die Wohnung sieht ja toll aus!",
+      "translation": "The apartment looks great!"
+    },
+    {
+      "expression": "Ich bin sehr ordentlich.",
+      "translation": "I am very tidy."
+    },
+    {
+      "expression": "Ich hasse Unordnung und Dreck.",
+      "translation": "I hate mess and dirt."
+    },
+    {
+      "expression": "Ich koche wahnsinnig gern.",
+      "translation": "I really love cooking."
+    },
+    {
+      "expression": "Ich freue mich schon auf deine Antwort.",
+      "translation": "I'm already looking forward to your reply."
+    },
+    {
+      "expression": "Was machen Sie gern im Haushalt?",
+      "translation": "What do you like doing around the house?"
+    },
+    {
+      "expression": "Ich kann sehr gut ...",
+      "translation": "I am very good at ..."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Imperative (du)",
+      "explanation": "The imperative is used to give instructions, commands or requests to one person informally. It is generally formed from the verb stem. The pronoun du is omitted.",
+      "examples": [
+        {
+          "infinitive": "decken",
+          "imperative": "Deck den Tisch!",
+          "translation": "Set the table!"
+        },
+        {
+          "infinitive": "schlafen",
+          "imperative": "Schlaf nicht so lange!",
+          "translation": "Don't sleep for so long!"
+        },
+        {
+          "infinitive": "vergessen",
+          "imperative": "Vergiss deine Hausaufgaben nicht!",
+          "translation": "Don't forget your homework!"
+        },
+        {
+          "infinitive": "ausräumen",
+          "imperative": "Räum die Spülmaschine aus!",
+          "translation": "Empty the dishwasher!"
+        },
+        {
+          "infinitive": "sein",
+          "imperative": "Sei so lieb!",
+          "translation": "Be so kind!"
+        },
+        {
+          "infinitive": "haben",
+          "imperative": "Hab Geduld!",
+          "translation": "Be patient!"
+        }
+      ]
+    },
+    {
+      "title": "Imperative (ihr)",
+      "explanation": "The imperative for ihr uses the same verb form as the present tense for ihr, but the pronoun ihr is omitted.",
+      "examples": [
+        {
+          "infinitive": "decken",
+          "imperative": "Deckt den Tisch!",
+          "translation": "Set the table!"
+        },
+        {
+          "infinitive": "schlafen",
+          "imperative": "Schlaft nicht so lange!",
+          "translation": "Don't sleep for so long!"
+        },
+        {
+          "infinitive": "vergessen",
+          "imperative": "Vergesst das nicht!",
+          "translation": "Don't forget that!"
+        },
+        {
+          "infinitive": "ausräumen",
+          "imperative": "Räumt die Spülmaschine aus!",
+          "translation": "Empty the dishwasher!"
+        },
+        {
+          "infinitive": "sein",
+          "imperative": "Seid nicht so faul!",
+          "translation": "Don't be so lazy!"
+        },
+        {
+          "infinitive": "haben",
+          "imperative": "Habt Geduld!",
+          "translation": "Be patient!"
+        }
+      ]
+    },
+    {
+      "title": "Imperative with separable verbs",
+      "explanation": "With separable verbs, the prefix goes to the end of the imperative sentence.",
+      "examples": [
+        {
+          "infinitive": "aufräumen",
+          "imperative": "Räum dein Zimmer auf!",
+          "translation": "Tidy your room!"
+        },
+        {
+          "infinitive": "ausräumen",
+          "imperative": "Räum die Spülmaschine aus!",
+          "translation": "Empty the dishwasher!"
+        },
+        {
+          "infinitive": "rausbringen",
+          "imperative": "Bring den Müll raus!",
+          "translation": "Take out the rubbish!"
+        }
+      ]
+    },
+    {
+      "title": "Personal pronouns in the accusative",
+      "explanation": "The accusative is used for the direct object of a sentence. Personal pronouns change depending on whether they are used as the subject (nominative) or direct object (accusative).",
+      "table": [
+        {
+          "nominative": "ich",
+          "accusative": "mich",
+          "translation": "I / me"
+        },
+        {
+          "nominative": "du",
+          "accusative": "dich",
+          "translation": "you / you"
+        },
+        {
+          "nominative": "er",
+          "accusative": "ihn",
+          "translation": "he / him"
+        },
+        {
+          "nominative": "es",
+          "accusative": "es",
+          "translation": "it / it"
+        },
+        {
+          "nominative": "sie",
+          "accusative": "sie",
+          "translation": "she / her"
+        },
+        {
+          "nominative": "wir",
+          "accusative": "uns",
+          "translation": "we / us"
+        },
+        {
+          "nominative": "ihr",
+          "accusative": "euch",
+          "translation": "you (plural) / you"
+        },
+        {
+          "nominative": "sie",
+          "accusative": "sie",
+          "translation": "they / them"
+        },
+        {
+          "nominative": "Sie",
+          "accusative": "Sie",
+          "translation": "you (formal) / you"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Ich komme um 10 Uhr an. Holst du mich bitte ab?",
+          "translation": "I arrive at 10 o'clock. Can you please pick me up?"
+        },
+        {
+          "german": "Ruf ihn doch bitte zurück!",
+          "translation": "Please call him back!"
+        },
+        {
+          "german": "Kannst du sie heute Abend bitte zumachen?",
+          "translation": "Can you please close it tonight?"
+        }
+      ]
+    }
+  ]
+}

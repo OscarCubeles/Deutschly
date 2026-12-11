@@ -1,0 +1,538 @@
+{
+  "id": 7,
+  "title": "Describing People",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Bauch",
+      "translation": "belly; stomach",
+      "plural": "die Bäuche",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Bart",
+      "translation": "beard",
+      "plural": "die Bärte",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Brille",
+      "translation": "glasses",
+      "plural": "die Brillen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Haar",
+      "translation": "hair",
+      "plural": "die Haare",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Haare",
+      "translation": "hair",
+      "plural": "die Haare",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Party",
+      "translation": "party",
+      "plural": "die Partys",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Kontakt",
+      "translation": "contact",
+      "plural": "die Kontakte",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Baby",
+      "translation": "baby",
+      "plural": "die Babys",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Diskothek",
+      "translation": "nightclub; discotheque",
+      "plural": "die Diskotheken",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Nachbar",
+      "translation": "neighbour",
+      "plural": "die Nachbarn",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Lüge",
+      "translation": "lie",
+      "plural": "die Lügen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Geschichte",
+      "translation": "story",
+      "plural": "die Geschichten",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Beruf",
+      "translation": "profession; occupation",
+      "plural": "die Berufe",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Familie",
+      "translation": "family",
+      "plural": "die Familien",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Hobby",
+      "translation": "hobby",
+      "plural": "die Hobbys",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Aussehen",
+      "translation": "appearance",
+      "plural": null,
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Charakter",
+      "translation": "character; personality",
+      "plural": "die Charaktere",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": null,
+      "word": "dick",
+      "translation": "fat; overweight",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "schlank",
+      "translation": "slim",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "dünn",
+      "translation": "thin",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "hübsch",
+      "translation": "pretty",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "blond",
+      "translation": "blond",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "nett",
+      "translation": "nice",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "sympathisch",
+      "translation": "likeable; friendly",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "unsympathisch",
+      "translation": "unlikeable",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "freundlich",
+      "translation": "friendly",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "unfreundlich",
+      "translation": "unfriendly",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "fröhlich",
+      "translation": "cheerful",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "glücklich",
+      "translation": "happy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "unglücklich",
+      "translation": "unhappy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "traurig",
+      "translation": "sad",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "interessant",
+      "translation": "interesting",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "uninteressant",
+      "translation": "uninteresting",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "langweilig",
+      "translation": "boring",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "komisch",
+      "translation": "strange; funny",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "seltsam",
+      "translation": "strange; unusual",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "erstaunt",
+      "translation": "surprised",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "früher",
+      "translation": "formerly; in the past",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "heute",
+      "translation": "today; nowadays",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "erkennen",
+      "translation": "to recognise",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "bekommen",
+      "translation": "to get; to receive",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gefallen",
+      "translation": "to like; to appeal to",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "vergessen",
+      "translation": "to forget",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "entschuldigen",
+      "translation": "to apologise",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "sich beschweren",
+      "translation": "to complain",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gehören",
+      "translation": "to belong to",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "aussehen",
+      "translation": "to look; to appear",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "zusammen sein",
+      "translation": "to be together; to be a couple",
+      "part_of_speech": "verb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Er sieht sympathisch aus.",
+      "translation": "He looks likeable."
+    },
+    {
+      "expression": "Sie sieht nett aus.",
+      "translation": "She looks nice."
+    },
+    {
+      "expression": "Er ist ein bisschen dick.",
+      "translation": "He is a little overweight."
+    },
+    {
+      "expression": "Sie ist schlank.",
+      "translation": "She is slim."
+    },
+    {
+      "expression": "Er hat blonde Haare.",
+      "translation": "He has blond hair."
+    },
+    {
+      "expression": "Sie hat kurze Haare.",
+      "translation": "She has short hair."
+    },
+    {
+      "expression": "Er hat einen Bart.",
+      "translation": "He has a beard."
+    },
+    {
+      "expression": "Er hat keine Brille.",
+      "translation": "He does not wear glasses."
+    },
+    {
+      "expression": "Wie war er früher?",
+      "translation": "What was he like in the past?"
+    },
+    {
+      "expression": "Früher hatte er lange Haare.",
+      "translation": "He used to have long hair."
+    },
+    {
+      "expression": "Früher war sie Sekretärin.",
+      "translation": "She used to be a secretary."
+    },
+    {
+      "expression": "Heute ist sie Yoga-Lehrerin.",
+      "translation": "Today she is a yoga teacher."
+    },
+    {
+      "expression": "Vor acht Jahren ...",
+      "translation": "Eight years ago ..."
+    },
+    {
+      "expression": "Er hat sich tausendmal entschuldigt.",
+      "translation": "He apologised a thousand times."
+    },
+    {
+      "expression": "Sie will nicht mehr mit ihm zusammen sein.",
+      "translation": "She does not want to be with him anymore."
+    },
+    {
+      "expression": "Ach komm!",
+      "translation": "Oh, come on!"
+    },
+    {
+      "expression": "Ach, du liebe Zeit!",
+      "translation": "Oh, my goodness!"
+    },
+    {
+      "expression": "Ach was!",
+      "translation": "No way!; Nonsense!"
+    },
+    {
+      "expression": "Echt?",
+      "translation": "Really?"
+    },
+    {
+      "expression": "Wahnsinn!",
+      "translation": "Amazing!; Unbelievable!"
+    },
+    {
+      "expression": "Was sagst du da?",
+      "translation": "What are you saying?"
+    },
+    {
+      "expression": "Wann war das denn?",
+      "translation": "When was that?"
+    },
+    {
+      "expression": "Er ist es wirklich.",
+      "translation": "It really is him."
+    },
+    {
+      "expression": "Ich glaube, das ist ...",
+      "translation": "I think that is ..."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Präteritum: sein",
+      "explanation": "The simple past of sein is used to talk about states, situations and characteristics in the past.",
+      "conjugation": {
+        "ich": "war",
+        "du": "warst",
+        "er/sie/es": "war",
+        "wir": "waren",
+        "ihr": "wart",
+        "sie/Sie": "waren"
+      },
+      "examples": [
+        {
+          "german": "Früher war sie Sekretärin.",
+          "translation": "She used to be a secretary."
+        },
+        {
+          "german": "Er war ein bisschen dick.",
+          "translation": "He was a little overweight."
+        },
+        {
+          "german": "Wir waren zusammen im Schwimmbad.",
+          "translation": "We were together at the swimming pool."
+        }
+      ]
+    },
+    {
+      "title": "Präteritum: haben",
+      "explanation": "The simple past of haben is used to describe what someone had in the past.",
+      "conjugation": {
+        "ich": "hatte",
+        "du": "hattest",
+        "er/sie/es": "hatte",
+        "wir": "hatten",
+        "ihr": "hattet",
+        "sie/Sie": "hatten"
+      },
+      "examples": [
+        {
+          "german": "Er hatte einen Bart.",
+          "translation": "He had a beard."
+        },
+        {
+          "german": "Walter hatte keine Brille.",
+          "translation": "Walter did not have glasses."
+        },
+        {
+          "german": "Sie hatte lange Haare.",
+          "translation": "She had long hair."
+        }
+      ]
+    },
+    {
+      "title": "Perfekt: nicht trennbare Verben",
+      "explanation": "Inseparable verbs form the past participle without ge-. The usual structure is haben + past participle. Common inseparable prefixes include be-, emp-, ent-, er-, ge-, miss-, ver- and zer-.",
+      "examples": [
+        {
+          "infinitive": "erkennen",
+          "present": "er erkennt",
+          "perfect": "er hat erkannt",
+          "translation": "to recognise"
+        },
+        {
+          "infinitive": "bekommen",
+          "present": "er bekommt",
+          "perfect": "er hat bekommen",
+          "translation": "to receive"
+        },
+        {
+          "infinitive": "gefallen",
+          "present": "es gefällt",
+          "perfect": "es hat gefallen",
+          "translation": "to appeal to; to be liked"
+        },
+        {
+          "infinitive": "vergessen",
+          "present": "er vergisst",
+          "perfect": "er hat vergessen",
+          "translation": "to forget"
+        },
+        {
+          "infinitive": "entschuldigen",
+          "present": "er entschuldigt",
+          "perfect": "er hat entschuldigt",
+          "translation": "to apologise"
+        },
+        {
+          "infinitive": "gehören",
+          "present": "es gehört",
+          "perfect": "es hat gehört",
+          "translation": "to belong to"
+        },
+        {
+          "infinitive": "sich beschweren",
+          "present": "er beschwert sich",
+          "perfect": "er hat sich beschwert",
+          "translation": "to complain"
+        }
+      ]
+    },
+    {
+      "title": "Wortbildung: Adjektive mit un-",
+      "explanation": "The prefix un- can be added to some adjectives to create their opposite or a negative meaning.",
+      "examples": [
+        {
+          "word": "sympathisch",
+          "opposite": "unsympathisch",
+          "translation": "likeable / unlikeable"
+        },
+        {
+          "word": "freundlich",
+          "opposite": "unfreundlich",
+          "translation": "friendly / unfriendly"
+        },
+        {
+          "word": "glücklich",
+          "opposite": "unglücklich",
+          "translation": "happy / unhappy"
+        },
+        {
+          "word": "interessant",
+          "opposite": "uninteressant",
+          "translation": "interesting / uninteresting"
+        }
+      ]
+    }
+  ]
+}

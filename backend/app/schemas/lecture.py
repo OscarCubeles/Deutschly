@@ -5,6 +5,9 @@ class VocabularyWord(BaseModel):
     word: str
     translation: str
     article: str | None = None
+    plural: str | None = None
+    part_of_speech: str | None = None
+    image: str | None = None
 
 
 class Expression(BaseModel):

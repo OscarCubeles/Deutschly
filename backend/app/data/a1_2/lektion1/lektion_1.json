@@ -1,0 +1,425 @@
+{
+  "id": 1,
+  "title": "Getting Around Town",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "die",
+      "word": "Ampel",
+      "translation": "traffic light",
+      "plural": "die Ampeln",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_ampel.png"
+    },
+    {
+      "article": "die",
+      "word": "Bank",
+      "translation": "bank (a bench or financial institution)",
+      "plural": "die Bänke / die Banken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_bank.png"
+    },
+    {
+      "article": "die",
+      "word": "Brücke",
+      "translation": "bridge",
+      "plural": "die Brücken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_bruecke.png"
+    },
+    {
+      "article": "der",
+      "word": "Dom",
+      "translation": "cathedral",
+      "plural": "die Dome",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_dom.png"
+    },
+    {
+      "article": "das",
+      "word": "Hotel",
+      "translation": "hotel",
+      "plural": "die Hotels",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/das_hotel.png"
+    },
+    {
+      "article": "die",
+      "word": "Mitte",
+      "translation": "middle; centre",
+      "plural": "die Mitten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_mitte.png"
+    },
+    {
+      "article": "die",
+      "word": "Stadtmitte",
+      "translation": "city centre",
+      "plural": "die Stadtmitten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_stadtmitte.png"
+    },
+    {
+      "article": "der",
+      "word": "Plan",
+      "translation": "map; plan",
+      "plural": "die Pläne",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_plan.png"
+    },
+    {
+      "article": "der",
+      "word": "Stadtplan",
+      "translation": "city map",
+      "plural": "die Stadtpläne",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_stadtplan.png"
+    },
+    {
+      "article": "die",
+      "word": "Polizei",
+      "translation": "police",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_polizei.png"
+    },
+    {
+      "article": "die",
+      "word": "Post",
+      "translation": "post office",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_post.png"
+    },
+    {
+      "article": "das",
+      "word": "Zentrum",
+      "translation": "centre",
+      "plural": "die Zentren",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "der",
+      "word": "Bahnhof",
+      "translation": "train station",
+      "plural": "die Bahnhöfe",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_bahnhof.png"
+    },
+    {
+      "article": "das",
+      "word": "Restaurant",
+      "translation": "restaurant",
+      "plural": "die Restaurants",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/das_restaurant.png"
+    },
+    {
+      "article": "das",
+      "word": "Café",
+      "translation": "café",
+      "plural": "die Cafés",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/das_cafe.png"
+    },
+    {
+      "article": "der",
+      "word": "Weg",
+      "translation": "way; route",
+      "plural": "die Wege",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_weg.png"
+    },
+    {
+      "article": "die",
+      "word": "Wegbeschreibung",
+      "translation": "directions",
+      "plural": "die Wegbeschreibungen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_wegbeschreibung.png"
+    },
+    {
+      "article": "der",
+      "word": "Kilometer",
+      "translation": "kilometre",
+      "plural": "die Kilometer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_kilometer.png"
+    },
+    {
+      "article": "der",
+      "word": "Meter",
+      "translation": "metre",
+      "plural": "die Meter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_meter.png"
+    },
+    {
+      "article": "die",
+      "word": "Nähe",
+      "translation": "proximity",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_naehe.png"
+    },
+    {
+      "word": "links / nach links",
+      "translation": "left / to the left",
+      "part_of_speech": "adverb"
+    },
+    {
+      "word": "rechts / nach rechts",
+      "translation": "right / to the right",
+      "part_of_speech": "adverb"
+    },
+    {
+      "word": "abbiegen",
+      "translation": "to turn",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "weiterfahren",
+      "translation": "to continue driving",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "wenden",
+      "translation": "to turn around",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "zurückfahren",
+      "translation": "to go back",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "zurückkehren",
+      "translation": "to return",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "beschreiben",
+      "translation": "to describe",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "fremd",
+      "translation": "unfamiliar; foreign",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": "die",
+      "word": "Frage",
+      "translation": "question",
+      "plural": "die Fragen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/die_frage.png"
+    },
+    {
+      "article": "der",
+      "word": "Moment",
+      "translation": "moment",
+      "plural": "die Momente",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion1/der_moment.png"
+    },
+    {
+      "word": "beide / die beiden",
+      "translation": "both / the two",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "word": "anmachen",
+      "translation": "to switch on",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "einschalten",
+      "translation": "to switch on",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "finden",
+      "translation": "to find",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "fragen",
+      "translation": "to ask",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "helfen",
+      "translation": "to help",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "stimmen",
+      "translation": "to be correct",
+      "part_of_speech": "verb"
+    },
+    {
+      "word": "holen",
+      "translation": "to fetch; get",
+      "part_of_speech": "verb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "in der Nähe",
+      "translation": "nearby"
+    },
+    {
+      "expression": "Entschuldigung!",
+      "translation": "Excuse me!"
+    },
+    {
+      "expression": "Entschuldigen Sie bitte.",
+      "translation": "Excuse me, please."
+    },
+    {
+      "expression": "Können Sie mir helfen?",
+      "translation": "Can you help me?"
+    },
+    {
+      "expression": "Kann ich Sie etwas fragen?",
+      "translation": "Can I ask you something?"
+    },
+    {
+      "expression": "Haben Sie einen Moment Zeit?",
+      "translation": "Do you have a moment?"
+    },
+    {
+      "expression": "Wo finde ich ...?",
+      "translation": "Where can I find ...?"
+    },
+    {
+      "expression": "Ich suche ...",
+      "translation": "I am looking for ..."
+    },
+    {
+      "expression": "Kennen Sie ...?",
+      "translation": "Do you know ...?"
+    },
+    {
+      "expression": "Danke schön!",
+      "translation": "Thank you!"
+    },
+    {
+      "expression": "Bitte, gern.",
+      "translation": "You're welcome."
+    },
+    {
+      "expression": "Kein Problem.",
+      "translation": "No problem."
+    },
+    {
+      "expression": "Tut mir leid.",
+      "translation": "I'm sorry."
+    },
+    {
+      "expression": "Schade.",
+      "translation": "That's a pity."
+    },
+    {
+      "expression": "Ach so.",
+      "translation": "I see."
+    },
+    {
+      "expression": "Sehr nett!",
+      "translation": "Very kind!"
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Local prepositions with dative (Wo? – Where?)",
+      "explanation": "Use these prepositions with the dative to say where something is: an, auf, hinter, in, neben, über, unter, vor, zwischen.",
+      "examples": [
+        {
+          "german": "Das Hotel ist neben dem Dom.",
+          "english": "The hotel is next to the cathedral."
+        },
+        {
+          "german": "Das Café ist in der Stadtmitte.",
+          "english": "The café is in the city centre."
+        }
+      ]
+    },
+    {
+      "title": "Dative articles",
+      "explanation": "In the dative, der and das become dem, die becomes der, and plural die becomes den. Dative plural nouns usually add -n where possible.",
+      "examples": [
+        {
+          "german": "der Bahnhof → dem Bahnhof",
+          "english": "the train station (nominative → dative)"
+        },
+        {
+          "german": "das Restaurant → dem Restaurant",
+          "english": "the restaurant (nominative → dative)"
+        },
+        {
+          "german": "die Ampel → der Ampel",
+          "english": "the traffic light (nominative → dative)"
+        },
+        {
+          "german": "die Cafés → den Cafés",
+          "english": "the cafés (nominative → dative)"
+        }
+      ]
+    },
+    {
+      "title": "Common contractions",
+      "explanation": "In common usage, in dem contracts to im and an dem contracts to am.",
+      "examples": [
+        {
+          "german": "in dem → im",
+          "english": "in the"
+        },
+        {
+          "german": "an dem → am",
+          "english": "at the; on the"
+        }
+      ]
+    },
+    {
+      "title": "The verb helfen",
+      "explanation": "Helfen is an irregular verb. The stem changes from e to i in the du and er/sie forms.",
+      "examples": [
+        {
+          "german": "ich helfe",
+          "english": "I help"
+        },
+        {
+          "german": "du hilfst",
+          "english": "you help"
+        },
+        {
+          "german": "er/sie hilft",
+          "english": "he/she helps"
+        }
+      ]
+    },
+    {
+      "title": "Imperative for giving directions",
+      "explanation": "Use the polite Sie imperative to give directions. The verb comes first, followed by Sie.",
+      "examples": [
+        {
+          "german": "Fahren Sie geradeaus!",
+          "english": "Go straight!"
+        },
+        {
+          "german": "Biegen Sie links ab!",
+          "english": "Turn left!"
+        },
+        {
+          "german": "Wenden Sie!",
+          "english": "Turn around!"
+        },
+        {
+          "german": "Gehen Sie zurück!",
+          "english": "Go back!"
+        }
+      ]
+    }
+  ]
+}
