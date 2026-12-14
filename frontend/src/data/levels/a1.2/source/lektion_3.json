@@ -8,182 +8,208 @@
       "word": "Stadtviertel",
       "translation": "city district / neighbourhood",
       "plural": "die Stadtviertel",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_stadtviertel.png"
     },
     {
       "article": "die",
       "word": "Altstadt",
       "translation": "old town",
       "plural": "die Altstädte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_altstadt.png"
     },
     {
       "article": "das",
       "word": "Geschäft",
       "translation": "shop",
       "plural": "die Geschäfte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_geschaeft.png"
     },
     {
       "article": "der",
       "word": "Laden",
       "translation": "shop / store",
       "plural": "die Läden",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_laden.png"
     },
     {
       "article": "die",
       "word": "Werkstatt",
       "translation": "workshop",
       "plural": "die Werkstätten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_werkstatt.png"
     },
     {
       "article": "die",
       "word": "Kneipe",
       "translation": "pub / bar",
       "plural": "die Kneipen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_kneipe.png"
     },
     {
       "article": "das",
       "word": "Restaurant",
       "translation": "restaurant",
       "plural": "die Restaurants",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_restaurant.png"
     },
     {
       "article": "der",
       "word": "Kindergarten",
       "translation": "kindergarten",
       "plural": "die Kindergärten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_kindergarten.png"
     },
     {
       "article": "die",
       "word": "Schule",
       "translation": "school",
       "plural": "die Schulen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_schule.png"
     },
     {
       "article": "der",
       "word": "Friseur",
       "translation": "hairdresser",
       "plural": "die Friseure",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_friseur.png"
     },
     {
       "article": "die",
       "word": "Post",
       "translation": "post office",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_post.png"
     },
     {
       "article": "die",
       "word": "Bibliothek",
       "translation": "library",
       "plural": "die Bibliotheken",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_bibliothek.png"
     },
     {
       "article": "die",
       "word": "Jugendherberge",
       "translation": "youth hostel",
       "plural": "die Jugendherbergen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_jugendherberge.png"
     },
     {
       "article": "das",
       "word": "Kino",
       "translation": "cinema",
       "plural": "die Kinos",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_kino.png"
     },
     {
       "article": "das",
       "word": "Theater",
       "translation": "theatre",
       "plural": "die Theater",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_theater.png"
     },
     {
       "article": "das",
       "word": "Reisebüro",
       "translation": "travel agency",
       "plural": "die Reisebüros",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_reisebuero.png"
     },
     {
       "article": "das",
       "word": "Museum",
       "translation": "museum",
       "plural": "die Museen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_museum.png"
     },
     {
       "article": "die",
       "word": "Landschaft",
       "translation": "landscape",
       "plural": "die Landschaften",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_landschaft.png"
     },
     {
       "article": "das",
       "word": "Meer",
       "translation": "sea",
       "plural": "die Meere",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_meer.png"
     },
     {
       "article": "der",
       "word": "Berg",
       "translation": "mountain",
       "plural": "die Berge",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_berg.png"
     },
     {
       "article": "der",
       "word": "Wald",
       "translation": "forest",
       "plural": "die Walde",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_wald.png"
     },
     {
       "article": "der",
       "word": "Baum",
       "translation": "tree",
       "plural": "die Bäume",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_baum.png"
     },
     {
       "article": "die",
       "word": "Leute",
       "translation": "people",
       "plural": "die Leute",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_leute.png"
     },
     {
       "article": "der",
       "word": "Arbeiter",
       "translation": "worker",
       "plural": "die Arbeiter",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_arbeiter.png"
     },
     {
       "article": "der",
       "word": "Student",
       "translation": "student",
       "plural": "die Studenten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_student.png"
     },
     {
       "article": "der",
       "word": "Stadtteil",
       "translation": "district / part of a city",
       "plural": "die Stadtteile",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_stadtteil.png"
     },
     {
       "article": null,

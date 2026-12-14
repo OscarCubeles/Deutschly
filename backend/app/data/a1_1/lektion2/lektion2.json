@@ -1,0 +1,257 @@
+{
+  "id": 2,
+  "title": "Ich bin Journalistin.",
+  "pages": "13–16",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Beruf",
+      "translation": "profession"
+    },
+    {
+      "article": "der",
+      "word": "Journalist",
+      "translation": "journalist (male)"
+    },
+    {
+      "article": "die",
+      "word": "Journalistin",
+      "translation": "journalist (female)"
+    },
+    {
+      "article": "der",
+      "word": "Arzt",
+      "translation": "doctor (male)"
+    },
+    {
+      "article": "die",
+      "word": "Ärztin",
+      "translation": "doctor (female)"
+    },
+    {
+      "article": "der",
+      "word": "Ingenieur",
+      "translation": "engineer (male)"
+    },
+    {
+      "article": "die",
+      "word": "Ingenieurin",
+      "translation": "engineer (female)"
+    },
+    {
+      "article": "der",
+      "word": "Student",
+      "translation": "student (male)"
+    },
+    {
+      "article": "die",
+      "word": "Studentin",
+      "translation": "student (female)"
+    },
+    {
+      "article": "der",
+      "word": "Friseur",
+      "translation": "hairdresser (male)"
+    },
+    {
+      "article": "die",
+      "word": "Friseurin",
+      "translation": "hairdresser (female)"
+    },
+    {
+      "article": "der",
+      "word": "Architekt",
+      "translation": "architect (male)"
+    },
+    {
+      "article": "die",
+      "word": "Architektin",
+      "translation": "architect (female)"
+    },
+    {
+      "article": "der",
+      "word": "Familienstand",
+      "translation": "marital status"
+    },
+    {
+      "article": "das",
+      "word": "Kind",
+      "translation": "child"
+    },
+    {
+      "article": "die",
+      "word": "Kinder",
+      "translation": "children"
+    },
+    {
+      "article": null,
+      "word": "verheiratet",
+      "translation": "married"
+    },
+    {
+      "article": null,
+      "word": "geschieden",
+      "translation": "divorced"
+    },
+    {
+      "article": null,
+      "word": "ledig",
+      "translation": "single"
+    },
+    {
+      "article": null,
+      "word": "arbeiten",
+      "translation": "to work"
+    },
+    {
+      "article": null,
+      "word": "wohnen",
+      "translation": "to live / reside"
+    },
+    {
+      "article": null,
+      "word": "leben",
+      "translation": "to live"
+    },
+    {
+      "article": null,
+      "word": "machen",
+      "translation": "to do / make"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was sind Sie von Beruf?",
+      "translation": "What do you do for a living?"
+    },
+    {
+      "expression": "Was machst du beruflich?",
+      "translation": "What do you do for work?"
+    },
+    {
+      "expression": "Ich bin Journalistin.",
+      "translation": "I am a journalist."
+    },
+    {
+      "expression": "Ich arbeite als ...",
+      "translation": "I work as ..."
+    },
+    {
+      "expression": "Ich arbeite bei X-Media.",
+      "translation": "I work at X-Media."
+    },
+    {
+      "expression": "Ich mache eine Ausbildung als Friseurin.",
+      "translation": "I am doing vocational training as a hairdresser."
+    },
+    {
+      "expression": "Ich mache ein Praktikum bei ...",
+      "translation": "I am doing an internship at ..."
+    },
+    {
+      "expression": "Ich habe einen Job als Kellnerin.",
+      "translation": "I have a job as a waitress."
+    },
+    {
+      "expression": "Ich bin Single. / Ich lebe allein.",
+      "translation": "I am single. / I live alone."
+    },
+    {
+      "expression": "Wir leben zusammen.",
+      "translation": "We live together."
+    },
+    {
+      "expression": "Wie alt bist du? – Ich bin 24 Jahre alt.",
+      "translation": "How old are you? – I am 24 years old."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Present-tense conjugation: machen, arbeiten, haben, sein",
+      "explanation": "Regular verbs take personal endings. Haben and sein are irregular and must be learned.",
+      "conjugation": {
+        "machen": {
+          "ich": "mache",
+          "du": "machst",
+          "er/sie": "macht",
+          "wir": "machen",
+          "ihr": "macht",
+          "sie/Sie": "machen"
+        },
+        "arbeiten": {
+          "ich": "arbeite",
+          "du": "arbeitest",
+          "er/sie": "arbeitet",
+          "wir": "arbeiten",
+          "ihr": "arbeitet",
+          "sie/Sie": "arbeiten"
+        },
+        "haben": {
+          "ich": "habe",
+          "du": "hast",
+          "er/sie": "hat",
+          "wir": "haben",
+          "ihr": "habt",
+          "sie/Sie": "haben"
+        },
+        "sein": {
+          "ich": "bin",
+          "du": "bist",
+          "er/sie": "ist",
+          "wir": "sind",
+          "ihr": "seid",
+          "sie/Sie": "sind"
+        }
+      }
+    },
+    {
+      "title": "Negation with nicht",
+      "explanation": "Nicht negates a verb, adjective or other sentence element. It often appears near the end of the sentence when negating the whole statement.",
+      "examples": [
+        {
+          "german": "Wir leben nicht zusammen.",
+          "translation": "We do not live together."
+        },
+        {
+          "german": "Sie wohnt nicht in Köln.",
+          "translation": "She does not live in Cologne."
+        }
+      ]
+    },
+    {
+      "title": "Word formation: feminine professions with -in",
+      "explanation": "Many masculine profession nouns form the feminine by adding -in.",
+      "examples": [
+        {
+          "german": "der Journalist – die Journalistin",
+          "translation": "male journalist – female journalist"
+        },
+        {
+          "german": "der Arzt – die Ärztin",
+          "translation": "male doctor – female doctor"
+        }
+      ]
+    },
+    {
+      "title": "Prepositions als, bei, in",
+      "explanation": "Use als to describe a role/profession, bei for an employer or organisation, and in for a place/city.",
+      "examples": [
+        {
+          "german": "Ich arbeite als Journalistin.",
+          "translation": "I work as a journalist."
+        },
+        {
+          "german": "Ich arbeite bei X-Media.",
+          "translation": "I work at X-Media."
+        },
+        {
+          "german": "Ich wohne in Berlin.",
+          "translation": "I live in Berlin."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

@@ -21,11 +21,18 @@
 }
 
 .brand {
-  color: #7255c6;
-  font-size: 25px;
-  font-weight: 450;
-  letter-spacing: 1.8px;
+  display: block;
+  width: 160px;
+  height: 54px;
+  overflow: hidden;
   text-decoration: none;
+}
+
+.brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .top-nav {
@@ -869,6 +876,7 @@ p {
 }
 
 .vocabulary-image-slot {
+  position: relative;
   display: flex;
   min-width: 0;
   height: 62px;
@@ -880,14 +888,17 @@ p {
   border-radius: 8px;
   background: #f6f4fd;
   color: #8e84ad;
+  overflow: hidden;
 }
 
 .vocabulary-image {
   display: block;
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  border-radius: 7px;
-  object-fit: contain;
+  border-radius: inherit;
+  object-fit: cover;
 }
 
 .vocabulary-image-slot svg {
@@ -1208,8 +1219,8 @@ p {
   }
 
   .brand {
-    font-size: 19px;
-    letter-spacing: 1px;
+    width: 116px;
+    height: 42px;
   }
 
   .top-nav {
@@ -1706,6 +1717,17 @@ p {
   box-shadow: 0 16px 30px rgb(67 53 130 / 10%);
 }
 
+.level-prep-card-soon {
+  cursor: default;
+  background: #fbfaff;
+}
+
+.level-prep-card-soon:hover {
+  transform: none;
+  border-color: #e4e3f2;
+  box-shadow: 0 5px 16px rgb(73 64 132 / 4%);
+}
+
 .level-prep-card:focus-visible {
   outline: 3px solid #a798eb;
   outline-offset: 3px;
@@ -1751,6 +1773,17 @@ p {
   font-size: 19px;
   font-weight: 760;
   letter-spacing: -0.5px;
+}
+
+.level-coming-soon-badge {
+  align-self: flex-start;
+  margin-top: 15px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: #eeeaff;
+  color: #694dc0;
+  font-size: 9px;
+  font-weight: 750;
 }
 
 .level-card-description {

@@ -1,0 +1,231 @@
+{
+  "id": 3,
+  "title": "Das ist meine Mutter.",
+  "pages": "17–20",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Vater",
+      "translation": "father"
+    },
+    {
+      "article": "die",
+      "word": "Mutter",
+      "translation": "mother"
+    },
+    {
+      "article": "die",
+      "word": "Eltern",
+      "translation": "parents"
+    },
+    {
+      "article": "der",
+      "word": "Sohn",
+      "translation": "son"
+    },
+    {
+      "article": "die",
+      "word": "Tochter",
+      "translation": "daughter"
+    },
+    {
+      "article": "der",
+      "word": "Bruder",
+      "translation": "brother"
+    },
+    {
+      "article": "die",
+      "word": "Schwester",
+      "translation": "sister"
+    },
+    {
+      "article": "der",
+      "word": "Großvater / Opa",
+      "translation": "grandfather / grandpa"
+    },
+    {
+      "article": "die",
+      "word": "Großmutter / Oma",
+      "translation": "grandmother / grandma"
+    },
+    {
+      "article": "die",
+      "word": "Großeltern",
+      "translation": "grandparents"
+    },
+    {
+      "article": "der",
+      "word": "Enkel",
+      "translation": "grandson"
+    },
+    {
+      "article": "die",
+      "word": "Enkelin",
+      "translation": "granddaughter"
+    },
+    {
+      "article": "der",
+      "word": "Ehemann",
+      "translation": "husband"
+    },
+    {
+      "article": "die",
+      "word": "Ehefrau",
+      "translation": "wife"
+    },
+    {
+      "article": "die",
+      "word": "Familie",
+      "translation": "family"
+    },
+    {
+      "article": "der",
+      "word": "Freund",
+      "translation": "friend / boyfriend"
+    },
+    {
+      "article": "die",
+      "word": "Freundin",
+      "translation": "friend / girlfriend"
+    },
+    {
+      "article": "der",
+      "word": "Kollege",
+      "translation": "colleague (male)"
+    },
+    {
+      "article": "die",
+      "word": "Kollegin",
+      "translation": "colleague (female)"
+    },
+    {
+      "article": "die",
+      "word": "Sprache",
+      "translation": "language"
+    },
+    {
+      "article": null,
+      "word": "sprechen",
+      "translation": "to speak"
+    },
+    {
+      "article": null,
+      "word": "studieren",
+      "translation": "to study"
+    },
+    {
+      "article": null,
+      "word": "verheiratet",
+      "translation": "married"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Das ist meine Mutter.",
+      "translation": "That is my mother."
+    },
+    {
+      "expression": "Das sind meine Eltern.",
+      "translation": "Those are my parents."
+    },
+    {
+      "expression": "Ist das deine Frau?",
+      "translation": "Is that your wife?"
+    },
+    {
+      "expression": "Nein, das ist meine Mutter.",
+      "translation": "No, that is my mother."
+    },
+    {
+      "expression": "Doch!",
+      "translation": "Yes, actually! (contradicting a negative question/statement)"
+    },
+    {
+      "expression": "Ich bin nicht verheiratet.",
+      "translation": "I am not married."
+    },
+    {
+      "expression": "Welche Sprachen sprechen Sie?",
+      "translation": "Which languages do you speak?"
+    },
+    {
+      "expression": "Ich spreche sehr gut Englisch.",
+      "translation": "I speak English very well."
+    },
+    {
+      "expression": "Ich spreche ein bisschen Deutsch.",
+      "translation": "I speak a little German."
+    },
+    {
+      "expression": "Wer ist das? – Das ist meine Schwester.",
+      "translation": "Who is that? – That is my sister."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Possessive articles mein and dein",
+      "explanation": "Possessive articles agree with the noun's gender and number. In the nominative, masculine uses mein/dein, feminine uses meine/deine, and plural uses meine/deine.",
+      "table": [
+        {
+          "possessor": "ich",
+          "masculine": "mein Bruder",
+          "feminine": "meine Schwester",
+          "plural": "meine Eltern"
+        },
+        {
+          "possessor": "du",
+          "masculine": "dein Bruder",
+          "feminine": "deine Schwester",
+          "plural": "deine Eltern"
+        }
+      ]
+    },
+    {
+      "title": "Yes/no questions and W-questions",
+      "explanation": "In a yes/no question, the conjugated verb comes first. In a W-question, the question word comes first and the verb follows.",
+      "examples": [
+        {
+          "german": "Ist das deine Frau?",
+          "translation": "Is that your wife?"
+        },
+        {
+          "german": "Wer ist das?",
+          "translation": "Who is that?"
+        },
+        {
+          "german": "Das ist meine Frau.",
+          "translation": "That is my wife."
+        }
+      ]
+    },
+    {
+      "title": "Answering negative questions: ja, nein, doch",
+      "explanation": "Ja confirms an affirmative statement; nein rejects it. Doch contradicts a negative question or statement.",
+      "examples": [
+        {
+          "german": "Ist das nicht deine Mutter? – Doch!",
+          "translation": "Isn't that your mother? – Yes, it is!"
+        },
+        {
+          "german": "Ist das deine Frau? – Nein.",
+          "translation": "Is that your wife? – No."
+        }
+      ]
+    },
+    {
+      "title": "Verb sprechen: vowel change",
+      "explanation": "Sprechen changes its stem vowel from e to i in the du and er/sie forms.",
+      "conjugation": {
+        "ich": "spreche",
+        "du": "sprichst",
+        "er/sie": "spricht",
+        "wir": "sprechen",
+        "ihr": "sprecht",
+        "sie/Sie": "sprechen"
+      }
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

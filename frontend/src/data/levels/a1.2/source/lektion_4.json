@@ -8,182 +8,208 @@
       "word": "Hotel",
       "translation": "hotel",
       "plural": "die Hotels",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_hotel.png"
     },
     {
       "article": "der",
       "word": "Aufzug",
       "translation": "lift / elevator",
       "plural": "die Aufzüge",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_aufzug.png"
     },
     {
       "article": "die",
       "word": "Aufzugfirma",
       "translation": "lift company",
       "plural": "die Aufzugfirmen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_aufzugfirma.png"
     },
     {
       "article": "der",
       "word": "Techniker",
       "translation": "technician",
       "plural": "die Techniker",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_techniker.png"
     },
     {
       "article": "die",
       "word": "Heizung",
       "translation": "heating",
       "plural": "die Heizungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_heizung.png"
     },
     {
       "article": "die",
       "word": "Klimaanlage",
       "translation": "air conditioning",
       "plural": "die Klimaanlagen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_klimaanlage.png"
     },
     {
       "article": "der",
       "word": "Fernseher",
       "translation": "television",
       "plural": "die Fernseher",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_fernseher.png"
     },
     {
       "article": "das",
       "word": "Licht",
       "translation": "light",
       "plural": "die Lichter",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_licht.png"
     },
     {
       "article": "die",
       "word": "Musik",
       "translation": "music",
       "plural": "die Musiken",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_musik.png"
     },
     {
       "article": "das",
       "word": "Handtuch",
       "translation": "towel",
       "plural": "die Handtücher",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_handtuch.png"
     },
     {
       "article": "der",
       "word": "Bademantel",
       "translation": "bathrobe",
       "plural": "die Bademäntel",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_bademantel.png"
     },
     {
       "article": "der",
       "word": "Wecker",
       "translation": "alarm clock",
       "plural": "die Wecker",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_wecker.png"
     },
     {
       "article": "das",
       "word": "Telefon",
       "translation": "telephone",
       "plural": "die Telefone",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_telefon.png"
     },
     {
       "article": "die",
       "word": "Dusche",
       "translation": "shower",
       "plural": "die Duschen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_dusche.png"
     },
     {
       "article": "das",
       "word": "Wasser",
       "translation": "water",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_wasser.png"
     },
     {
       "article": "das",
       "word": "Zimmermädchen",
       "translation": "chambermaid / room attendant",
       "plural": "die Zimmermädchen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_zimmermaedchen.png"
     },
     {
       "article": "der",
       "word": "Hotelgast",
       "translation": "hotel guest",
       "plural": "die Hotelgäste",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_hotelgast.png"
     },
     {
       "article": "das",
       "word": "Problem",
       "translation": "problem",
       "plural": "die Probleme",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_problem.png"
     },
     {
       "article": "die",
       "word": "Hilfe",
       "translation": "help",
       "plural": "die Hilfen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_hilfe.png"
     },
     {
       "article": "die",
       "word": "Bitte",
       "translation": "request / favour",
       "plural": "die Bitten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_bitte.png"
     },
     {
       "article": "der",
       "word": "Termin",
       "translation": "appointment",
       "plural": "die Termine",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_termin.png"
     },
     {
       "article": "die",
       "word": "Geschäftsreise",
       "translation": "business trip",
       "plural": "die Geschäftsreisen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_geschaeftsreise.png"
     },
     {
       "article": "der",
       "word": "Tanzkurs",
       "translation": "dance class",
       "plural": "die Tanzkurse",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_tanzkurs.png"
     },
     {
       "article": "die",
       "word": "Sitzung",
       "translation": "meeting / session",
       "plural": "die Sitzungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/die_sitzung.png"
     },
     {
       "article": "der",
       "word": "Urlaub",
       "translation": "holiday / vacation",
       "plural": "die Urlaube",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/der_urlaub.png"
     },
     {
       "article": "das",
       "word": "Internet",
       "translation": "internet",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion4/das_internet.png"
     },
     {
       "article": null,

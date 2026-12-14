@@ -1,0 +1,260 @@
+{
+  "id": 11,
+  "title": "Was hast du heute gemacht?",
+  "pages": "61–64",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Terminkalender",
+      "translation": "calendar / schedule"
+    },
+    {
+      "article": "die",
+      "word": "E-Mail",
+      "translation": "email"
+    },
+    {
+      "article": "die",
+      "word": "Hausaufgabe",
+      "translation": "homework assignment"
+    },
+    {
+      "article": "die",
+      "word": "Pause",
+      "translation": "break"
+    },
+    {
+      "article": "die",
+      "word": "Zeitung",
+      "translation": "newspaper"
+    },
+    {
+      "article": "das",
+      "word": "Orchester",
+      "translation": "orchestra"
+    },
+    {
+      "article": "die",
+      "word": "Probe",
+      "translation": "rehearsal"
+    },
+    {
+      "article": "das",
+      "word": "Konzert",
+      "translation": "concert"
+    },
+    {
+      "article": "der",
+      "word": "Küchenschrank",
+      "translation": "kitchen cupboard"
+    },
+    {
+      "article": "das",
+      "word": "Geschenk",
+      "translation": "present"
+    },
+    {
+      "article": null,
+      "word": "arbeiten",
+      "translation": "to work"
+    },
+    {
+      "article": null,
+      "word": "eine Pause machen",
+      "translation": "to take a break"
+    },
+    {
+      "article": null,
+      "word": "Deutsch lernen",
+      "translation": "to learn German"
+    },
+    {
+      "article": null,
+      "word": "Zeitung lesen",
+      "translation": "to read the newspaper"
+    },
+    {
+      "article": null,
+      "word": "Kaffee kochen",
+      "translation": "to make coffee"
+    },
+    {
+      "article": null,
+      "word": "Hausaufgaben machen",
+      "translation": "to do homework"
+    },
+    {
+      "article": null,
+      "word": "E-Mails schreiben",
+      "translation": "to write emails"
+    },
+    {
+      "article": null,
+      "word": "fernsehen",
+      "translation": "to watch television"
+    },
+    {
+      "article": null,
+      "word": "einkaufen",
+      "translation": "to shop"
+    },
+    {
+      "article": null,
+      "word": "schlafen",
+      "translation": "to sleep"
+    },
+    {
+      "article": null,
+      "word": "aufräumen",
+      "translation": "to tidy up"
+    },
+    {
+      "article": null,
+      "word": "anrufen",
+      "translation": "to call"
+    },
+    {
+      "article": null,
+      "word": "einladen",
+      "translation": "to invite"
+    },
+    {
+      "article": null,
+      "word": "sprechen",
+      "translation": "to speak"
+    },
+    {
+      "article": null,
+      "word": "denken",
+      "translation": "to think"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was hast du heute gemacht?",
+      "translation": "What did you do today?"
+    },
+    {
+      "expression": "Was machst du gerade?",
+      "translation": "What are you doing right now?"
+    },
+    {
+      "expression": "Von neun bis eins habe ich gearbeitet.",
+      "translation": "I worked from nine until one."
+    },
+    {
+      "expression": "Ich habe eine E-Mail geschrieben.",
+      "translation": "I wrote an email."
+    },
+    {
+      "expression": "Hast du Frau Dr. Weber angerufen?",
+      "translation": "Did you call Dr Weber?"
+    },
+    {
+      "expression": "Was hast du gestern gemacht?",
+      "translation": "What did you do yesterday?"
+    },
+    {
+      "expression": "Ich habe Freunde eingeladen.",
+      "translation": "I invited friends."
+    },
+    {
+      "expression": "Letzten Freitag habe ich Sport gemacht.",
+      "translation": "Last Friday I did sports."
+    },
+    {
+      "expression": "Ich freue mich auf dich!",
+      "translation": "I'm looking forward to seeing you!"
+    },
+    {
+      "expression": "Was hast du sonst noch gemacht?",
+      "translation": "What else did you do?"
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Perfekt with haben",
+      "explanation": "The Perfekt is used to talk about past events. It is formed with the present tense of haben plus the past participle, usually at the end of the clause.",
+      "examples": [
+        {
+          "german": "Ich habe gearbeitet.",
+          "translation": "I worked."
+        },
+        {
+          "german": "Er hat eine E-Mail geschrieben.",
+          "translation": "He wrote an email."
+        },
+        {
+          "german": "Wir haben Freunde eingeladen.",
+          "translation": "We invited friends."
+        }
+      ]
+    },
+    {
+      "title": "Past participle formation",
+      "explanation": "The lesson shows regular participles in -t, irregular participles, separable verbs with ge between prefix and stem, and verbs ending in -ieren without ge-.",
+      "examples": [
+        {
+          "german": "machen – gemacht",
+          "translation": "to do – done"
+        },
+        {
+          "german": "arbeiten – gearbeitet",
+          "translation": "to work – worked"
+        },
+        {
+          "german": "schreiben – geschrieben",
+          "translation": "to write – written"
+        },
+        {
+          "german": "anrufen – angerufen",
+          "translation": "to call – called"
+        },
+        {
+          "german": "einkaufen – eingekauft",
+          "translation": "to shop – shopped"
+        },
+        {
+          "german": "telefonieren – telefoniert",
+          "translation": "to telephone – telephoned"
+        }
+      ]
+    },
+    {
+      "title": "Temporal expressions von ... bis and ab",
+      "explanation": "Use von ... bis to describe a time interval and ab to indicate when something starts.",
+      "examples": [
+        {
+          "german": "Von neun Uhr bis zehn Uhr.",
+          "translation": "From nine until ten."
+        },
+        {
+          "german": "Ab neun Uhr habe ich gearbeitet.",
+          "translation": "I worked from nine o'clock onwards."
+        }
+      ]
+    },
+    {
+      "title": "Word order in the Perfekt",
+      "explanation": "In a main statement, the auxiliary verb is conjugated in position 2 and the past participle goes at the end.",
+      "examples": [
+        {
+          "german": "Ab neun Uhr habe ich gearbeitet.",
+          "translation": "I worked from nine o'clock onwards."
+        },
+        {
+          "german": "Was hast du gemacht?",
+          "translation": "What did you do?"
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

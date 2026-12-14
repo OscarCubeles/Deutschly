@@ -1,0 +1,200 @@
+{
+  "id": 1,
+  "title": "Hallo! Ich bin Nicole ...",
+  "pages": "9–12",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Name",
+      "translation": "name"
+    },
+    {
+      "article": "der",
+      "word": "Vorname",
+      "translation": "first name"
+    },
+    {
+      "article": "der",
+      "word": "Familienname",
+      "translation": "surname"
+    },
+    {
+      "article": "das",
+      "word": "Land",
+      "translation": "country"
+    },
+    {
+      "article": "die",
+      "word": "Musik",
+      "translation": "music"
+    },
+    {
+      "article": "das",
+      "word": "Alphabet",
+      "translation": "alphabet"
+    },
+    {
+      "article": null,
+      "word": "Hallo",
+      "translation": "hello"
+    },
+    {
+      "article": null,
+      "word": "Guten Morgen",
+      "translation": "good morning"
+    },
+    {
+      "article": null,
+      "word": "Guten Tag",
+      "translation": "hello / good day"
+    },
+    {
+      "article": null,
+      "word": "Guten Abend",
+      "translation": "good evening"
+    },
+    {
+      "article": null,
+      "word": "Gute Nacht",
+      "translation": "good night"
+    },
+    {
+      "article": null,
+      "word": "Tschüs",
+      "translation": "bye"
+    },
+    {
+      "article": null,
+      "word": "Auf Wiedersehen",
+      "translation": "goodbye"
+    },
+    {
+      "article": null,
+      "word": "Auf Wiederhören",
+      "translation": "goodbye (on the phone)"
+    },
+    {
+      "article": null,
+      "word": "kommen",
+      "translation": "to come"
+    },
+    {
+      "article": null,
+      "word": "heißen",
+      "translation": "to be called"
+    },
+    {
+      "article": null,
+      "word": "sein",
+      "translation": "to be"
+    },
+    {
+      "article": null,
+      "word": "buchstabieren",
+      "translation": "to spell"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Wie heißen Sie? / Wie heißt du?",
+      "translation": "What is your name? (formal / informal)"
+    },
+    {
+      "expression": "Ich heiße Nicole.",
+      "translation": "My name is Nicole."
+    },
+    {
+      "expression": "Mein Name ist Paco Rodriguez.",
+      "translation": "My name is Paco Rodriguez."
+    },
+    {
+      "expression": "Wer sind Sie? / Wer bist du?",
+      "translation": "Who are you?"
+    },
+    {
+      "expression": "Woher kommen Sie? / Woher kommst du?",
+      "translation": "Where are you from?"
+    },
+    {
+      "expression": "Ich komme aus Mexiko.",
+      "translation": "I come from Mexico."
+    },
+    {
+      "expression": "Wie geht es Ihnen? / Wie geht's dir?",
+      "translation": "How are you?"
+    },
+    {
+      "expression": "Gut, danke. Und Ihnen?",
+      "translation": "Fine, thanks. And you?"
+    },
+    {
+      "expression": "Es geht. / Nicht so gut.",
+      "translation": "I'm okay. / Not so good."
+    },
+    {
+      "expression": "Wie bitte?",
+      "translation": "Pardon? / Could you repeat that?"
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Present-tense conjugation: kommen, heißen, sein",
+      "explanation": "The verb changes according to the subject. The conjugated verb normally occupies position 2 in a statement.",
+      "examples": [
+        {
+          "german": "Ich komme aus Österreich.",
+          "translation": "I come from Austria."
+        },
+        {
+          "german": "Du heißt Paco.",
+          "translation": "Your name is Paco."
+        },
+        {
+          "german": "Sie ist Frau Wachter.",
+          "translation": "She is Mrs Wachter."
+        }
+      ],
+      "conjugation": {
+        "kommen": {
+          "ich": "komme",
+          "du": "kommst",
+          "er/sie": "kommt",
+          "Sie": "kommen"
+        },
+        "heißen": {
+          "ich": "heiße",
+          "du": "heißt",
+          "er/sie": "heißt",
+          "Sie": "heißen"
+        },
+        "sein": {
+          "ich": "bin",
+          "du": "bist",
+          "er/sie": "ist",
+          "Sie": "sind"
+        }
+      }
+    },
+    {
+      "title": "W-questions: wer, wie, woher",
+      "explanation": "Use wer to ask who, wie to ask how/what someone's name is, and woher to ask where someone comes from. The verb follows the question word.",
+      "examples": [
+        {
+          "german": "Wie heißen Sie?",
+          "translation": "What is your name?"
+        },
+        {
+          "german": "Woher kommst du?",
+          "translation": "Where are you from?"
+        }
+      ]
+    },
+    {
+      "title": "Formal and informal address",
+      "explanation": "Use du with friends and informal contacts; use Sie in formal situations. Verb forms differ: du kommst, Sie kommen."
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

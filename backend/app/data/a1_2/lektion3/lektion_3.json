@@ -1,0 +1,512 @@
+{
+  "id": 3,
+  "title": "Around the Neighbourhood",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Stadtviertel",
+      "translation": "city district / neighbourhood",
+      "plural": "die Stadtviertel",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_stadtviertel.png"
+    },
+    {
+      "article": "die",
+      "word": "Altstadt",
+      "translation": "old town",
+      "plural": "die Altstädte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_altstadt.png"
+    },
+    {
+      "article": "das",
+      "word": "Geschäft",
+      "translation": "shop",
+      "plural": "die Geschäfte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_geschaeft.png"
+    },
+    {
+      "article": "der",
+      "word": "Laden",
+      "translation": "shop / store",
+      "plural": "die Läden",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_laden.png"
+    },
+    {
+      "article": "die",
+      "word": "Werkstatt",
+      "translation": "workshop",
+      "plural": "die Werkstätten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_werkstatt.png"
+    },
+    {
+      "article": "die",
+      "word": "Kneipe",
+      "translation": "pub / bar",
+      "plural": "die Kneipen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_kneipe.png"
+    },
+    {
+      "article": "das",
+      "word": "Restaurant",
+      "translation": "restaurant",
+      "plural": "die Restaurants",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_restaurant.png"
+    },
+    {
+      "article": "der",
+      "word": "Kindergarten",
+      "translation": "kindergarten",
+      "plural": "die Kindergärten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_kindergarten.png"
+    },
+    {
+      "article": "die",
+      "word": "Schule",
+      "translation": "school",
+      "plural": "die Schulen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_schule.png"
+    },
+    {
+      "article": "der",
+      "word": "Friseur",
+      "translation": "hairdresser",
+      "plural": "die Friseure",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_friseur.png"
+    },
+    {
+      "article": "die",
+      "word": "Post",
+      "translation": "post office",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_post.png"
+    },
+    {
+      "article": "die",
+      "word": "Bibliothek",
+      "translation": "library",
+      "plural": "die Bibliotheken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_bibliothek.png"
+    },
+    {
+      "article": "die",
+      "word": "Jugendherberge",
+      "translation": "youth hostel",
+      "plural": "die Jugendherbergen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_jugendherberge.png"
+    },
+    {
+      "article": "das",
+      "word": "Kino",
+      "translation": "cinema",
+      "plural": "die Kinos",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_kino.png"
+    },
+    {
+      "article": "das",
+      "word": "Theater",
+      "translation": "theatre",
+      "plural": "die Theater",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_theater.png"
+    },
+    {
+      "article": "das",
+      "word": "Reisebüro",
+      "translation": "travel agency",
+      "plural": "die Reisebüros",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_reisebuero.png"
+    },
+    {
+      "article": "das",
+      "word": "Museum",
+      "translation": "museum",
+      "plural": "die Museen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_museum.png"
+    },
+    {
+      "article": "die",
+      "word": "Landschaft",
+      "translation": "landscape",
+      "plural": "die Landschaften",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_landschaft.png"
+    },
+    {
+      "article": "das",
+      "word": "Meer",
+      "translation": "sea",
+      "plural": "die Meere",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/das_meer.png"
+    },
+    {
+      "article": "der",
+      "word": "Berg",
+      "translation": "mountain",
+      "plural": "die Berge",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_berg.png"
+    },
+    {
+      "article": "der",
+      "word": "Wald",
+      "translation": "forest",
+      "plural": "die Walde",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_wald.png"
+    },
+    {
+      "article": "der",
+      "word": "Baum",
+      "translation": "tree",
+      "plural": "die Bäume",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_baum.png"
+    },
+    {
+      "article": "die",
+      "word": "Leute",
+      "translation": "people",
+      "plural": "die Leute",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/die_leute.png"
+    },
+    {
+      "article": "der",
+      "word": "Arbeiter",
+      "translation": "worker",
+      "plural": "die Arbeiter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_arbeiter.png"
+    },
+    {
+      "article": "der",
+      "word": "Student",
+      "translation": "student",
+      "plural": "die Studenten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_student.png"
+    },
+    {
+      "article": "der",
+      "word": "Stadtteil",
+      "translation": "district / part of a city",
+      "plural": "die Stadtteile",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion3/der_stadtteil.png"
+    },
+    {
+      "article": null,
+      "word": "alt",
+      "translation": "old",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "jung",
+      "translation": "young",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "normal",
+      "translation": "normal / ordinary",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "überall",
+      "translation": "everywhere",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "gleich um die Ecke",
+      "translation": "just around the corner",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": null,
+      "word": "nicht weit",
+      "translation": "not far",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": null,
+      "word": "zu Fuß",
+      "translation": "on foot",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": null,
+      "word": "fehlen",
+      "translation": "to be missing / to lack",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gehören",
+      "translation": "to belong",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gefallen",
+      "translation": "to like / to appeal to",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "danken",
+      "translation": "to thank",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "helfen",
+      "translation": "to help",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "leben",
+      "translation": "to live",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "zusammen",
+      "translation": "together",
+      "part_of_speech": "adverb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was gefällt Ihnen/euch an dem Viertel?",
+      "translation": "What do you like about the neighbourhood?"
+    },
+    {
+      "expression": "Was gefällt Ihnen/euch nicht an dem Viertel?",
+      "translation": "What don't you like about the neighbourhood?"
+    },
+    {
+      "expression": "In ... gibt es leider nur sehr wenige Geschäfte.",
+      "translation": "Unfortunately, there are very few shops in ..."
+    },
+    {
+      "expression": "In meinem Lieblingsviertel gibt es ...",
+      "translation": "In my favourite neighbourhood there is/are ..."
+    },
+    {
+      "expression": "Was gibt es in dem Viertel?",
+      "translation": "What is there in the neighbourhood?"
+    },
+    {
+      "expression": "Was fehlt?",
+      "translation": "What is missing?"
+    },
+    {
+      "expression": "Was für Leute wohnen da?",
+      "translation": "What kind of people live there?"
+    },
+    {
+      "expression": "Das gefällt mir.",
+      "translation": "I like that."
+    },
+    {
+      "expression": "Das gefällt mir sehr gut.",
+      "translation": "I like that very much."
+    },
+    {
+      "expression": "Das gefällt mir nicht.",
+      "translation": "I don't like that."
+    },
+    {
+      "expression": "Der Stadtteil gehört uns allen.",
+      "translation": "The neighbourhood belongs to all of us."
+    },
+    {
+      "expression": "Ich danke dir.",
+      "translation": "Thank you."
+    },
+    {
+      "expression": "Das hilft mir sehr.",
+      "translation": "That helps me a lot."
+    },
+    {
+      "expression": "Ich wohne sehr gern in ...",
+      "translation": "I really like living in ..."
+    },
+    {
+      "expression": "Von hier aus kommen wir überall sehr gut zu Fuß hin.",
+      "translation": "From here, we can easily get everywhere on foot."
+    },
+    {
+      "expression": "Der Kindergarten ist gleich um die Ecke.",
+      "translation": "The kindergarten is just around the corner."
+    },
+    {
+      "expression": "Zur Schule ist es auch nicht weit.",
+      "translation": "It is not far to the school either."
+    },
+    {
+      "expression": "Mein Friseur ist im Nachbarhaus.",
+      "translation": "My hairdresser is in the neighbouring building."
+    },
+    {
+      "expression": "Gibt es eigentlich auch ein Kino in ...?",
+      "translation": "Is there actually also a cinema in ...?"
+    },
+    {
+      "expression": "Andere Stadtteile sind auch schön.",
+      "translation": "Other neighbourhoods are nice too."
+    },
+    {
+      "expression": "Mir gefallen die Maxvorstadt und das Lehel sehr gut.",
+      "translation": "I like Maxvorstadt and Lehel very much."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Personal pronouns in the dative (Personalpronomen im Dativ)",
+      "explanation": "Some German verbs require the dative case. When replacing a person or noun with a personal pronoun, use the corresponding dative form.",
+      "pronouns": [
+        {
+          "nominative": "ich",
+          "dative": "mir",
+          "translation": "I / me"
+        },
+        {
+          "nominative": "du",
+          "dative": "dir",
+          "translation": "you / you"
+        },
+        {
+          "nominative": "er",
+          "dative": "ihm",
+          "translation": "he / him"
+        },
+        {
+          "nominative": "es",
+          "dative": "ihm",
+          "translation": "it / it"
+        },
+        {
+          "nominative": "sie",
+          "dative": "ihr",
+          "translation": "she / her"
+        },
+        {
+          "nominative": "wir",
+          "dative": "uns",
+          "translation": "we / us"
+        },
+        {
+          "nominative": "ihr",
+          "dative": "euch",
+          "translation": "you (plural) / you"
+        },
+        {
+          "nominative": "sie",
+          "dative": "ihnen",
+          "translation": "they / them"
+        },
+        {
+          "nominative": "Sie",
+          "dative": "Ihnen",
+          "translation": "you (formal) / you"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Das gefällt mir.",
+          "english": "I like that."
+        },
+        {
+          "german": "Dein Blog gefällt mir.",
+          "english": "I like your blog."
+        },
+        {
+          "german": "Dein Text hilft mir sehr.",
+          "english": "Your text helps me a lot."
+        },
+        {
+          "german": "Ich danke dir.",
+          "english": "I thank you."
+        },
+        {
+          "german": "Das gehört uns allen.",
+          "english": "That belongs to all of us."
+        },
+        {
+          "german": "Mir gefallen andere Stadtteile.",
+          "english": "I like other neighbourhoods."
+        }
+      ]
+    },
+    {
+      "title": "Verbs with the dative (Verben mit Dativ)",
+      "explanation": "The lesson introduces verbs that take a dative object. The dative identifies the person to whom something belongs, appeals, or provides help.",
+      "verbs": [
+        {
+          "verb": "gefallen",
+          "meaning": "to appeal to / to like",
+          "example": "Das gefällt mir.",
+          "translation": "I like that."
+        },
+        {
+          "verb": "gehören",
+          "meaning": "to belong to",
+          "example": "Der Stadtteil gehört uns allen.",
+          "translation": "The neighbourhood belongs to all of us."
+        },
+        {
+          "verb": "danken",
+          "meaning": "to thank",
+          "example": "Ich danke dir.",
+          "translation": "I thank you."
+        },
+        {
+          "verb": "helfen",
+          "meaning": "to help",
+          "example": "Das hilft mir.",
+          "translation": "That helps me."
+        }
+      ],
+      "examples": [
+        {
+          "german": "Der Blog gefällt mir.",
+          "english": "I like the blog."
+        },
+        {
+          "german": "Die Stadt gehört uns.",
+          "english": "The city belongs to us."
+        },
+        {
+          "german": "Ich danke Ihnen.",
+          "english": "Thank you."
+        },
+        {
+          "german": "Kannst du mir helfen?",
+          "english": "Can you help me?"
+        }
+      ]
+    }
+  ]
+}

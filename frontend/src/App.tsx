@@ -7,7 +7,9 @@ function SiteHeader() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <Link className="brand" to="/" aria-label="Deutschly home">DEUTSCHLY</Link>
+        <Link className="brand" to="/" aria-label="Deutschly home">
+          <img src="/deutschly-logo-horizontal.png" alt="" />
+        </Link>
         <nav className="top-nav" aria-label="Main navigation">
           <Link className="top-nav-link" to="/">Explore</Link>
           <a className="header-practice-link" href="#levels">Choose a level <span aria-hidden="true">↘</span></a>
@@ -95,20 +97,36 @@ function HomePage() {
           <span className="level-heading-decoration" aria-hidden="true">✳</span>
         </div>
         <div className="level-card-grid">
-          {levels.map((level, index) => (
-            <Link className={`level-prep-card level-prep-card-${index + 1}`} key={level.id} to={`/levels/${level.id}`}>
-              <span className="level-card-topline"><span>PREP LEVEL 0{index + 1}</span><span className="level-card-code">{level.label}</span></span>
-              <span className="level-card-title">{level.name}</span>
-              <span className="level-card-description">{level.description}</span>
-              <span className="level-card-topics-label">TOPICS TO EXPLORE</span>
-              <span className="level-topic-preview">
-                {level.topics.slice(0, 2).map((topic) => (
-                  <span className="level-topic-chip" key={topic.id}>{topic.title}</span>
-                ))}
-              </span>
-              <span className="level-card-action">Explore {level.label}<span aria-hidden="true">↗</span></span>
-            </Link>
-          ))}
+          {levels.map((level, index) => {
+            const className = `level-prep-card level-prep-card-${index + 1}${level.comingSoon ? ' level-prep-card-soon' : ''}`
+            const cardContent = (
+              <>
+                <span className="level-card-topline"><span>PREP LEVEL 0{index + 1}</span><span className="level-card-code">{level.label}</span></span>
+                {level.comingSoon && <span className="level-coming-soon-badge">Coming soon</span>}
+                <span className="level-card-title">{level.name}</span>
+                <span className="level-card-description">{level.description}</span>
+                <span className="level-card-topics-label">{level.comingSoon ? 'IN DEVELOPMENT' : 'TOPICS TO EXPLORE'}</span>
+                {!level.comingSoon && (
+                  <span className="level-topic-preview">
+                    {level.topics.slice(0, 2).map((topic) => (
+                      <span className="level-topic-chip" key={topic.id}>{topic.title}</span>
+                    ))}
+                  </span>
+                )}
+                <span className="level-card-action">{level.comingSoon ? 'Coming soon' : `Explore ${level.label}`} {!level.comingSoon && <span aria-hidden="true">↗</span>}</span>
+              </>
+            )
+
+            return level.comingSoon ? (
+              <article className={className} key={level.id} aria-label={`${level.label}, coming soon`}>
+                {cardContent}
+              </article>
+            ) : (
+              <Link className={className} key={level.id} to={`/levels/${level.id}`}>
+                {cardContent}
+              </Link>
+            )
+          })}
         </div>
       </section>
     </main>
@@ -120,6 +138,19 @@ function LevelPage() {
   const level = levels.find((item) => item.id === levelId)
 
   if (!level) return <NotFoundPage />
+  if (level.comingSoon) {
+    return (
+      <main className="page-main inner-page">
+        <Breadcrumbs levelId={level.id} />
+        <section className="placeholder-panel">
+          <p className="eyebrow"><span className="eyebrow-line" /> {level.label}</p>
+          <h1>Coming soon</h1>
+          <p className="placeholder-copy">We’re still preparing this level. A1.1 and A1.2 are available to explore now.</p>
+          <Link className="primary-link" to="/">Back to levels <span aria-hidden="true">→</span></Link>
+        </section>
+      </main>
+    )
+  }
 
   return (
     <main className="page-main inner-page">

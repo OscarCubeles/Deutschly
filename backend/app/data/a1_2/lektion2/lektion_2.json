@@ -1,0 +1,590 @@
+{
+  "id": 2,
+  "title": "Homes and Living",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Kinderzimmer",
+      "translation": "children's room",
+      "plural": "die Kinderzimmer",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Wohnzimmer",
+      "translation": "living room",
+      "plural": "die Wohnzimmer",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "die",
+      "word": "Küche",
+      "translation": "kitchen",
+      "plural": "die Küchen",
+      "part_of_speech": "noun"
+    },
+    {
+      "article": "das",
+      "word": "Arbeitszimmer",
+      "translation": "study",
+      "plural": "die Arbeitszimmer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_arbeitszimmer.png"
+    },
+    {
+      "article": "das",
+      "word": "Schlafzimmer",
+      "translation": "bedroom",
+      "plural": "die Schlafzimmer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_schlafzimmer.png"
+    },
+    {
+      "article": "das",
+      "word": "Bad",
+      "translation": "bathroom",
+      "plural": "die Bäder",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_bad.png"
+    },
+    {
+      "article": "die",
+      "word": "Toilette",
+      "translation": "toilet",
+      "plural": "die Toiletten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_toilette.png"
+    },
+    {
+      "article": "der",
+      "word": "Flur",
+      "translation": "hallway",
+      "plural": "die Flure",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_flur.png"
+    },
+    {
+      "article": "der",
+      "word": "Balkon",
+      "translation": "balcony",
+      "plural": "die Balkone",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_balkon.png"
+    },
+    {
+      "article": "die",
+      "word": "Garage",
+      "translation": "garage",
+      "plural": "die Garagen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_garage.png"
+    },
+    {
+      "article": "der",
+      "word": "Garten",
+      "translation": "garden",
+      "plural": "die Gärten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_garten.png"
+    },
+    {
+      "article": "das",
+      "word": "Fenster",
+      "translation": "window",
+      "plural": "die Fenster",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_fenster.png"
+    },
+    {
+      "article": "der",
+      "word": "Keller",
+      "translation": "basement",
+      "plural": "die Keller",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_keller.png"
+    },
+    {
+      "article": "das",
+      "word": "Erdgeschoss",
+      "translation": "ground floor",
+      "plural": "die Erdgeschosse",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_erdgeschoss.png"
+    },
+    {
+      "article": "der",
+      "word": "erste Stock",
+      "translation": "first floor",
+      "plural": "die ersten Stockwerke",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_erste_stock.png"
+    },
+    {
+      "article": "die",
+      "word": "Wohnung",
+      "translation": "apartment",
+      "plural": "die Wohnungen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_wohnung.png"
+    },
+    {
+      "article": "das",
+      "word": "Haus",
+      "translation": "house",
+      "plural": "die Häuser",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_haus.png"
+    },
+    {
+      "article": "das",
+      "word": "Apartment",
+      "translation": "apartment",
+      "plural": "die Apartments",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_apartment.png"
+    },
+    {
+      "article": "der",
+      "word": "Wohnpark",
+      "translation": "residential complex",
+      "plural": "die Wohnparks",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_wohnpark.png"
+    },
+    {
+      "article": "der",
+      "word": "Wohnungsmarkt",
+      "translation": "housing market",
+      "plural": "die Wohnungsmärkte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_wohnungsmarkt.png"
+    },
+    {
+      "article": "das",
+      "word": "Zimmer",
+      "translation": "room",
+      "plural": "die Zimmer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_zimmer.png"
+    },
+    {
+      "article": "der",
+      "word": "Wohnraum",
+      "translation": "living space",
+      "plural": "die Wohnräume",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_wohnraum.png"
+    },
+    {
+      "article": "der",
+      "word": "Quadratmeter",
+      "translation": "square metre",
+      "plural": "die Quadratmeter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_quadratmeter.png"
+    },
+    {
+      "article": "der",
+      "word": "Aufzug",
+      "translation": "lift / elevator",
+      "plural": "die Aufzüge",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_aufzug.png"
+    },
+    {
+      "article": "der",
+      "word": "Stellplatz",
+      "translation": "parking space",
+      "plural": "die Stellplätze",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_stellplatz.png"
+    },
+    {
+      "article": "die",
+      "word": "Tiefgarage",
+      "translation": "underground garage",
+      "plural": "die Tiefgaragen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_tiefgarage.png"
+    },
+    {
+      "article": "die",
+      "word": "Nebenkosten",
+      "translation": "additional costs",
+      "plural": "die Nebenkosten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_nebenkosten.png"
+    },
+    {
+      "article": "die",
+      "word": "Miete",
+      "translation": "rent",
+      "plural": "die Mieten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_miete.png"
+    },
+    {
+      "article": "die",
+      "word": "Warmmiete",
+      "translation": "rent including additional costs",
+      "plural": "die Warmmieten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_warmmiete.png"
+    },
+    {
+      "article": "der",
+      "word": "Vermieter",
+      "translation": "landlord",
+      "plural": "die Vermieter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_vermieter.png"
+    },
+    {
+      "article": "der",
+      "word": "Kühlschrank",
+      "translation": "fridge",
+      "plural": "die Kühlschränke",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_kuehlschrank.png"
+    },
+    {
+      "article": "der",
+      "word": "Herd",
+      "translation": "cooker / stove",
+      "plural": "die Herde",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_herd.png"
+    },
+    {
+      "article": "die",
+      "word": "Blumen",
+      "translation": "flowers",
+      "plural": "die Blumen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_blumen.png"
+    },
+    {
+      "article": "die",
+      "word": "Terrasse",
+      "translation": "terrace",
+      "plural": "die Terrassen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_terrasse.png"
+    },
+    {
+      "article": "der",
+      "word": "Swimmingpool",
+      "translation": "swimming pool",
+      "plural": "die Swimmingpools",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_swimmingpool.png"
+    },
+    {
+      "article": "der",
+      "word": "Baum",
+      "translation": "tree",
+      "plural": "die Bäume",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_baum.png"
+    },
+    {
+      "article": "der",
+      "word": "Fluss",
+      "translation": "river",
+      "plural": "die Flüsse",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_fluss.png"
+    },
+    {
+      "article": "die",
+      "word": "Fabrik",
+      "translation": "factory",
+      "plural": "die Fabriken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/die_fabrik.png"
+    },
+    {
+      "article": "das",
+      "word": "Bauernhaus",
+      "translation": "farmhouse",
+      "plural": "die Bauernhäuser",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/das_bauernhaus.png"
+    },
+    {
+      "article": "der",
+      "word": "Stall",
+      "translation": "stable",
+      "plural": "die Ställe",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion2/der_stall.png"
+    },
+    {
+      "article": null,
+      "word": "möbliert",
+      "translation": "furnished",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "gemütlich",
+      "translation": "cosy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "groß",
+      "translation": "big",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "klein",
+      "translation": "small",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "schön",
+      "translation": "beautiful",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "toll",
+      "translation": "great",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "interessant",
+      "translation": "interesting",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "langweilig",
+      "translation": "boring",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "oben",
+      "translation": "upstairs / above",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "hinten",
+      "translation": "at the back",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "vorne",
+      "translation": "at the front",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "links",
+      "translation": "left",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "neben",
+      "translation": "next to",
+      "part_of_speech": "preposition"
+    },
+    {
+      "article": null,
+      "word": "umziehen",
+      "translation": "to move house",
+      "part_of_speech": "verb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Wie findest du Ottos Haus?",
+      "translation": "What do you think of Otto's house?"
+    },
+    {
+      "expression": "Ich finde ... interessant / langweilig.",
+      "translation": "I find ... interesting / boring."
+    },
+    {
+      "expression": "... mag ich besonders.",
+      "translation": "I particularly like ..."
+    },
+    {
+      "expression": "... mag ich gar nicht.",
+      "translation": "I don't like ... at all."
+    },
+    {
+      "expression": "... mag ich nicht so.",
+      "translation": "I don't like ... that much."
+    },
+    {
+      "expression": "Aber sein Haus ist schön.",
+      "translation": "But his house is beautiful."
+    },
+    {
+      "expression": "Vanillas Haus ist gemütlich.",
+      "translation": "Vanilla's house is cosy."
+    },
+    {
+      "expression": "Ihren Garten mag ich besonders.",
+      "translation": "I particularly like her garden."
+    },
+    {
+      "expression": "... sieht toll aus.",
+      "translation": "... looks great."
+    },
+    {
+      "expression": "... sieht nicht so schön aus.",
+      "translation": "... doesn't look that nice."
+    },
+    {
+      "expression": "Das Haus ist groß / klein und hat ... Zimmer.",
+      "translation": "The house is big / small and has ... rooms."
+    },
+    {
+      "expression": "Im Erdgeschoss sind drei Zimmer.",
+      "translation": "There are three rooms on the ground floor."
+    },
+    {
+      "expression": "Im ersten Stock sind drei Zimmer.",
+      "translation": "There are three rooms on the first floor."
+    },
+    {
+      "expression": "Hier vorne links ist die Küche.",
+      "translation": "The kitchen is here at the front on the left."
+    },
+    {
+      "expression": "Da hinten ist seine Garage.",
+      "translation": "His garage is back there."
+    },
+    {
+      "expression": "Neben dem Haus ist eine Garage.",
+      "translation": "There is a garage next to the house."
+    },
+    {
+      "expression": "Ich bin umgezogen.",
+      "translation": "I have moved house."
+    },
+    {
+      "expression": "Meine Wohnung ist ... m² groß.",
+      "translation": "My apartment is ... square metres."
+    },
+    {
+      "expression": "Meine Wohnung kostet ... Euro.",
+      "translation": "My apartment costs ... euros."
+    },
+    {
+      "expression": "Sie hat eine Küche und ein Bad.",
+      "translation": "It has a kitchen and a bathroom."
+    },
+    {
+      "expression": "Toll ist: Die Küche ist sehr groß.",
+      "translation": "The great thing is: the kitchen is very big."
+    },
+    {
+      "expression": "Leider hat das Bad kein Fenster.",
+      "translation": "Unfortunately, the bathroom has no window."
+    },
+    {
+      "expression": "Herzliche Grüße.",
+      "translation": "Best wishes."
+    },
+    {
+      "expression": "Liebe Grüße.",
+      "translation": "Kind regards."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Possessive articles: sein and ihr",
+      "explanation": "Sein means his and ihr means her. The ending depends on the gender and number of the possessed noun and its grammatical case.",
+      "examples": [
+        {
+          "german": "Sein Balkon ist schön.",
+          "english": "His balcony is beautiful."
+        },
+        {
+          "german": "Sein Haus ist schön.",
+          "english": "His house is beautiful."
+        },
+        {
+          "german": "Seine Garage ist groß.",
+          "english": "His garage is big."
+        },
+        {
+          "german": "Seine Kinder sind nett.",
+          "english": "His children are nice."
+        },
+        {
+          "german": "Ihr Balkon ist schön.",
+          "english": "Her balcony is beautiful."
+        },
+        {
+          "german": "Ihre Garage ist groß.",
+          "english": "Her garage is big."
+        }
+      ]
+    },
+    {
+      "title": "Possessive articles in nominative and accusative",
+      "explanation": "In the nominative, the forms are sein, seine and sein depending on the noun. In the accusative, masculine nouns take the ending -en: seinen or ihren. Feminine, neuter and plural forms remain unchanged.",
+      "examples": [
+        {
+          "german": "Da ist sein Balkon.",
+          "english": "There is his balcony."
+        },
+        {
+          "german": "Ich mag seinen Balkon.",
+          "english": "I like his balcony."
+        },
+        {
+          "german": "Ich mag sein Haus.",
+          "english": "I like his house."
+        },
+        {
+          "german": "Ich mag seine Garage.",
+          "english": "I like his garage."
+        },
+        {
+          "german": "Ich mag ihren Garten.",
+          "english": "I like her garden."
+        }
+      ]
+    },
+    {
+      "title": "Genitive with proper names",
+      "explanation": "To express possession with a person's name, add -s to the name. This construction is commonly used with names ending in a consonant. An alternative is von + dative.",
+      "examples": [
+        {
+          "german": "Ottos Haus",
+          "english": "Otto's house."
+        },
+        {
+          "german": "Ottos Nachbarin",
+          "english": "Otto's neighbour."
+        },
+        {
+          "german": "Vanillas Garten",
+          "english": "Vanilla's garden."
+        },
+        {
+          "german": "Die Nachbarin von Otto.",
+          "english": "Otto's neighbour."
+        },
+        {
+          "german": "Der Garten von Vanilla.",
+          "english": "Vanilla's garden."
+        }
+      ]
+    }
+  ]
+}

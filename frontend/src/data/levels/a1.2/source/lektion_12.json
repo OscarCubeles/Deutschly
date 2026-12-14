@@ -8,175 +8,200 @@
       "word": "Fest",
       "translation": "celebration, festival",
       "plural": "die Feste",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_fest.png"
     },
     {
       "article": "die",
       "word": "Feier",
       "translation": "celebration, party",
       "plural": "die Feiern",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_feier.png"
     },
     {
       "article": "der",
       "word": "Geburtstag",
       "translation": "birthday",
       "plural": "die Geburtstage",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_geburtstag.png"
     },
     {
       "article": "die",
       "word": "Hochzeit",
       "translation": "wedding",
       "plural": "die Hochzeiten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_hochzeit.png"
     },
     {
       "article": "der",
       "word": "Karneval",
       "translation": "carnival",
       "plural": "die Karnevale",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_karneval.png"
     },
     {
       "article": "das",
       "word": "Weihnachten",
       "translation": "Christmas",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_weihnachten.png"
     },
     {
       "article": "der",
       "word": "Heiligabend",
       "translation": "Christmas Eve",
       "plural": "die Heiligabende",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_heiligabend.png"
     },
     {
       "article": "das",
       "word": "Silvester",
       "translation": "New Year's Eve",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_silvester.png"
     },
     {
       "article": "das",
       "word": "Neujahr",
       "translation": "New Year",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_neujahr.png"
     },
     {
       "article": "das",
       "word": "Ostern",
       "translation": "Easter",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_ostern.png"
     },
     {
       "article": "die",
       "word": "Überraschungsparty",
       "translation": "surprise party",
       "plural": "die Überraschungspartys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_ueberraschungsparty.png"
     },
     {
       "article": "die",
       "word": "Einweihungsparty",
       "translation": "housewarming party",
       "plural": "die Einweihungspartys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_einweihungsparty.png"
     },
     {
       "article": "das",
       "word": "Lieblingsfest",
       "translation": "favourite celebration",
       "plural": "die Lieblingsfeste",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_lieblingsfest.png"
     },
     {
       "article": "die",
       "word": "Einladung",
       "translation": "invitation",
       "plural": "die Einladungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_einladung.png"
     },
     {
       "article": "der",
       "word": "Glückwunsch",
       "translation": "congratulation",
       "plural": "die Glückwünsche",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_glueckwunsch.png"
     },
     {
       "article": "das",
       "word": "Geschenk",
       "translation": "present, gift",
       "plural": "die Geschenke",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_geschenk.png"
     },
     {
       "article": "der",
       "word": "Gutschein",
       "translation": "voucher, gift certificate",
       "plural": "die Gutscheine",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_gutschein.png"
     },
     {
       "article": "das",
       "word": "Konzertticket",
       "translation": "concert ticket",
       "plural": "die Konzerttickets",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_konzertticket.png"
     },
     {
       "article": "das",
       "word": "Feuerwerk",
       "translation": "fireworks",
       "plural": "die Feuerwerke",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_feuerwerk.png"
     },
     {
       "article": "das",
       "word": "Getränk",
       "translation": "drink, beverage",
       "plural": "die Getränke",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_getraenk.png"
     },
     {
       "article": "das",
       "word": "Essen",
       "translation": "food, meal",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_essen.png"
     },
     {
       "article": "die",
       "word": "Abschlussprüfung",
       "translation": "final examination",
       "plural": "die Abschlussprüfungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_abschlusspruefung.png"
     },
     {
       "article": "das",
       "word": "Fitnessstudio",
       "translation": "gym, fitness studio",
       "plural": "die Fitnessstudios",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_fitnessstudio.png"
     },
     {
       "article": "der",
       "word": "Bekannte",
       "translation": "acquaintance (male)",
       "plural": "die Bekannten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_bekannte.png"
     },
     {
       "article": "die",
       "word": "Bekannte",
       "translation": "acquaintance (female)",
       "plural": "die Bekannten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_bekannte.png"
     },
     {
       "article": null,

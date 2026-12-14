@@ -1,0 +1,229 @@
+{
+  "id": 10,
+  "title": "Ich steige jetzt in die U-Bahn ein.",
+  "pages": "57–60",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Bahnhof",
+      "translation": "train station"
+    },
+    {
+      "article": "der",
+      "word": "Flughafen",
+      "translation": "airport"
+    },
+    {
+      "article": "die",
+      "word": "S-Bahn",
+      "translation": "urban/suburban train"
+    },
+    {
+      "article": "der",
+      "word": "Bus",
+      "translation": "bus"
+    },
+    {
+      "article": "der",
+      "word": "Zug",
+      "translation": "train"
+    },
+    {
+      "article": "die",
+      "word": "Straßenbahn",
+      "translation": "tram"
+    },
+    {
+      "article": "die",
+      "word": "U-Bahn",
+      "translation": "underground / metro"
+    },
+    {
+      "article": "das",
+      "word": "Flugzeug",
+      "translation": "airplane"
+    },
+    {
+      "article": "das",
+      "word": "Gleis",
+      "translation": "platform / track"
+    },
+    {
+      "article": "der",
+      "word": "Bahnsteig",
+      "translation": "platform"
+    },
+    {
+      "article": "der",
+      "word": "Koffer",
+      "translation": "suitcase"
+    },
+    {
+      "article": "die",
+      "word": "Tasche",
+      "translation": "bag"
+    },
+    {
+      "article": "das",
+      "word": "Gepäck",
+      "translation": "luggage"
+    },
+    {
+      "article": "die",
+      "word": "Haltestelle",
+      "translation": "stop"
+    },
+    {
+      "article": "das",
+      "word": "Taxi",
+      "translation": "taxi"
+    },
+    {
+      "article": null,
+      "word": "einsteigen",
+      "translation": "to get on / board"
+    },
+    {
+      "article": null,
+      "word": "aussteigen",
+      "translation": "to get off"
+    },
+    {
+      "article": null,
+      "word": "umsteigen",
+      "translation": "to change (trains/buses)"
+    },
+    {
+      "article": null,
+      "word": "abfahren",
+      "translation": "to depart"
+    },
+    {
+      "article": null,
+      "word": "ankommen",
+      "translation": "to arrive"
+    },
+    {
+      "article": null,
+      "word": "anrufen",
+      "translation": "to call"
+    },
+    {
+      "article": null,
+      "word": "abholen",
+      "translation": "to pick up"
+    },
+    {
+      "article": null,
+      "word": "mitbringen",
+      "translation": "to bring along"
+    },
+    {
+      "article": null,
+      "word": "fernsehen",
+      "translation": "to watch television"
+    },
+    {
+      "article": null,
+      "word": "nehmen",
+      "translation": "to take"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Ich steige jetzt in die U-Bahn ein.",
+      "translation": "I'm getting on the underground now."
+    },
+    {
+      "expression": "In vierzig Minuten komme ich zu Hause an.",
+      "translation": "I'll arrive home in forty minutes."
+    },
+    {
+      "expression": "Wo fährt der Zug nach München ab?",
+      "translation": "Where does the train to Munich depart from?"
+    },
+    {
+      "expression": "Auf Gleis 10.",
+      "translation": "On platform 10."
+    },
+    {
+      "expression": "Wo steigen wir aus?",
+      "translation": "Where do we get off?"
+    },
+    {
+      "expression": "Wo steigst du um?",
+      "translation": "Where do you change trains?"
+    },
+    {
+      "expression": "Nächster Halt: Innsbrucker Ring.",
+      "translation": "Next stop: Innsbrucker Ring."
+    },
+    {
+      "expression": "Bitte zurückbleiben!",
+      "translation": "Please stand back!"
+    },
+    {
+      "expression": "Wann kommst du an?",
+      "translation": "When do you arrive?"
+    },
+    {
+      "expression": "Holst du mich am Bahnhof ab?",
+      "translation": "Will you pick me up at the station?"
+    },
+    {
+      "expression": "Also dann, auf Wiedersehen!",
+      "translation": "Well then, goodbye!"
+    },
+    {
+      "expression": "Mach's gut! / Pass auf dich auf!",
+      "translation": "Take care!"
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Separable verbs",
+      "explanation": "Some German verbs have a separable prefix. In a main clause, the conjugated verb stays in position 2 and the prefix moves to the end.",
+      "examples": [
+        {
+          "german": "Ich steige in die U-Bahn ein.",
+          "translation": "I get on the underground."
+        },
+        {
+          "german": "Ich rufe dich an.",
+          "translation": "I call you."
+        },
+        {
+          "german": "Wann kommst du an?",
+          "translation": "When do you arrive?"
+        }
+      ]
+    },
+    {
+      "title": "Separable verbs in questions",
+      "explanation": "In W-questions and yes/no questions, the separable prefix still appears at the end of the clause.",
+      "examples": [
+        {
+          "german": "Wann rufst du mich an?",
+          "translation": "When will you call me?"
+        },
+        {
+          "german": "Steigst du hier aus?",
+          "translation": "Are you getting off here?"
+        }
+      ]
+    },
+    {
+      "title": "Public transport announcements and questions",
+      "explanation": "Use Wo fährt ... ab? to ask where a train departs, Wo steigen wir aus? to ask where to get off, and Auf Gleis ... to give the platform.",
+      "examples": [
+        {
+          "german": "Der Zug fährt auf Gleis 10 ab.",
+          "translation": "The train departs from platform 10."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

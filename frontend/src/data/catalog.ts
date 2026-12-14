@@ -54,6 +54,7 @@ export interface GermanLevel {
   label: string
   name: string
   description: string
+  comingSoon?: boolean
   topics: Topic[]
 }
 
@@ -114,6 +115,7 @@ export const levels: GermanLevel[] = [
     label: 'A2.1',
     name: 'Everyday conversations',
     description: 'Share more about your routines, plans, and preferences.',
+    comingSoon: true,
     topics: [
       { id: 'food-and-drink', title: 'Food and drink', description: 'Order, shop, and talk about what you like.', icon: '◇' },
       { id: 'daily-routines', title: 'Daily routines', description: 'Describe a typical day from morning to night.', icon: '↻' },
@@ -124,6 +126,7 @@ export const levels: GermanLevel[] = [
     label: 'A2.2',
     name: 'Ready for more',
     description: 'Practise the German you need for new situations.',
+    comingSoon: true,
     topics: [
       { id: 'travel', title: 'Travel', description: 'Make plans and find your way on a trip.', icon: '↗' },
       { id: 'health-and-appointments', title: 'Health and appointments', description: 'Describe how you feel and arrange a visit.', icon: '+' },

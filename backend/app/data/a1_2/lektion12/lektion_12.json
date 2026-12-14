@@ -1,0 +1,580 @@
+{
+  "id": 12,
+  "title": "Celebrations and Holidays",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Fest",
+      "translation": "celebration, festival",
+      "plural": "die Feste",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_fest.png"
+    },
+    {
+      "article": "die",
+      "word": "Feier",
+      "translation": "celebration, party",
+      "plural": "die Feiern",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_feier.png"
+    },
+    {
+      "article": "der",
+      "word": "Geburtstag",
+      "translation": "birthday",
+      "plural": "die Geburtstage",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_geburtstag.png"
+    },
+    {
+      "article": "die",
+      "word": "Hochzeit",
+      "translation": "wedding",
+      "plural": "die Hochzeiten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_hochzeit.png"
+    },
+    {
+      "article": "der",
+      "word": "Karneval",
+      "translation": "carnival",
+      "plural": "die Karnevale",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_karneval.png"
+    },
+    {
+      "article": "das",
+      "word": "Weihnachten",
+      "translation": "Christmas",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_weihnachten.png"
+    },
+    {
+      "article": "der",
+      "word": "Heiligabend",
+      "translation": "Christmas Eve",
+      "plural": "die Heiligabende",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_heiligabend.png"
+    },
+    {
+      "article": "das",
+      "word": "Silvester",
+      "translation": "New Year's Eve",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_silvester.png"
+    },
+    {
+      "article": "das",
+      "word": "Neujahr",
+      "translation": "New Year",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_neujahr.png"
+    },
+    {
+      "article": "das",
+      "word": "Ostern",
+      "translation": "Easter",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_ostern.png"
+    },
+    {
+      "article": "die",
+      "word": "Überraschungsparty",
+      "translation": "surprise party",
+      "plural": "die Überraschungspartys",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_ueberraschungsparty.png"
+    },
+    {
+      "article": "die",
+      "word": "Einweihungsparty",
+      "translation": "housewarming party",
+      "plural": "die Einweihungspartys",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_einweihungsparty.png"
+    },
+    {
+      "article": "das",
+      "word": "Lieblingsfest",
+      "translation": "favourite celebration",
+      "plural": "die Lieblingsfeste",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_lieblingsfest.png"
+    },
+    {
+      "article": "die",
+      "word": "Einladung",
+      "translation": "invitation",
+      "plural": "die Einladungen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_einladung.png"
+    },
+    {
+      "article": "der",
+      "word": "Glückwunsch",
+      "translation": "congratulation",
+      "plural": "die Glückwünsche",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_glueckwunsch.png"
+    },
+    {
+      "article": "das",
+      "word": "Geschenk",
+      "translation": "present, gift",
+      "plural": "die Geschenke",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_geschenk.png"
+    },
+    {
+      "article": "der",
+      "word": "Gutschein",
+      "translation": "voucher, gift certificate",
+      "plural": "die Gutscheine",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_gutschein.png"
+    },
+    {
+      "article": "das",
+      "word": "Konzertticket",
+      "translation": "concert ticket",
+      "plural": "die Konzerttickets",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_konzertticket.png"
+    },
+    {
+      "article": "das",
+      "word": "Feuerwerk",
+      "translation": "fireworks",
+      "plural": "die Feuerwerke",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_feuerwerk.png"
+    },
+    {
+      "article": "das",
+      "word": "Getränk",
+      "translation": "drink, beverage",
+      "plural": "die Getränke",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_getraenk.png"
+    },
+    {
+      "article": "das",
+      "word": "Essen",
+      "translation": "food, meal",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_essen.png"
+    },
+    {
+      "article": "die",
+      "word": "Abschlussprüfung",
+      "translation": "final examination",
+      "plural": "die Abschlussprüfungen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_abschlusspruefung.png"
+    },
+    {
+      "article": "das",
+      "word": "Fitnessstudio",
+      "translation": "gym, fitness studio",
+      "plural": "die Fitnessstudios",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/das_fitnessstudio.png"
+    },
+    {
+      "article": "der",
+      "word": "Bekannte",
+      "translation": "acquaintance (male)",
+      "plural": "die Bekannten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/der_bekannte.png"
+    },
+    {
+      "article": "die",
+      "word": "Bekannte",
+      "translation": "acquaintance (female)",
+      "plural": "die Bekannten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion12/die_bekannte.png"
+    },
+    {
+      "article": null,
+      "word": "feiern",
+      "translation": "to celebrate",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gratulieren",
+      "translation": "to congratulate",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "einladen",
+      "translation": "to invite",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "schenken",
+      "translation": "to give as a present",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "bekommen",
+      "translation": "to receive, to get",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "mitbringen",
+      "translation": "to bring along",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "tanzen",
+      "translation": "to dance",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "bestehen",
+      "translation": "to pass (an exam)",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "einziehen",
+      "translation": "to move in",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "glücklich",
+      "translation": "happy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "zufrieden",
+      "translation": "satisfied",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "gern",
+      "translation": "gladly, with pleasure",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "am liebsten",
+      "translation": "most of all, preferably",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": null,
+      "word": "nächstes",
+      "translation": "next",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "abends",
+      "translation": "in the evening",
+      "part_of_speech": "adverb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Das müssen wir unbedingt feiern!",
+      "translation": "We absolutely have to celebrate that!"
+    },
+    {
+      "expression": "Ich würde am liebsten jeden Tag feiern.",
+      "translation": "I would prefer to celebrate every day."
+    },
+    {
+      "expression": "Was feiern Sie gern?",
+      "translation": "What do you like celebrating?"
+    },
+    {
+      "expression": "Am liebsten feiere ich meinen Geburtstag.",
+      "translation": "I most like celebrating my birthday."
+    },
+    {
+      "expression": "Wann hast du Geburtstag?",
+      "translation": "When is your birthday?"
+    },
+    {
+      "expression": "Am 15. Juni.",
+      "translation": "On the 15th of June."
+    },
+    {
+      "expression": "Was machst du am liebsten?",
+      "translation": "What do you like doing most?"
+    },
+    {
+      "expression": "Ich mache am liebsten eine Party.",
+      "translation": "I most like having a party."
+    },
+    {
+      "expression": "Herzlichen Glückwunsch!",
+      "translation": "Congratulations!"
+    },
+    {
+      "expression": "Frohe Weihnachten!",
+      "translation": "Merry Christmas!"
+    },
+    {
+      "expression": "Gutes neues Jahr!",
+      "translation": "Happy New Year!"
+    },
+    {
+      "expression": "Frohes neues Jahr!",
+      "translation": "Happy New Year!"
+    },
+    {
+      "expression": "Alles Gute!",
+      "translation": "All the best!"
+    },
+    {
+      "expression": "Gut gemacht!",
+      "translation": "Well done!"
+    },
+    {
+      "expression": "Ich würde dich gern ins Kino einladen.",
+      "translation": "I would like to invite you to the cinema."
+    },
+    {
+      "expression": "Wir würden das gern mit dir feiern.",
+      "translation": "We would like to celebrate that with you."
+    },
+    {
+      "expression": "Ich würde gern eine Reise machen.",
+      "translation": "I would like to go on a trip."
+    },
+    {
+      "expression": "Ich würde am liebsten meine Freundin mitnehmen.",
+      "translation": "I would most like to take my girlfriend with me."
+    },
+    {
+      "expression": "Ich würde gern meine Freunde einladen.",
+      "translation": "I would like to invite my friends."
+    },
+    {
+      "expression": "Am liebsten nach Indien.",
+      "translation": "Preferably to India."
+    },
+    {
+      "expression": "Wir würden uns sehr freuen!",
+      "translation": "We would be very happy!"
+    },
+    {
+      "expression": "Bitte antworte uns bis zum 15. Juli.",
+      "translation": "Please reply to us by the 15th of July."
+    },
+    {
+      "expression": "Essen müsst ihr bitte mitbringen.",
+      "translation": "Please bring the food yourselves."
+    },
+    {
+      "expression": "Getränke haben wir.",
+      "translation": "We have the drinks."
+    },
+    {
+      "expression": "Was schenken/bekommen Sie gern?",
+      "translation": "What do you like giving/receiving as a present?"
+    },
+    {
+      "expression": "Am liebsten bekomme ich Konzerttickets.",
+      "translation": "I most like receiving concert tickets."
+    },
+    {
+      "expression": "Ich schenke gern ...",
+      "translation": "I like giving ... as a present."
+    },
+    {
+      "expression": "Heute ist der achte Januar.",
+      "translation": "Today is the eighth of January."
+    },
+    {
+      "expression": "Am achten Januar.",
+      "translation": "On the eighth of January."
+    },
+    {
+      "expression": "Vom achten bis (zum) achtzehnten Januar.",
+      "translation": "From the eighth to the eighteenth of January."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Konjunktiv II with würde",
+      "explanation": "The würde form is used to express wishes, hypothetical situations and things that someone would like to do. It often corresponds to 'would' in English.",
+      "structure": "Subject + conjugated würde + other information + infinitive at the end.",
+      "conjugation": [
+        {
+          "pronoun": "ich",
+          "form": "würde"
+        },
+        {
+          "pronoun": "du",
+          "form": "würdest"
+        },
+        {
+          "pronoun": "er/sie/es",
+          "form": "würde"
+        },
+        {
+          "pronoun": "wir",
+          "form": "würden"
+        },
+        {
+          "pronoun": "ihr",
+          "form": "würdet"
+        },
+        {
+          "pronoun": "sie/Sie",
+          "form": "würden"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Ich würde gern eine Reise machen.",
+          "translation": "I would like to go on a trip."
+        },
+        {
+          "german": "Ich würde am liebsten meine Freundin mitnehmen.",
+          "translation": "I would most like to take my girlfriend with me."
+        },
+        {
+          "german": "Wir würden das gern mit dir feiern.",
+          "translation": "We would like to celebrate that with you."
+        },
+        {
+          "german": "Was würdest du gern machen?",
+          "translation": "What would you like to do?"
+        },
+        {
+          "german": "Ich würde gern meine Freunde einladen.",
+          "translation": "I would like to invite my friends."
+        }
+      ]
+    },
+    {
+      "title": "Ordinal numbers (Ordinalzahlen)",
+      "explanation": "Ordinal numbers are used to express dates and the order of things. In dates, they are written with a full stop after the number.",
+      "formation": [
+        {
+          "range": "1–19",
+          "rule": "Usually add -te",
+          "examples": [
+            {
+              "number": "1.",
+              "german": "der erste",
+              "translation": "the first"
+            },
+            {
+              "number": "2.",
+              "german": "der zweite",
+              "translation": "the second"
+            },
+            {
+              "number": "3.",
+              "german": "der dritte",
+              "translation": "the third"
+            },
+            {
+              "number": "4.",
+              "german": "der vierte",
+              "translation": "the fourth"
+            },
+            {
+              "number": "5.",
+              "german": "der fünfte",
+              "translation": "the fifth"
+            },
+            {
+              "number": "6.",
+              "german": "der sechste",
+              "translation": "the sixth"
+            },
+            {
+              "number": "7.",
+              "german": "der siebte",
+              "translation": "the seventh"
+            },
+            {
+              "number": "8.",
+              "german": "der achte",
+              "translation": "the eighth"
+            },
+            {
+              "number": "9.",
+              "german": "der neunte",
+              "translation": "the ninth"
+            }
+          ]
+        },
+        {
+          "range": "From 20 onwards",
+          "rule": "Add -ste",
+          "examples": [
+            {
+              "number": "20.",
+              "german": "der zwanzigste",
+              "translation": "the twentieth"
+            },
+            {
+              "number": "21.",
+              "german": "der einundzwanzigste",
+              "translation": "the twenty-first"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "german": "Heute ist der achte Januar.",
+          "translation": "Today is the eighth of January."
+        },
+        {
+          "german": "Am achten Januar.",
+          "translation": "On the eighth of January."
+        },
+        {
+          "german": "Vom achten bis zum achtzehnten Januar.",
+          "translation": "From the eighth to the eighteenth of January."
+        }
+      ],
+      "important_note": "When an ordinal number is used after am, it takes the ending -en: am ersten Mai, am achten Januar, am zwanzigsten Dezember."
+    },
+    {
+      "title": "Dates with ordinal numbers",
+      "explanation": "When saying the date, use the ordinal number. The form changes depending on whether the date is used as the subject or after a preposition.",
+      "examples": [
+        {
+          "german": "Heute ist der erste Mai.",
+          "translation": "Today is the first of May."
+        },
+        {
+          "german": "Die Party ist am vierten Mai.",
+          "translation": "The party is on the fourth of May."
+        },
+        {
+          "german": "Die Überraschungsparty ist am sechzehnten Oktober.",
+          "translation": "The surprise party is on the sixteenth of October."
+        }
+      ]
+    }
+  ]
+}

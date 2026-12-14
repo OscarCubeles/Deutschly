@@ -1,0 +1,331 @@
+{
+  "id": 12,
+  "title": "Was ist denn hier passiert?",
+  "pages": "65–68",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Fest",
+      "translation": "celebration / festival"
+    },
+    {
+      "article": "der",
+      "word": "Geburtstag",
+      "translation": "birthday"
+    },
+    {
+      "article": "die",
+      "word": "Hochzeit",
+      "translation": "wedding"
+    },
+    {
+      "article": "das",
+      "word": "Silvester",
+      "translation": "New Year's Eve"
+    },
+    {
+      "article": "der",
+      "word": "Karneval",
+      "translation": "carnival"
+    },
+    {
+      "article": "das",
+      "word": "Oktoberfest",
+      "translation": "Oktoberfest"
+    },
+    {
+      "article": "das",
+      "word": "Festival",
+      "translation": "festival"
+    },
+    {
+      "article": "der",
+      "word": "Besucher",
+      "translation": "visitor"
+    },
+    {
+      "article": "der",
+      "word": "Monat",
+      "translation": "month"
+    },
+    {
+      "article": "der",
+      "word": "Januar",
+      "translation": "January"
+    },
+    {
+      "article": "der",
+      "word": "Februar",
+      "translation": "February"
+    },
+    {
+      "article": "der",
+      "word": "März",
+      "translation": "March"
+    },
+    {
+      "article": "der",
+      "word": "April",
+      "translation": "April"
+    },
+    {
+      "article": "der",
+      "word": "Mai",
+      "translation": "May"
+    },
+    {
+      "article": "der",
+      "word": "Juni",
+      "translation": "June"
+    },
+    {
+      "article": "der",
+      "word": "Juli",
+      "translation": "July"
+    },
+    {
+      "article": "der",
+      "word": "August",
+      "translation": "August"
+    },
+    {
+      "article": "der",
+      "word": "September",
+      "translation": "September"
+    },
+    {
+      "article": "der",
+      "word": "Oktober",
+      "translation": "October"
+    },
+    {
+      "article": "der",
+      "word": "November",
+      "translation": "November"
+    },
+    {
+      "article": "der",
+      "word": "Dezember",
+      "translation": "December"
+    },
+    {
+      "article": "der",
+      "word": "Frühling",
+      "translation": "spring"
+    },
+    {
+      "article": "der",
+      "word": "Sommer",
+      "translation": "summer"
+    },
+    {
+      "article": "der",
+      "word": "Herbst",
+      "translation": "autumn"
+    },
+    {
+      "article": "der",
+      "word": "Winter",
+      "translation": "winter"
+    },
+    {
+      "article": null,
+      "word": "feiern",
+      "translation": "to celebrate"
+    },
+    {
+      "article": null,
+      "word": "tanzen",
+      "translation": "to dance"
+    },
+    {
+      "article": null,
+      "word": "singen",
+      "translation": "to sing"
+    },
+    {
+      "article": null,
+      "word": "essen",
+      "translation": "to eat"
+    },
+    {
+      "article": null,
+      "word": "trinken",
+      "translation": "to drink"
+    },
+    {
+      "article": null,
+      "word": "treffen",
+      "translation": "to meet"
+    },
+    {
+      "article": null,
+      "word": "fliegen",
+      "translation": "to fly"
+    },
+    {
+      "article": null,
+      "word": "fahren",
+      "translation": "to travel / drive"
+    },
+    {
+      "article": null,
+      "word": "kommen",
+      "translation": "to come"
+    },
+    {
+      "article": null,
+      "word": "gehen",
+      "translation": "to go"
+    },
+    {
+      "article": null,
+      "word": "ankommen",
+      "translation": "to arrive"
+    },
+    {
+      "article": null,
+      "word": "einsteigen",
+      "translation": "to get on / board"
+    },
+    {
+      "article": null,
+      "word": "seit",
+      "translation": "since / for"
+    },
+    {
+      "article": null,
+      "word": "vor",
+      "translation": "ago / before"
+    },
+    {
+      "article": null,
+      "word": "dauern",
+      "translation": "to last"
+    },
+    {
+      "article": null,
+      "word": "stattfinden",
+      "translation": "to take place"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was ist denn hier passiert?",
+      "translation": "What happened here?"
+    },
+    {
+      "expression": "Wann haben Sie das letzte Mal gefeiert?",
+      "translation": "When was the last time you celebrated?"
+    },
+    {
+      "expression": "Ich habe letzte Woche Geburtstag gefeiert.",
+      "translation": "I celebrated my birthday last week."
+    },
+    {
+      "expression": "Das Oktoberfest gibt es seit 1810.",
+      "translation": "Oktoberfest has existed since 1810."
+    },
+    {
+      "expression": "Das Fest ist im September/Oktober.",
+      "translation": "The festival is in September/October."
+    },
+    {
+      "expression": "Es dauert zwei Wochen.",
+      "translation": "It lasts two weeks."
+    },
+    {
+      "expression": "Wie viele Besucher hat das Fest?",
+      "translation": "How many visitors does the festival have?"
+    },
+    {
+      "expression": "Ich möchte gern Silvester in Berlin feiern.",
+      "translation": "I would like to celebrate New Year's Eve in Berlin."
+    },
+    {
+      "expression": "Henry ist vor drei Monaten nach Hamburg gekommen.",
+      "translation": "Henry came to Hamburg three months ago."
+    },
+    {
+      "expression": "Letztes Jahr ist er zum Oktoberfest geflogen.",
+      "translation": "Last year he flew to Oktoberfest."
+    },
+    {
+      "expression": "Das Festival hat ihnen gut gefallen.",
+      "translation": "They liked the festival."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Perfekt with sein",
+      "explanation": "Some verbs of movement or change of state form the Perfekt with sein plus the past participle. The lesson includes kommen, fliegen, fahren and gehen, as well as separable movement verbs.",
+      "examples": [
+        {
+          "german": "Er ist nach Hamburg gekommen.",
+          "translation": "He came to Hamburg."
+        },
+        {
+          "german": "Sie ist nach München geflogen.",
+          "translation": "She flew to Munich."
+        },
+        {
+          "german": "Wir sind nach Hause gegangen.",
+          "translation": "We went home."
+        },
+        {
+          "german": "Der Zug ist angekommen.",
+          "translation": "The train arrived."
+        }
+      ]
+    },
+    {
+      "title": "Perfekt with haben or sein",
+      "explanation": "Use haben with many activity verbs, and sein with the movement/change-of-state verbs taught in this lesson. Learn the auxiliary together with each verb.",
+      "examples": [
+        {
+          "german": "Wir haben getanzt.",
+          "translation": "We danced."
+        },
+        {
+          "german": "Er ist geflogen.",
+          "translation": "He flew."
+        }
+      ]
+    },
+    {
+      "title": "Temporal preposition im",
+      "explanation": "Use im with months and seasons to say when an event takes place.",
+      "examples": [
+        {
+          "german": "im Oktober",
+          "translation": "in October"
+        },
+        {
+          "german": "im Herbst",
+          "translation": "in autumn"
+        },
+        {
+          "german": "im März",
+          "translation": "in March"
+        }
+      ]
+    },
+    {
+      "title": "Talking about festivals and duration",
+      "explanation": "Use seit + date/year to say since when something has existed, and dauert to state how long an event lasts.",
+      "examples": [
+        {
+          "german": "Das Oktoberfest gibt es seit 1810.",
+          "translation": "Oktoberfest has existed since 1810."
+        },
+        {
+          "german": "Das Fest dauert zwei Wochen.",
+          "translation": "The festival lasts two weeks."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

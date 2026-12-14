@@ -8,259 +8,296 @@
       "word": "Wetter",
       "translation": "weather",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_wetter.png"
     },
     {
       "article": "die",
       "word": "Sonne",
       "translation": "sun",
       "plural": "die Sonnen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_sonne.png"
     },
     {
       "article": "der",
       "word": "Wind",
       "translation": "wind",
       "plural": "die Winde",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_wind.png"
     },
     {
       "article": "der",
       "word": "Nebel",
       "translation": "fog",
       "plural": "die Nebel",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_nebel.png"
     },
     {
       "article": "der",
       "word": "Schnee",
       "translation": "snow",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_schnee.png"
     },
     {
       "article": "das",
       "word": "Gewitter",
       "translation": "thunderstorm",
       "plural": "die Gewitter",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_gewitter.png"
     },
     {
       "article": "der",
       "word": "Sturm",
       "translation": "storm",
       "plural": "die Stürme",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_sturm.png"
     },
     {
       "article": "der",
       "word": "Himmel",
       "translation": "sky",
       "plural": "die Himmel",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_himmel.png"
     },
     {
       "article": "die",
       "word": "Wolke",
       "translation": "cloud",
       "plural": "die Wolken",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_wolke.png"
     },
     {
       "article": "der",
       "word": "Grad",
       "translation": "degree",
       "plural": "die Grade",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_grad.png"
     },
     {
       "article": "die",
       "word": "Temperatur",
       "translation": "temperature",
       "plural": "die Temperaturen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_temperatur.png"
     },
     {
       "article": "das",
       "word": "Unwetter",
       "translation": "severe storm, bad weather",
       "plural": "die Unwetter",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_unwetter.png"
     },
     {
       "article": "der",
       "word": "Regen",
       "translation": "rain",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_regen.png"
     },
     {
       "article": "der",
       "word": "Neuschnee",
       "translation": "fresh snow",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_neuschnee.png"
     },
     {
       "article": "der",
       "word": "Frühling",
       "translation": "spring",
       "plural": "die Frühlinge",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_fruehling.png"
     },
     {
       "article": "der",
       "word": "Sommerurlaub",
       "translation": "summer holiday",
       "plural": "die Sommerurlaube",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_sommerurlaub.png"
     },
     {
       "article": "der",
       "word": "Kurzurlaub",
       "translation": "short holiday",
       "plural": "die Kurzurlaube",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_kurzurlaub.png"
     },
     {
       "article": "der",
       "word": "Urlaub",
       "translation": "holiday, vacation",
       "plural": "die Urlaube",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_urlaub.png"
     },
     {
       "article": "das",
       "word": "Wohnmobil",
       "translation": "motorhome, camper van",
       "plural": "die Wohnmobile",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_wohnmobil.png"
     },
     {
       "article": "der",
       "word": "Campingstuhl",
       "translation": "camping chair",
       "plural": "die Campingstühle",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_campingstuhl.png"
     },
     {
       "article": "die",
       "word": "Ferienwohnung",
       "translation": "holiday apartment",
       "plural": "die Ferienwohnungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_ferienwohnung.png"
     },
     {
       "article": "das",
       "word": "Dach",
       "translation": "roof",
       "plural": "die Dächer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_dach.png"
     },
     {
       "article": "der",
       "word": "Reiseführer",
       "translation": "travel guide",
       "plural": "die Reiseführer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_reisefuehrer.png"
     },
     {
       "article": "das",
       "word": "Mittelmeer",
       "translation": "Mediterranean Sea",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_mittelmeer.png"
     },
     {
       "article": "die",
       "word": "Ostsee",
       "translation": "Baltic Sea",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_ostsee.png"
     },
     {
       "article": "das",
       "word": "Ziel",
       "translation": "destination, goal",
       "plural": "die Ziele",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_ziel.png"
     },
     {
       "article": "der",
       "word": "Norden",
       "translation": "north",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_norden.png"
     },
     {
       "article": "der",
       "word": "Süden",
       "translation": "south",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_sueden.png"
     },
     {
       "article": "der",
       "word": "Osten",
       "translation": "east",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_osten.png"
     },
     {
       "article": "der",
       "word": "Westen",
       "translation": "west",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_westen.png"
     },
     {
       "article": "das",
       "word": "Problem",
       "translation": "problem",
       "plural": "die Probleme",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_problem.png"
     },
     {
       "article": "der",
       "word": "Problemurlaub",
       "translation": "holiday disaster, problematic holiday",
       "plural": "die Problemurlaube",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/der_problemurlaub.png"
     },
     {
       "article": "das",
       "word": "Problemurlaubs-Blog",
       "translation": "holiday-disaster blog",
       "plural": "die Problemurlaubs-Blogs",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_problemurlaubs_blog.png"
     },
     {
       "article": "das",
       "word": "Traumwetter",
       "translation": "perfect weather, dream weather",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_traumwetter.png"
     },
     {
       "article": "das",
       "word": "Foto",
       "translation": "photo",
       "plural": "die Fotos",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/das_foto.png"
     },
     {
       "article": "die",
       "word": "Postkarte",
       "translation": "postcard",
       "plural": "die Postkarten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_postkarte.png"
     },
     {
       "article": "die",
       "word": "Wetterassoziation",
       "translation": "weather association",
       "plural": "die Wetterassoziationen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion11/die_wetterassoziation.png"
     },
     {
       "article": null,

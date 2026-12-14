@@ -1,0 +1,571 @@
+{
+  "id": 6,
+  "title": "The Body and Health",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Kopf",
+      "translation": "head",
+      "plural": "die Köpfe",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_kopf.png"
+    },
+    {
+      "article": "der",
+      "word": "Hals",
+      "translation": "neck; throat",
+      "plural": "die Hälse",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_hals.png"
+    },
+    {
+      "article": "der",
+      "word": "Rücken",
+      "translation": "back",
+      "plural": "die Rücken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_ruecken.png"
+    },
+    {
+      "article": "die",
+      "word": "Brust",
+      "translation": "chest",
+      "plural": "die Brüste",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_brust.png"
+    },
+    {
+      "article": "der",
+      "word": "Bauch",
+      "translation": "stomach; belly",
+      "plural": "die Bäuche",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_bauch.png"
+    },
+    {
+      "article": "der",
+      "word": "Arm",
+      "translation": "arm",
+      "plural": "die Arme",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_arm.png"
+    },
+    {
+      "article": "die",
+      "word": "Hand",
+      "translation": "hand",
+      "plural": "die Hände",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_hand.png"
+    },
+    {
+      "article": "der",
+      "word": "Finger",
+      "translation": "finger",
+      "plural": "die Finger",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_finger.png"
+    },
+    {
+      "article": "das",
+      "word": "Bein",
+      "translation": "leg",
+      "plural": "die Beine",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_bein.png"
+    },
+    {
+      "article": "der",
+      "word": "Fuß",
+      "translation": "foot",
+      "plural": "die Füße",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_fuss.png"
+    },
+    {
+      "article": "das",
+      "word": "Knie",
+      "translation": "knee",
+      "plural": "die Knie",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_knie.png"
+    },
+    {
+      "article": "das",
+      "word": "Auge",
+      "translation": "eye",
+      "plural": "die Augen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_auge.png"
+    },
+    {
+      "article": "der",
+      "word": "Zahn",
+      "translation": "tooth",
+      "plural": "die Zähne",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_zahn.png"
+    },
+    {
+      "article": "die",
+      "word": "Nase",
+      "translation": "nose",
+      "plural": "die Nasen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_nase.png"
+    },
+    {
+      "article": "der",
+      "word": "Mund",
+      "translation": "mouth",
+      "plural": "die Münder",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_mund.png"
+    },
+    {
+      "article": "die",
+      "word": "Kopfschmerzen",
+      "translation": "headache",
+      "plural": "die Kopfschmerzen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_kopfschmerzen.png"
+    },
+    {
+      "article": "die",
+      "word": "Bauchschmerzen",
+      "translation": "stomach ache",
+      "plural": "die Bauchschmerzen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_bauchschmerzen.png"
+    },
+    {
+      "article": "die",
+      "word": "Halsschmerzen",
+      "translation": "sore throat",
+      "plural": "die Halsschmerzen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_halsschmerzen.png"
+    },
+    {
+      "article": "das",
+      "word": "Halsweh",
+      "translation": "sore throat",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_halsweh.png"
+    },
+    {
+      "article": "der",
+      "word": "Husten",
+      "translation": "cough",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_husten.png"
+    },
+    {
+      "article": "der",
+      "word": "Schnupfen",
+      "translation": "cold; runny nose",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_schnupfen.png"
+    },
+    {
+      "article": "das",
+      "word": "Fieber",
+      "translation": "fever",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_fieber.png"
+    },
+    {
+      "article": "der",
+      "word": "Schmerz",
+      "translation": "pain",
+      "plural": "die Schmerzen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_schmerz.png"
+    },
+    {
+      "article": "der",
+      "word": "Arzt",
+      "translation": "doctor",
+      "plural": "die Ärzte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_arzt.png"
+    },
+    {
+      "article": "die",
+      "word": "Apotheke",
+      "translation": "pharmacy",
+      "plural": "die Apotheken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_apotheke.png"
+    },
+    {
+      "article": "die",
+      "word": "Tablette",
+      "translation": "tablet; pill",
+      "plural": "die Tabletten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_tablette.png"
+    },
+    {
+      "article": "die",
+      "word": "Salbe",
+      "translation": "ointment",
+      "plural": "die Salben",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_salbe.png"
+    },
+    {
+      "article": "das",
+      "word": "Pflaster",
+      "translation": "plaster; bandage",
+      "plural": "die Pflaster",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_pflaster.png"
+    },
+    {
+      "article": "die",
+      "word": "Naturmedizin",
+      "translation": "natural medicine",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_naturmedizin.png"
+    },
+    {
+      "article": "das",
+      "word": "Heilkraut",
+      "translation": "medicinal herb",
+      "plural": "die Heilkräuter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_heilkraut.png"
+    },
+    {
+      "article": "der",
+      "word": "Salbei",
+      "translation": "sage",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_salbei.png"
+    },
+    {
+      "article": "der",
+      "word": "Baldrian",
+      "translation": "valerian",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_baldrian.png"
+    },
+    {
+      "article": "der",
+      "word": "Tee",
+      "translation": "tea",
+      "plural": "die Tees",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/der_tee.png"
+    },
+    {
+      "article": "das",
+      "word": "Vitamin",
+      "translation": "vitamin",
+      "plural": "die Vitamine",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_vitamin.png"
+    },
+    {
+      "article": "das",
+      "word": "Obst",
+      "translation": "fruit",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_obst.png"
+    },
+    {
+      "article": "das",
+      "word": "Wasser",
+      "translation": "water",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/das_wasser.png"
+    },
+    {
+      "article": "die",
+      "word": "Nonne",
+      "translation": "nun",
+      "plural": "die Nonnen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_nonne.png"
+    },
+    {
+      "article": "die",
+      "word": "Blume",
+      "translation": "flower",
+      "plural": "die Blumen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion6/die_blume.png"
+    },
+    {
+      "article": null,
+      "word": "weh tun",
+      "translation": "to hurt",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "husten",
+      "translation": "to cough",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "trinken",
+      "translation": "to drink",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "nehmen",
+      "translation": "to take",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "bleiben",
+      "translation": "to stay",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "helfen",
+      "translation": "to help",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "schlafen",
+      "translation": "to sleep",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "essen",
+      "translation": "to eat",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gesund",
+      "translation": "healthy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "krank",
+      "translation": "ill; sick",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "hoch",
+      "translation": "high",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "sofort",
+      "translation": "immediately",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "natürlich",
+      "translation": "naturally; of course",
+      "part_of_speech": "adverb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Mein Kopf tut weh.",
+      "translation": "My head hurts."
+    },
+    {
+      "expression": "Mein Hals tut weh.",
+      "translation": "My throat hurts."
+    },
+    {
+      "expression": "Mein Rücken tut weh.",
+      "translation": "My back hurts."
+    },
+    {
+      "expression": "Meine Beine tun weh.",
+      "translation": "My legs hurt."
+    },
+    {
+      "expression": "Ich habe Kopfschmerzen.",
+      "translation": "I have a headache."
+    },
+    {
+      "expression": "Ich habe Halsschmerzen.",
+      "translation": "I have a sore throat."
+    },
+    {
+      "expression": "Ich habe Bauchschmerzen.",
+      "translation": "I have a stomach ache."
+    },
+    {
+      "expression": "Ich habe Schnupfen und Fieber.",
+      "translation": "I have a cold and a fever."
+    },
+    {
+      "expression": "Was hat er denn?",
+      "translation": "What is wrong with him?"
+    },
+    {
+      "expression": "Haben Sie etwas für mich?",
+      "translation": "Do you have something for me?"
+    },
+    {
+      "expression": "Wer kann mir helfen?",
+      "translation": "Who can help me?"
+    },
+    {
+      "expression": "Wer hat einen Tipp für mich?",
+      "translation": "Who has a tip for me?"
+    },
+    {
+      "expression": "Was machst du gegen ...?",
+      "translation": "What do you do about ...?"
+    },
+    {
+      "expression": "Was hilft gegen ...?",
+      "translation": "What helps against ...?"
+    },
+    {
+      "expression": "Ich nehme eine Tablette.",
+      "translation": "I take a tablet."
+    },
+    {
+      "expression": "Ich trinke Kräutertee.",
+      "translation": "I drink herbal tea."
+    },
+    {
+      "expression": "Ich gehe zum Arzt.",
+      "translation": "I go to the doctor."
+    },
+    {
+      "expression": "Ich bleibe im Bett.",
+      "translation": "I stay in bed."
+    },
+    {
+      "expression": "Das hilft.",
+      "translation": "That helps."
+    },
+    {
+      "expression": "Geben Sie ihm doch diesen Tee!",
+      "translation": "Give him this tea!"
+    },
+    {
+      "expression": "Trinken Sie viel!",
+      "translation": "Drink plenty!"
+    },
+    {
+      "expression": "Gehen Sie zum Arzt!",
+      "translation": "Go to the doctor!"
+    },
+    {
+      "expression": "Nehmen Sie doch mal Heilkräuter!",
+      "translation": "Why don't you try medicinal herbs?"
+    },
+    {
+      "expression": "Salbei hilft sehr gut gegen Halsschmerzen.",
+      "translation": "Sage helps very well against a sore throat."
+    },
+    {
+      "expression": "Baldrian ist gut bei Kopf- oder Bauchschmerzen.",
+      "translation": "Valerian is good for headaches or stomach aches."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Imperativ – Sie",
+      "explanation": "The formal imperative is used to give instructions, requests or advice. Use the infinitive verb form without -en, followed by Sie.",
+      "examples": [
+        {
+          "german": "Trinken Sie viel!",
+          "translation": "Drink plenty!"
+        },
+        {
+          "german": "Gehen Sie zum Arzt!",
+          "translation": "Go to the doctor!"
+        },
+        {
+          "german": "Nehmen Sie eine Tablette!",
+          "translation": "Take a tablet!"
+        },
+        {
+          "german": "Bleiben Sie im Bett!",
+          "translation": "Stay in bed!"
+        }
+      ]
+    },
+    {
+      "title": "Modalverb sollen",
+      "explanation": "Sollen is used to give advice or express what someone should do. The conjugated form of sollen is in second position, and the main verb stays in the infinitive at the end of the sentence.",
+      "conjugation": {
+        "ich": "soll",
+        "du": "sollst",
+        "er/sie/es": "soll",
+        "wir": "sollen",
+        "ihr": "sollt",
+        "sie/Sie": "sollen"
+      },
+      "examples": [
+        {
+          "german": "Du sollst diesen Tee trinken.",
+          "translation": "You should drink this tea."
+        },
+        {
+          "german": "Sie sollen zum Arzt gehen.",
+          "translation": "You should go to the doctor."
+        },
+        {
+          "german": "Er soll im Bett bleiben.",
+          "translation": "He should stay in bed."
+        }
+      ]
+    },
+    {
+      "title": "weh tun",
+      "explanation": "Weh tun means 'to hurt'. The verb tun changes depending on whether the body part is singular or plural.",
+      "conjugation": {
+        "ich": "tue",
+        "du": "tust",
+        "er/sie/es": "tut",
+        "wir": "tun",
+        "ihr": "tut",
+        "sie/Sie": "tun"
+      },
+      "examples": [
+        {
+          "german": "Mein Kopf tut weh.",
+          "translation": "My head hurts."
+        },
+        {
+          "german": "Mein Bauch tut weh.",
+          "translation": "My stomach hurts."
+        },
+        {
+          "german": "Meine Beine tun weh.",
+          "translation": "My legs hurt."
+        },
+        {
+          "german": "Meine Arme tun weh.",
+          "translation": "My arms hurt."
+        }
+      ]
+    }
+  ]
+}

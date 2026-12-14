@@ -1,0 +1,602 @@
+{
+  "id": 9,
+  "title": "Rules and Road Safety",
+  "level": "A1.2",
+  "vocab": [
+    {
+      "article": "die",
+      "word": "Regel",
+      "translation": "rule",
+      "plural": "die Regeln",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_regel.png"
+    },
+    {
+      "article": "der",
+      "word": "Straßenverkehr",
+      "translation": "road traffic",
+      "plural": null,
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_strassenverkehr.png"
+    },
+    {
+      "article": "die",
+      "word": "Ampel",
+      "translation": "traffic light",
+      "plural": "die Ampeln",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_ampel.png"
+    },
+    {
+      "article": "der",
+      "word": "Fußgänger",
+      "translation": "pedestrian",
+      "plural": "die Fußgänger",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_fussgaenger.png"
+    },
+    {
+      "article": "der",
+      "word": "Fahrradfahrer",
+      "translation": "cyclist",
+      "plural": "die Fahrradfahrer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_fahrradfahrer.png"
+    },
+    {
+      "article": "der",
+      "word": "Autofahrer",
+      "translation": "car driver",
+      "plural": "die Autofahrer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_autofahrer.png"
+    },
+    {
+      "article": "der",
+      "word": "Motorradfahrer",
+      "translation": "motorcyclist",
+      "plural": "die Motorradfahrer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_motorradfahrer.png"
+    },
+    {
+      "article": "der",
+      "word": "Mofafahrer",
+      "translation": "moped rider",
+      "plural": "die Mofafahrer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_mofafahrer.png"
+    },
+    {
+      "article": "der",
+      "word": "Helm",
+      "translation": "helmet",
+      "plural": "die Helme",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_helm.png"
+    },
+    {
+      "article": "der",
+      "word": "Gurt",
+      "translation": "seat belt",
+      "plural": "die Gurte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_gurt.png"
+    },
+    {
+      "article": "das",
+      "word": "Restaurant",
+      "translation": "restaurant",
+      "plural": "die Restaurants",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_restaurant.png"
+    },
+    {
+      "article": "das",
+      "word": "Flugzeug",
+      "translation": "airplane",
+      "plural": "die Flugzeuge",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_flugzeug.png"
+    },
+    {
+      "article": "der",
+      "word": "Park",
+      "translation": "park",
+      "plural": "die Parks",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_park.png"
+    },
+    {
+      "article": "die",
+      "word": "Wiese",
+      "translation": "meadow, grass",
+      "plural": "die Wiesen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_wiese.png"
+    },
+    {
+      "article": "die",
+      "word": "Bibliothek",
+      "translation": "library",
+      "plural": "die Bibliotheken",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_bibliothek.png"
+    },
+    {
+      "article": "der",
+      "word": "Bus",
+      "translation": "bus",
+      "plural": "die Busse",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_bus.png"
+    },
+    {
+      "article": "der",
+      "word": "Hund",
+      "translation": "dog",
+      "plural": "die Hunde",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_hund.png"
+    },
+    {
+      "article": "das",
+      "word": "Geschäft",
+      "translation": "shop, store",
+      "plural": "die Geschäfte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_geschaeft.png"
+    },
+    {
+      "article": "das",
+      "word": "Fahrrad",
+      "translation": "bicycle",
+      "plural": "die Fahrräder",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_fahrrad.png"
+    },
+    {
+      "article": "das",
+      "word": "Handy",
+      "translation": "mobile phone",
+      "plural": "die Handys",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_handy.png"
+    },
+    {
+      "article": "das",
+      "word": "Picknick",
+      "translation": "picnic",
+      "plural": "die Picknicks",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_picknick.png"
+    },
+    {
+      "article": "das",
+      "word": "Zelt",
+      "translation": "tent",
+      "plural": "die Zelte",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_zelt.png"
+    },
+    {
+      "article": "die",
+      "word": "Umwelt",
+      "translation": "environment",
+      "plural": "die Umwelten",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_umwelt.png"
+    },
+    {
+      "article": "die",
+      "word": "Meinung",
+      "translation": "opinion",
+      "plural": "die Meinungen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_meinung.png"
+    },
+    {
+      "article": null,
+      "word": "dürfen",
+      "translation": "to be allowed to, may",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "müssen",
+      "translation": "to have to, must",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "erlaubt",
+      "translation": "allowed, permitted",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "verboten",
+      "translation": "forbidden, prohibited",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "rauchen",
+      "translation": "to smoke",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "telefonieren",
+      "translation": "to talk on the phone",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "essen",
+      "translation": "to eat",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "trinken",
+      "translation": "to drink",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "stehen bleiben",
+      "translation": "to stop, to remain standing",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "Helm tragen",
+      "translation": "to wear a helmet",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "den Gurt anlegen",
+      "translation": "to put on the seat belt",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "hupen",
+      "translation": "to honk",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "auf dem Weg bleiben",
+      "translation": "to stay on the path",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "auf der Wiese sitzen",
+      "translation": "to sit on the grass",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "Fahrrad schieben",
+      "translation": "to push a bicycle",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "Fahrrad fahren",
+      "translation": "to ride a bicycle",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "auf Kinder achten",
+      "translation": "to watch out for children",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "Hunde an die Leine nehmen",
+      "translation": "to put dogs on a leash",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "langsam fahren",
+      "translation": "to drive slowly",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "parken",
+      "translation": "to park",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "baden",
+      "translation": "to swim, to bathe",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "grillen",
+      "translation": "to barbecue",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "zelten",
+      "translation": "to camp",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "reiten",
+      "translation": "to ride a horse",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "geradeaus fahren",
+      "translation": "to drive straight ahead",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "abbiegen",
+      "translation": "to turn",
+      "part_of_speech": "verb"
+    },
+    {
+      "article": null,
+      "word": "gefährlich",
+      "translation": "dangerous",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "richtig",
+      "translation": "correct, right",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "falsch",
+      "translation": "wrong, incorrect",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "schlimm",
+      "translation": "bad, serious",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "in Ordnung",
+      "translation": "okay, acceptable",
+      "part_of_speech": "phrase"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Bei Rot musst du stehen, bei Grün darfst du gehen.",
+      "translation": "At red you must stop; at green you may go."
+    },
+    {
+      "expression": "Ich bleibe bei Rot immer stehen.",
+      "translation": "I always stop at a red light."
+    },
+    {
+      "expression": "Zu Fuß gehe ich manchmal bei Rot über die Ampel.",
+      "translation": "Sometimes I cross at a red light on foot."
+    },
+    {
+      "expression": "Im Restaurant darf man nicht rauchen.",
+      "translation": "You are not allowed to smoke in the restaurant."
+    },
+    {
+      "expression": "Im Flugzeug darf man nicht telefonieren.",
+      "translation": "You are not allowed to use the phone on the airplane."
+    },
+    {
+      "expression": "Man muss in der Bibliothek leise sein.",
+      "translation": "You have to be quiet in the library."
+    },
+    {
+      "expression": "Man darf im Bus nicht essen.",
+      "translation": "You are not allowed to eat on the bus."
+    },
+    {
+      "expression": "Motorradfahrer müssen einen Helm tragen.",
+      "translation": "Motorcyclists have to wear a helmet."
+    },
+    {
+      "expression": "Autofahrer müssen immer den Gurt anlegen.",
+      "translation": "Car drivers always have to wear a seat belt."
+    },
+    {
+      "expression": "Das ist verboten.",
+      "translation": "That is forbidden."
+    },
+    {
+      "expression": "Das ist erlaubt.",
+      "translation": "That is allowed."
+    },
+    {
+      "expression": "Hier darf man nicht rauchen.",
+      "translation": "You are not allowed to smoke here."
+    },
+    {
+      "expression": "Hier darf man parken.",
+      "translation": "You are allowed to park here."
+    },
+    {
+      "expression": "Das finde ich richtig.",
+      "translation": "I think that is right."
+    },
+    {
+      "expression": "Das finde ich falsch.",
+      "translation": "I think that is wrong."
+    },
+    {
+      "expression": "Das finde ich auch richtig.",
+      "translation": "I also think that is right."
+    },
+    {
+      "expression": "Ich verstehe das nicht.",
+      "translation": "I don't understand that."
+    },
+    {
+      "expression": "Das kann doch nicht so gefährlich sein.",
+      "translation": "That can't be so dangerous."
+    },
+    {
+      "expression": "Das ist nicht in Ordnung.",
+      "translation": "That is not acceptable."
+    },
+    {
+      "expression": "Was darf man hier?",
+      "translation": "What are you allowed to do here?"
+    },
+    {
+      "expression": "Was darf man nicht?",
+      "translation": "What are you not allowed to do?"
+    },
+    {
+      "expression": "Was muss man?",
+      "translation": "What do you have to do?"
+    },
+    {
+      "expression": "Bei uns darf man nicht zu viel arbeiten.",
+      "translation": "In our town, you are not allowed to work too much."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Modal verb dürfen",
+      "explanation": "Dürfen expresses permission or prohibition. In English, it often means 'may' or 'to be allowed to'. The conjugated modal verb takes the second position, and the other verb goes to the end of the sentence in the infinitive.",
+      "conjugation": [
+        {
+          "pronoun": "ich",
+          "form": "darf"
+        },
+        {
+          "pronoun": "du",
+          "form": "darfst"
+        },
+        {
+          "pronoun": "er/sie/es",
+          "form": "darf"
+        },
+        {
+          "pronoun": "wir",
+          "form": "dürfen"
+        },
+        {
+          "pronoun": "ihr",
+          "form": "dürft"
+        },
+        {
+          "pronoun": "sie/Sie",
+          "form": "dürfen"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Hier darf man rauchen.",
+          "translation": "You are allowed to smoke here."
+        },
+        {
+          "german": "Man darf im Bus nicht essen.",
+          "translation": "You are not allowed to eat on the bus."
+        },
+        {
+          "german": "Du darfst hier Fahrrad fahren.",
+          "translation": "You are allowed to ride a bicycle here."
+        }
+      ]
+    },
+    {
+      "title": "Modal verb müssen",
+      "explanation": "Müssen expresses necessity, obligation or something that must be done. The conjugated modal verb takes the second position, and the other verb goes to the end of the sentence in the infinitive.",
+      "conjugation": [
+        {
+          "pronoun": "ich",
+          "form": "muss"
+        },
+        {
+          "pronoun": "du",
+          "form": "musst"
+        },
+        {
+          "pronoun": "er/sie/es",
+          "form": "muss"
+        },
+        {
+          "pronoun": "wir",
+          "form": "müssen"
+        },
+        {
+          "pronoun": "ihr",
+          "form": "müsst"
+        },
+        {
+          "pronoun": "sie/Sie",
+          "form": "müssen"
+        }
+      ],
+      "examples": [
+        {
+          "german": "Motorradfahrer müssen einen Helm tragen.",
+          "translation": "Motorcyclists have to wear a helmet."
+        },
+        {
+          "german": "Man muss in der Bibliothek leise sein.",
+          "translation": "You have to be quiet in the library."
+        },
+        {
+          "german": "Bei Rot musst du stehen.",
+          "translation": "At red, you must stop."
+        }
+      ]
+    },
+    {
+      "title": "Modal verbs in sentences",
+      "explanation": "When using a modal verb, conjugate dürfen or müssen according to the subject. The main verb remains in the infinitive and goes to the end of the sentence.",
+      "structure": "Subject + conjugated modal verb + other information + infinitive.",
+      "examples": [
+        {
+          "german": "Man muss leise sein.",
+          "translation": "You have to be quiet."
+        },
+        {
+          "german": "Man darf hier nicht parken.",
+          "translation": "You are not allowed to park here."
+        },
+        {
+          "german": "Du musst den Gurt anlegen.",
+          "translation": "You have to put on your seat belt."
+        }
+      ]
+    },
+    {
+      "title": "Negation with dürfen",
+      "explanation": "Dürfen + nicht expresses that something is not permitted. The word nicht is placed before the infinitive or the part of the sentence being negated.",
+      "examples": [
+        {
+          "german": "Man darf hier nicht rauchen.",
+          "translation": "You are not allowed to smoke here."
+        },
+        {
+          "german": "Man darf im Bus nicht essen.",
+          "translation": "You are not allowed to eat on the bus."
+        }
+      ]
+    }
+  ]
+}

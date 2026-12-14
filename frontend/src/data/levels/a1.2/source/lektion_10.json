@@ -8,154 +8,176 @@
       "word": "Kleidung",
       "translation": "clothing",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_kleidung.png"
     },
     {
       "article": "das",
       "word": "Kleidungsstück",
       "translation": "item of clothing",
       "plural": "die Kleidungsstücke",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_kleidungsstueck.png"
     },
     {
       "article": "der",
       "word": "Schuh",
       "translation": "shoe",
       "plural": "die Schuhe",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_schuh.png"
     },
     {
       "article": "die",
       "word": "Hose",
       "translation": "trousers",
       "plural": "die Hosen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_hose.png"
     },
     {
       "article": "das",
       "word": "T-Shirt",
       "translation": "T-shirt",
       "plural": "die T-Shirts",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_t_shirt.png"
     },
     {
       "article": "der",
       "word": "Mantel",
       "translation": "coat",
       "plural": "die Mäntel",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_mantel.png"
     },
     {
       "article": "die",
       "word": "Strumpfhose",
       "translation": "tights",
       "plural": "die Strumpfhosen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_strumpfhose.png"
     },
     {
       "article": "der",
       "word": "Hut",
       "translation": "hat",
       "plural": "die Hüte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_hut.png"
     },
     {
       "article": "die",
       "word": "Mütze",
       "translation": "cap, beanie",
       "plural": "die Mützen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_muetze.png"
     },
     {
       "article": "das",
       "word": "Kleid",
       "translation": "dress",
       "plural": "die Kleider",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_kleid.png"
     },
     {
       "article": "der",
       "word": "Pullover",
       "translation": "jumper, sweater",
       "plural": "die Pullover",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_pullover.png"
     },
     {
       "article": "die",
       "word": "Socke",
       "translation": "sock",
       "plural": "die Socken",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_socke.png"
     },
     {
       "article": "der",
       "word": "Strumpf",
       "translation": "stocking",
       "plural": "die Strümpfe",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_strumpf.png"
     },
     {
       "article": "der",
       "word": "Gürtel",
       "translation": "belt",
       "plural": "die Gürtel",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_guertel.png"
     },
     {
       "article": "das",
       "word": "Hemd",
       "translation": "shirt",
       "plural": "die Hemden",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_hemd.png"
     },
     {
       "article": "das",
       "word": "Kostüm",
       "translation": "costume",
       "plural": "die Kostüme",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_kostuem.png"
     },
     {
       "article": "die",
       "word": "Party",
       "translation": "party",
       "plural": "die Partys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_party.png"
     },
     {
       "article": "das",
       "word": "Konzert",
       "translation": "concert",
       "plural": "die Konzerte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_konzert.png"
     },
     {
       "article": "das",
       "word": "Forum",
       "translation": "forum",
       "plural": "die Foren",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/das_forum.png"
     },
     {
       "article": "der",
       "word": "Katalog",
       "translation": "catalogue",
       "plural": "die Kataloge",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/der_katalog.png"
     },
     {
       "article": "die",
       "word": "Modenschau",
       "translation": "fashion show",
       "plural": "die Modenschauen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_modenschau.png"
     },
     {
       "article": "die",
       "word": "Farbe",
       "translation": "colour",
       "plural": "die Farben",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion10/die_farbe.png"
     },
     {
       "article": "null",

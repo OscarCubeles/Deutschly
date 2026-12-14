@@ -1,0 +1,276 @@
+{
+  "id": 9,
+  "title": "Ich möchte was essen, Onkel Harry.",
+  "pages": "49–52",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "die",
+      "word": "Kartoffel",
+      "translation": "potato"
+    },
+    {
+      "article": "die",
+      "word": "Schokolade",
+      "translation": "chocolate"
+    },
+    {
+      "article": "der",
+      "word": "Kuchen",
+      "translation": "cake"
+    },
+    {
+      "article": "die",
+      "word": "Suppe",
+      "translation": "soup"
+    },
+    {
+      "article": "der",
+      "word": "Tee",
+      "translation": "tea"
+    },
+    {
+      "article": "der",
+      "word": "Braten",
+      "translation": "roast"
+    },
+    {
+      "article": "das",
+      "word": "Brot",
+      "translation": "bread"
+    },
+    {
+      "article": "die",
+      "word": "Orange",
+      "translation": "orange"
+    },
+    {
+      "article": "die",
+      "word": "Milch",
+      "translation": "milk"
+    },
+    {
+      "article": "die",
+      "word": "Butter",
+      "translation": "butter"
+    },
+    {
+      "article": "der",
+      "word": "Fisch",
+      "translation": "fish"
+    },
+    {
+      "article": "die",
+      "word": "Tomate",
+      "translation": "tomato"
+    },
+    {
+      "article": "der",
+      "word": "Salat",
+      "translation": "salad"
+    },
+    {
+      "article": "der",
+      "word": "Käse",
+      "translation": "cheese"
+    },
+    {
+      "article": "der",
+      "word": "Schinken",
+      "translation": "ham"
+    },
+    {
+      "article": "das",
+      "word": "Frühstück",
+      "translation": "breakfast"
+    },
+    {
+      "article": "das",
+      "word": "Schinkenbrot",
+      "translation": "ham sandwich"
+    },
+    {
+      "article": "der",
+      "word": "Schokoladenkuchen",
+      "translation": "chocolate cake"
+    },
+    {
+      "article": "die",
+      "word": "Fischsuppe",
+      "translation": "fish soup"
+    },
+    {
+      "article": "die",
+      "word": "Vorspeise",
+      "translation": "starter / appetiser"
+    },
+    {
+      "article": "das",
+      "word": "Hauptgericht",
+      "translation": "main course"
+    },
+    {
+      "article": "das",
+      "word": "Dessert",
+      "translation": "dessert"
+    },
+    {
+      "article": null,
+      "word": "essen",
+      "translation": "to eat"
+    },
+    {
+      "article": null,
+      "word": "trinken",
+      "translation": "to drink"
+    },
+    {
+      "article": null,
+      "word": "mögen",
+      "translation": "to like"
+    },
+    {
+      "article": null,
+      "word": "schmecken",
+      "translation": "to taste"
+    },
+    {
+      "article": null,
+      "word": "Hunger haben",
+      "translation": "to be hungry"
+    },
+    {
+      "article": null,
+      "word": "Durst haben",
+      "translation": "to be thirsty"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Ich möchte was essen.",
+      "translation": "I would like something to eat."
+    },
+    {
+      "expression": "Was essen Sie gern zum Frühstück?",
+      "translation": "What do you like eating for breakfast?"
+    },
+    {
+      "expression": "Ich esse gern Käsebrötchen.",
+      "translation": "I like eating cheese rolls."
+    },
+    {
+      "expression": "Ich mag keinen Käse.",
+      "translation": "I don't like cheese."
+    },
+    {
+      "expression": "Wann frühstückst du?",
+      "translation": "When do you have breakfast?"
+    },
+    {
+      "expression": "Möchten Sie einen Kaffee?",
+      "translation": "Would you like a coffee?"
+    },
+    {
+      "expression": "Möchten Sie noch etwas Suppe?",
+      "translation": "Would you like some more soup?"
+    },
+    {
+      "expression": "Bitte sehr!",
+      "translation": "Here you are!"
+    },
+    {
+      "expression": "Guten Appetit!",
+      "translation": "Enjoy your meal!"
+    },
+    {
+      "expression": "Danke, ebenfalls!",
+      "translation": "Thank you, same to you!"
+    },
+    {
+      "expression": "Das schmeckt sehr gut.",
+      "translation": "That tastes very good."
+    },
+    {
+      "expression": "Als Vorspeise essen wir Suppe.",
+      "translation": "We'll have soup as a starter."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Verb mögen",
+      "explanation": "Mögen expresses liking. It has an irregular stem in the singular: du magst, er/sie mag.",
+      "conjugation": {
+        "ich": "mag",
+        "du": "magst",
+        "er/sie": "mag",
+        "wir": "mögen",
+        "ihr": "mögt",
+        "sie/Sie": "mögen"
+      },
+      "examples": [
+        {
+          "german": "Ich mag Käse.",
+          "translation": "I like cheese."
+        },
+        {
+          "german": "Ich mag keinen Käse.",
+          "translation": "I don't like cheese."
+        }
+      ]
+    },
+    {
+      "title": "möchte as a polite expression of wishes",
+      "explanation": "Möchte is used to express what someone would like. The conjugated form is followed by the desired object or activity.",
+      "conjugation": {
+        "ich": "möchte",
+        "du": "möchtest",
+        "er/sie": "möchte",
+        "wir": "möchten",
+        "ihr": "möchtet",
+        "sie/Sie": "möchten"
+      },
+      "examples": [
+        {
+          "german": "Ich möchte etwas essen.",
+          "translation": "I would like to eat something."
+        },
+        {
+          "german": "Möchten Sie einen Kaffee?",
+          "translation": "Would you like a coffee?"
+        }
+      ]
+    },
+    {
+      "title": "Verb essen: vowel change",
+      "explanation": "Essen changes e to i in the du and er/sie forms.",
+      "conjugation": {
+        "ich": "esse",
+        "du": "isst",
+        "er/sie": "isst",
+        "wir": "essen",
+        "ihr": "esst",
+        "sie/Sie": "essen"
+      }
+    },
+    {
+      "title": "Compound nouns: noun + noun",
+      "explanation": "German combines nouns to form compound nouns. The final noun determines the gender of the compound.",
+      "examples": [
+        {
+          "german": "der Schokoladenkuchen = die Schokolade + der Kuchen",
+          "translation": "chocolate cake"
+        },
+        {
+          "german": "die Fischsuppe = der Fisch + die Suppe",
+          "translation": "fish soup"
+        },
+        {
+          "german": "das Schinkenbrot = der Schinken + das Brot",
+          "translation": "ham sandwich"
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

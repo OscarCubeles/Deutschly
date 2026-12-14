@@ -1,0 +1,225 @@
+{
+  "id": 5,
+  "title": "Was ist das? – Das ist ein F.",
+  "pages": "29–32",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Bleistift",
+      "translation": "pencil"
+    },
+    {
+      "article": "die",
+      "word": "Brille",
+      "translation": "glasses"
+    },
+    {
+      "article": "das",
+      "word": "Buch",
+      "translation": "book"
+    },
+    {
+      "article": "das",
+      "word": "Feuerzeug",
+      "translation": "lighter"
+    },
+    {
+      "article": "die",
+      "word": "Uhr",
+      "translation": "clock / watch"
+    },
+    {
+      "article": "der",
+      "word": "Fotoapparat",
+      "translation": "camera"
+    },
+    {
+      "article": "die",
+      "word": "Kette",
+      "translation": "necklace"
+    },
+    {
+      "article": "der",
+      "word": "Kugelschreiber",
+      "translation": "ballpoint pen"
+    },
+    {
+      "article": "der",
+      "word": "Schlüssel",
+      "translation": "key"
+    },
+    {
+      "article": "die",
+      "word": "Tasche",
+      "translation": "bag"
+    },
+    {
+      "article": "das",
+      "word": "Papier",
+      "translation": "paper"
+    },
+    {
+      "article": "das",
+      "word": "Plastik",
+      "translation": "plastic"
+    },
+    {
+      "article": "das",
+      "word": "Glas",
+      "translation": "glass"
+    },
+    {
+      "article": "die",
+      "word": "Farbe",
+      "translation": "colour"
+    },
+    {
+      "article": null,
+      "word": "blau",
+      "translation": "blue"
+    },
+    {
+      "article": null,
+      "word": "rot",
+      "translation": "red"
+    },
+    {
+      "article": null,
+      "word": "gelb",
+      "translation": "yellow"
+    },
+    {
+      "article": null,
+      "word": "grün",
+      "translation": "green"
+    },
+    {
+      "article": null,
+      "word": "braun",
+      "translation": "brown"
+    },
+    {
+      "article": null,
+      "word": "weiß",
+      "translation": "white"
+    },
+    {
+      "article": null,
+      "word": "schwarz",
+      "translation": "black"
+    },
+    {
+      "article": null,
+      "word": "eckig",
+      "translation": "angular / square"
+    },
+    {
+      "article": null,
+      "word": "rund",
+      "translation": "round"
+    },
+    {
+      "article": null,
+      "word": "heißen",
+      "translation": "to be called"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was ist das?",
+      "translation": "What is that?"
+    },
+    {
+      "expression": "Das ist ein Bleistift.",
+      "translation": "That is a pencil."
+    },
+    {
+      "expression": "Ist das eine Uhr?",
+      "translation": "Is that a clock/watch?"
+    },
+    {
+      "expression": "Nein, das ist keine Uhr.",
+      "translation": "No, that is not a clock/watch."
+    },
+    {
+      "expression": "Entschuldigung, wie heißt das auf Deutsch?",
+      "translation": "Excuse me, what is that called in German?"
+    },
+    {
+      "expression": "Wie schreibt man ...?",
+      "translation": "How do you spell ...?"
+    },
+    {
+      "expression": "Noch einmal, bitte.",
+      "translation": "Once again, please."
+    },
+    {
+      "expression": "Kein Problem.",
+      "translation": "No problem."
+    },
+    {
+      "expression": "Danke. – Bitte schön.",
+      "translation": "Thank you. – You're welcome."
+    },
+    {
+      "expression": "Die Brille ist rund/eckig.",
+      "translation": "The glasses are round/angular."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Indefinite articles: ein and eine",
+      "explanation": "Use ein with masculine and neuter nouns and eine with feminine nouns in the nominative.",
+      "examples": [
+        {
+          "german": "Das ist ein Bleistift.",
+          "translation": "That is a pencil."
+        },
+        {
+          "german": "Das ist ein Buch.",
+          "translation": "That is a book."
+        },
+        {
+          "german": "Das ist eine Brille.",
+          "translation": "Those are glasses."
+        }
+      ]
+    },
+    {
+      "title": "Negation with kein and keine",
+      "explanation": "Kein negates a noun used with an indefinite article or without an article. In the nominative singular: masculine/neuter kein, feminine keine.",
+      "examples": [
+        {
+          "german": "Das ist kein Bleistift.",
+          "translation": "That is not a pencil."
+        },
+        {
+          "german": "Das ist keine Brille.",
+          "translation": "Those are not glasses."
+        }
+      ]
+    },
+    {
+      "title": "Choosing the pronoun er, es or sie",
+      "explanation": "The pronoun agrees with the grammatical gender of the noun: der → er, das → es, die → sie.",
+      "examples": [
+        {
+          "german": "Die Uhr? Sie ist blau.",
+          "translation": "The clock? It is blue."
+        },
+        {
+          "german": "Das Buch? Es ist ...",
+          "translation": "The book? It is ..."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

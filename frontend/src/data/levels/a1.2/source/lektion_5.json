@@ -8,140 +8,160 @@
       "word": "Akademie",
       "translation": "academy",
       "plural": "die Akademien",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_akademie.png"
     },
     {
       "article": "die",
       "word": "Anzeige",
       "translation": "advertisement",
       "plural": "die Anzeigen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_anzeige.png"
     },
     {
       "article": "die",
       "word": "Aufnahmeprüfung",
       "translation": "entrance examination",
       "plural": "die Aufnahmeprüfungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_aufnahmepruefung.png"
     },
     {
       "article": "der",
       "word": "Studienplatz",
       "translation": "study place; university place",
       "plural": "die Studienplätze",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/der_studienplatz.png"
     },
     {
       "article": "die",
       "word": "Berufsausbildung",
       "translation": "vocational training",
       "plural": "die Berufsausbildungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_berufsausbildung.png"
     },
     {
       "article": "die",
       "word": "Schule",
       "translation": "school",
       "plural": "die Schulen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_schule.png"
     },
     {
       "article": "der",
       "word": "Lehrer",
       "translation": "teacher",
       "plural": "die Lehrer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/der_lehrer.png"
     },
     {
       "article": "der",
       "word": "Popstar",
       "translation": "pop star",
       "plural": "die Popstars",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/der_popstar.png"
     },
     {
       "article": "die",
       "word": "Sängerin",
       "translation": "female singer",
       "plural": "die Sängerinnen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_saengerin.png"
     },
     {
       "article": "der",
       "word": "Liedermacher",
       "translation": "songwriter",
       "plural": "die Liedermacher",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/der_liedermacher.png"
     },
     {
       "article": "die",
       "word": "Gitarre",
       "translation": "guitar",
       "plural": "die Gitarren",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_gitarre.png"
     },
     {
       "article": "die",
       "word": "Muttersprache",
       "translation": "mother tongue; native language",
       "plural": "die Muttersprachen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_muttersprache.png"
     },
     {
       "article": "die",
       "word": "Chance",
       "translation": "chance; opportunity",
       "plural": "die Chancen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_chance.png"
     },
     {
       "article": "das",
       "word": "Glück",
       "translation": "luck; happiness",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/das_glueck.png"
     },
     {
       "article": "das",
       "word": "Geld",
       "translation": "money",
       "plural": "die Gelder",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/das_geld.png"
     },
     {
       "article": "das",
       "word": "Buch",
       "translation": "book",
       "plural": "die Bücher",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/das_buch.png"
     },
     {
       "article": "die",
       "word": "Familie",
       "translation": "family",
       "plural": "die Familien",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_familie.png"
     },
     {
       "article": "der",
       "word": "Führerschein",
       "translation": "driving licence",
       "plural": "die Führerscheine",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/der_fuehrerschein.png"
     },
     {
       "article": "das",
       "word": "Musikinstrument",
       "translation": "musical instrument",
       "plural": "die Musikinstrumente",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/das_musikinstrument.png"
     },
     {
       "article": "die",
       "word": "Fremdsprache",
       "translation": "foreign language",
       "plural": "die Fremdsprachen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_fremdsprache.png"
     },
     {
       "article": null,
@@ -256,7 +276,8 @@
       "word": "Welt",
       "translation": "the world",
       "plural": "die Welten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion5/die_welt.png"
     }
   ],
   "expressions": [

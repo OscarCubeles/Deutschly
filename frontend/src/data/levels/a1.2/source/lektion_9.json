@@ -8,168 +8,192 @@
       "word": "Regel",
       "translation": "rule",
       "plural": "die Regeln",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_regel.png"
     },
     {
       "article": "der",
       "word": "Straßenverkehr",
       "translation": "road traffic",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_strassenverkehr.png"
     },
     {
       "article": "die",
       "word": "Ampel",
       "translation": "traffic light",
       "plural": "die Ampeln",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_ampel.png"
     },
     {
       "article": "der",
       "word": "Fußgänger",
       "translation": "pedestrian",
       "plural": "die Fußgänger",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_fussgaenger.png"
     },
     {
       "article": "der",
       "word": "Fahrradfahrer",
       "translation": "cyclist",
       "plural": "die Fahrradfahrer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_fahrradfahrer.png"
     },
     {
       "article": "der",
       "word": "Autofahrer",
       "translation": "car driver",
       "plural": "die Autofahrer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_autofahrer.png"
     },
     {
       "article": "der",
       "word": "Motorradfahrer",
       "translation": "motorcyclist",
       "plural": "die Motorradfahrer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_motorradfahrer.png"
     },
     {
       "article": "der",
       "word": "Mofafahrer",
       "translation": "moped rider",
       "plural": "die Mofafahrer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_mofafahrer.png"
     },
     {
       "article": "der",
       "word": "Helm",
       "translation": "helmet",
       "plural": "die Helme",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_helm.png"
     },
     {
       "article": "der",
       "word": "Gurt",
       "translation": "seat belt",
       "plural": "die Gurte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_gurt.png"
     },
     {
       "article": "das",
       "word": "Restaurant",
       "translation": "restaurant",
       "plural": "die Restaurants",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_restaurant.png"
     },
     {
       "article": "das",
       "word": "Flugzeug",
       "translation": "airplane",
       "plural": "die Flugzeuge",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_flugzeug.png"
     },
     {
       "article": "der",
       "word": "Park",
       "translation": "park",
       "plural": "die Parks",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_park.png"
     },
     {
       "article": "die",
       "word": "Wiese",
       "translation": "meadow, grass",
       "plural": "die Wiesen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_wiese.png"
     },
     {
       "article": "die",
       "word": "Bibliothek",
       "translation": "library",
       "plural": "die Bibliotheken",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_bibliothek.png"
     },
     {
       "article": "der",
       "word": "Bus",
       "translation": "bus",
       "plural": "die Busse",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_bus.png"
     },
     {
       "article": "der",
       "word": "Hund",
       "translation": "dog",
       "plural": "die Hunde",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/der_hund.png"
     },
     {
       "article": "das",
       "word": "Geschäft",
       "translation": "shop, store",
       "plural": "die Geschäfte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_geschaeft.png"
     },
     {
       "article": "das",
       "word": "Fahrrad",
       "translation": "bicycle",
       "plural": "die Fahrräder",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_fahrrad.png"
     },
     {
       "article": "das",
       "word": "Handy",
       "translation": "mobile phone",
       "plural": "die Handys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_handy.png"
     },
     {
       "article": "das",
       "word": "Picknick",
       "translation": "picnic",
       "plural": "die Picknicks",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_picknick.png"
     },
     {
       "article": "das",
       "word": "Zelt",
       "translation": "tent",
       "plural": "die Zelte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/das_zelt.png"
     },
     {
       "article": "die",
       "word": "Umwelt",
       "translation": "environment",
       "plural": "die Umwelten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_umwelt.png"
     },
     {
       "article": "die",
       "word": "Meinung",
       "translation": "opinion",
       "plural": "die Meinungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion9/die_meinung.png"
     },
     {
       "article": null,

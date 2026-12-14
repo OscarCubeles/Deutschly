@@ -1,0 +1,261 @@
+{
+  "id": 8,
+  "title": "Kein Problem. Ich habe Zeit!",
+  "pages": "45–48",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Kino",
+      "translation": "cinema"
+    },
+    {
+      "article": "das",
+      "word": "Theater",
+      "translation": "theatre"
+    },
+    {
+      "article": "das",
+      "word": "Museum",
+      "translation": "museum"
+    },
+    {
+      "article": "die",
+      "word": "Ausstellung",
+      "translation": "exhibition"
+    },
+    {
+      "article": "die",
+      "word": "Disco",
+      "translation": "disco"
+    },
+    {
+      "article": "das",
+      "word": "Schwimmbad",
+      "translation": "swimming pool"
+    },
+    {
+      "article": "das",
+      "word": "Konzert",
+      "translation": "concert"
+    },
+    {
+      "article": "die",
+      "word": "Kneipe",
+      "translation": "pub"
+    },
+    {
+      "article": "das",
+      "word": "Restaurant",
+      "translation": "restaurant"
+    },
+    {
+      "article": "die",
+      "word": "Bar",
+      "translation": "bar"
+    },
+    {
+      "article": "der",
+      "word": "Montag",
+      "translation": "Monday"
+    },
+    {
+      "article": "der",
+      "word": "Dienstag",
+      "translation": "Tuesday"
+    },
+    {
+      "article": "der",
+      "word": "Mittwoch",
+      "translation": "Wednesday"
+    },
+    {
+      "article": "der",
+      "word": "Donnerstag",
+      "translation": "Thursday"
+    },
+    {
+      "article": "der",
+      "word": "Freitag",
+      "translation": "Friday"
+    },
+    {
+      "article": "der",
+      "word": "Samstag",
+      "translation": "Saturday"
+    },
+    {
+      "article": "der",
+      "word": "Sonntag",
+      "translation": "Sunday"
+    },
+    {
+      "article": "der",
+      "word": "Morgen",
+      "translation": "morning"
+    },
+    {
+      "article": "der",
+      "word": "Vormittag",
+      "translation": "late morning"
+    },
+    {
+      "article": "der",
+      "word": "Mittag",
+      "translation": "midday"
+    },
+    {
+      "article": "der",
+      "word": "Nachmittag",
+      "translation": "afternoon"
+    },
+    {
+      "article": "der",
+      "word": "Abend",
+      "translation": "evening"
+    },
+    {
+      "article": "die",
+      "word": "Nacht",
+      "translation": "night"
+    },
+    {
+      "article": null,
+      "word": "sehen",
+      "translation": "to see"
+    },
+    {
+      "article": null,
+      "word": "wissen",
+      "translation": "to know"
+    },
+    {
+      "article": null,
+      "word": "leider",
+      "translation": "unfortunately"
+    },
+    {
+      "article": null,
+      "word": "vielleicht",
+      "translation": "maybe"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Hast du heute Nachmittag Zeit?",
+      "translation": "Are you free this afternoon?"
+    },
+    {
+      "expression": "Nein, leider nicht.",
+      "translation": "No, unfortunately not."
+    },
+    {
+      "expression": "Ich habe leider keine Zeit.",
+      "translation": "Unfortunately, I don't have time."
+    },
+    {
+      "expression": "Gehen wir ins Kino?",
+      "translation": "Shall we go to the cinema?"
+    },
+    {
+      "expression": "Gute Idee!",
+      "translation": "Good idea!"
+    },
+    {
+      "expression": "Lust auf Schwimmbad?",
+      "translation": "Fancy going to the swimming pool?"
+    },
+    {
+      "expression": "Das weiß ich noch nicht.",
+      "translation": "I don't know yet."
+    },
+    {
+      "expression": "Tut mir leid, ich habe keine Lust.",
+      "translation": "Sorry, I don't feel like it."
+    },
+    {
+      "expression": "Vielleicht können wir morgen Abend ins Theater gehen.",
+      "translation": "Maybe we can go to the theatre tomorrow evening."
+    },
+    {
+      "expression": "Okay. Dann bis vier!",
+      "translation": "Okay. See you at four then!"
+    },
+    {
+      "expression": "Wann denn? – Um vier.",
+      "translation": "When then? – At four."
+    },
+    {
+      "expression": "Ich kann leider doch nicht kommen.",
+      "translation": "Unfortunately, I can't come after all."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Verb position in statements",
+      "explanation": "The conjugated verb is in position 2. A time expression can come first, followed by the verb and then the subject.",
+      "examples": [
+        {
+          "german": "Heute Nachmittag gehe ich ins Museum.",
+          "translation": "This afternoon I'm going to the museum."
+        },
+        {
+          "german": "Leider habe ich keine Zeit.",
+          "translation": "Unfortunately, I don't have time."
+        }
+      ]
+    },
+    {
+      "title": "Temporal prepositions am and um",
+      "explanation": "Use am with days of the week and parts of the day; use um with clock times. In der Nacht is an exception for night.",
+      "examples": [
+        {
+          "german": "am Dienstag",
+          "translation": "on Tuesday"
+        },
+        {
+          "german": "am Abend",
+          "translation": "in the evening"
+        },
+        {
+          "german": "um drei Uhr",
+          "translation": "at three o'clock"
+        },
+        {
+          "german": "in der Nacht",
+          "translation": "at night"
+        }
+      ]
+    },
+    {
+      "title": "Making and responding to suggestions",
+      "explanation": "Use Gehen wir ...? or Lust auf ...? to suggest an activity. Respond with Gute Idee!, Vielleicht, Okay, or a polite refusal.",
+      "examples": [
+        {
+          "german": "Gehen wir ins Kino? – Gute Idee!",
+          "translation": "Shall we go to the cinema? – Good idea!"
+        },
+        {
+          "german": "Tut mir leid, ich habe keine Zeit.",
+          "translation": "Sorry, I don't have time."
+        }
+      ]
+    },
+    {
+      "title": "Telling the time",
+      "explanation": "The lesson practises colloquial clock expressions such as halb sechs, Viertel vor drei and Viertel nach vier.",
+      "examples": [
+        {
+          "german": "Es ist halb sechs.",
+          "translation": "It is half past five."
+        },
+        {
+          "german": "Es ist Viertel vor drei.",
+          "translation": "It is quarter to three."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

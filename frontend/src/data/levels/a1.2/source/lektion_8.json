@@ -8,140 +8,160 @@
       "word": "Haushalt",
       "translation": "household",
       "plural": "die Haushalte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_haushalt.png"
     },
     {
       "article": "die",
       "word": "Wohngemeinschaft (WG)",
       "translation": "shared apartment",
       "plural": "die Wohngemeinschaften (WG)",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_wohngemeinschaft_wg.png"
     },
     {
       "article": "der",
       "word": "Mitbewohner",
       "translation": "flatmate",
       "plural": "die Mitbewohner",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_mitbewohner.png"
     },
     {
       "article": "die",
       "word": "Wohnung",
       "translation": "apartment",
       "plural": "die Wohnungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_wohnung.png"
     },
     {
       "article": "das",
       "word": "Zimmer",
       "translation": "room",
       "plural": "die Zimmer",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/das_zimmer.png"
     },
     {
       "article": "das",
       "word": "Bad",
       "translation": "bathroom",
       "plural": "die Bäder",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/das_bad.png"
     },
     {
       "article": "die",
       "word": "Küche",
       "translation": "kitchen",
       "plural": "die Küchen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_kueche.png"
     },
     {
       "article": "das",
       "word": "Bett",
       "translation": "bed",
       "plural": "die Betten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/das_bett.png"
     },
     {
       "article": "der",
       "word": "Tisch",
       "translation": "table",
       "plural": "die Tische",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_tisch.png"
     },
     {
       "article": "das",
       "word": "Fenster",
       "translation": "window",
       "plural": "die Fenster",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/das_fenster.png"
     },
     {
       "article": "der",
       "word": "Boden",
       "translation": "floor",
       "plural": "die Böden",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_boden.png"
     },
     {
       "article": "der",
       "word": "Abfall",
       "translation": "waste, rubbish",
       "plural": "die Abfälle",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_abfall.png"
     },
     {
       "article": "der",
       "word": "Müll",
       "translation": "rubbish, garbage",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_muell.png"
     },
     {
       "article": "das",
       "word": "Geschirr",
       "translation": "dishes",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/das_geschirr.png"
     },
     {
       "article": "die",
       "word": "Spülmaschine",
       "translation": "dishwasher",
       "plural": "die Spülmaschinen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_spuelmaschine.png"
     },
     {
       "article": "die",
       "word": "Wäsche",
       "translation": "laundry",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_waesche.png"
     },
     {
       "article": "die",
       "word": "Unordnung",
       "translation": "mess, disorder",
       "plural": "die Unordnungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_unordnung.png"
     },
     {
       "article": "der",
       "word": "Dreck",
       "translation": "dirt",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_dreck.png"
     },
     {
       "article": "die",
       "word": "Aufforderung",
       "translation": "request, instruction",
       "plural": "die Aufforderungen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/die_aufforderung.png"
     },
     {
       "article": "der",
       "word": "Tagebucheintrag",
       "translation": "diary entry",
       "plural": "die Tagebucheinträge",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion8/der_tagebucheintrag.png"
     },
     {
       "article": null,

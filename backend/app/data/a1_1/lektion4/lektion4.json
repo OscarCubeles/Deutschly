@@ -1,0 +1,199 @@
+{
+  "id": 4,
+  "title": "Der Tisch ist schön!",
+  "pages": "25–28",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Tisch",
+      "translation": "table"
+    },
+    {
+      "article": "das",
+      "word": "Bett",
+      "translation": "bed"
+    },
+    {
+      "article": "die",
+      "word": "Lampe",
+      "translation": "lamp"
+    },
+    {
+      "article": "der",
+      "word": "Sessel",
+      "translation": "armchair"
+    },
+    {
+      "article": "das",
+      "word": "Sofa",
+      "translation": "sofa"
+    },
+    {
+      "article": "der",
+      "word": "Schrank",
+      "translation": "cupboard / wardrobe"
+    },
+    {
+      "article": "der",
+      "word": "Teppich",
+      "translation": "carpet / rug"
+    },
+    {
+      "article": "das",
+      "word": "Bild",
+      "translation": "picture"
+    },
+    {
+      "article": "der",
+      "word": "Stuhl",
+      "translation": "chair"
+    },
+    {
+      "article": "der",
+      "word": "Preis",
+      "translation": "price"
+    },
+    {
+      "article": "der",
+      "word": "Euro",
+      "translation": "euro"
+    },
+    {
+      "article": null,
+      "word": "teuer",
+      "translation": "expensive"
+    },
+    {
+      "article": null,
+      "word": "billig",
+      "translation": "cheap"
+    },
+    {
+      "article": null,
+      "word": "günstig",
+      "translation": "inexpensive / good value"
+    },
+    {
+      "article": null,
+      "word": "schön",
+      "translation": "beautiful / nice"
+    },
+    {
+      "article": null,
+      "word": "modern",
+      "translation": "modern"
+    },
+    {
+      "article": null,
+      "word": "praktisch",
+      "translation": "practical"
+    },
+    {
+      "article": null,
+      "word": "groß",
+      "translation": "big"
+    },
+    {
+      "article": null,
+      "word": "klein",
+      "translation": "small"
+    },
+    {
+      "article": null,
+      "word": "kosten",
+      "translation": "to cost"
+    },
+    {
+      "article": null,
+      "word": "finden",
+      "translation": "to find / think"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Wie viel kostet der Tisch?",
+      "translation": "How much does the table cost?"
+    },
+    {
+      "expression": "Was kostet die Lampe?",
+      "translation": "How much is the lamp?"
+    },
+    {
+      "expression": "Der Tisch kostet 1478 Euro.",
+      "translation": "The table costs 1,478 euros."
+    },
+    {
+      "expression": "Das ist zu teuer!",
+      "translation": "That is too expensive!"
+    },
+    {
+      "expression": "Das ist sehr günstig.",
+      "translation": "That is very inexpensive."
+    },
+    {
+      "expression": "Brauchen Sie Hilfe? – Ja, bitte.",
+      "translation": "Do you need help? – Yes, please."
+    },
+    {
+      "expression": "Das finde ich schön.",
+      "translation": "I think that is nice."
+    },
+    {
+      "expression": "Das finde ich auch. / Das finde ich nicht.",
+      "translation": "I think so too. / I don't think so."
+    },
+    {
+      "expression": "Finden Sie?",
+      "translation": "Do you think so?"
+    },
+    {
+      "expression": "Vielen Dank! – Bitte schön.",
+      "translation": "Thank you very much! – You're welcome."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Definite articles: der, das, die",
+      "explanation": "German nouns have grammatical gender. In the nominative singular, masculine nouns take der, neuter nouns take das and feminine nouns take die.",
+      "examples": [
+        {
+          "german": "Der Tisch ist schön.",
+          "translation": "The table is beautiful."
+        },
+        {
+          "german": "Das Bett ist schön.",
+          "translation": "The bed is beautiful."
+        },
+        {
+          "german": "Die Lampe ist schön.",
+          "translation": "The lamp is beautiful."
+        }
+      ]
+    },
+    {
+      "title": "Personal pronouns er, es, sie",
+      "explanation": "A noun can be replaced by a personal pronoun that matches its grammatical gender: der → er, das → es, die → sie.",
+      "examples": [
+        {
+          "german": "Der Tisch? Er ist schön.",
+          "translation": "The table? It is beautiful."
+        },
+        {
+          "german": "Das Bett? Es ist schön.",
+          "translation": "The bed? It is beautiful."
+        },
+        {
+          "german": "Die Lampe? Sie ist schön.",
+          "translation": "The lamp? It is beautiful."
+        }
+      ]
+    },
+    {
+      "title": "Asking about prices and evaluating objects",
+      "explanation": "Use Was kostet ...? or Wie viel kostet ...? to ask for a price. Use adjectives such as teuer, billig and günstig to evaluate prices."
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

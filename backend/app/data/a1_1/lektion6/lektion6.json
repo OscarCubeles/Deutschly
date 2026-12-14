@@ -1,0 +1,238 @@
+{
+  "id": 6,
+  "title": "Ich brauche kein Büro.",
+  "pages": "33–36",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Laptop",
+      "translation": "laptop"
+    },
+    {
+      "article": "das",
+      "word": "Handy",
+      "translation": "mobile phone"
+    },
+    {
+      "article": "das",
+      "word": "Telefon",
+      "translation": "telephone"
+    },
+    {
+      "article": "der",
+      "word": "Drucker",
+      "translation": "printer"
+    },
+    {
+      "article": "die",
+      "word": "Maus",
+      "translation": "mouse"
+    },
+    {
+      "article": "der",
+      "word": "Computer",
+      "translation": "computer"
+    },
+    {
+      "article": "der",
+      "word": "Bildschirm",
+      "translation": "screen / monitor"
+    },
+    {
+      "article": "der",
+      "word": "Schlüssel",
+      "translation": "key"
+    },
+    {
+      "article": "das",
+      "word": "Formular",
+      "translation": "form"
+    },
+    {
+      "article": "die",
+      "word": "Briefmarke",
+      "translation": "stamp"
+    },
+    {
+      "article": "die",
+      "word": "Rechnung",
+      "translation": "bill / invoice"
+    },
+    {
+      "article": "der",
+      "word": "Stift",
+      "translation": "pen"
+    },
+    {
+      "article": "das",
+      "word": "Notizbuch",
+      "translation": "notebook"
+    },
+    {
+      "article": "der",
+      "word": "Kalender",
+      "translation": "calendar"
+    },
+    {
+      "article": "das",
+      "word": "Büro",
+      "translation": "office"
+    },
+    {
+      "article": "der",
+      "word": "Schrank",
+      "translation": "cupboard"
+    },
+    {
+      "article": "das",
+      "word": "Sofa",
+      "translation": "sofa"
+    },
+    {
+      "article": null,
+      "word": "brauchen",
+      "translation": "to need"
+    },
+    {
+      "article": null,
+      "word": "suchen",
+      "translation": "to look for"
+    },
+    {
+      "article": null,
+      "word": "haben",
+      "translation": "to have"
+    },
+    {
+      "article": null,
+      "word": "telefonieren",
+      "translation": "to telephone"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write"
+    },
+    {
+      "article": null,
+      "word": "praktisch",
+      "translation": "practical"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Ich brauche kein Büro.",
+      "translation": "I don't need an office."
+    },
+    {
+      "expression": "Wo ist denn der Schlüssel?",
+      "translation": "Where is the key?"
+    },
+    {
+      "expression": "Wo sind die Rechnungen?",
+      "translation": "Where are the invoices?"
+    },
+    {
+      "expression": "Sie haben den Schlüssel doch auch.",
+      "translation": "But you have the key too."
+    },
+    {
+      "expression": "Ich habe einen Laptop und zwei Handys.",
+      "translation": "I have a laptop and two mobile phones."
+    },
+    {
+      "expression": "Wie viele Drucker hast du?",
+      "translation": "How many printers do you have?"
+    },
+    {
+      "expression": "Ich habe keinen Drucker.",
+      "translation": "I don't have a printer."
+    },
+    {
+      "expression": "Am Telefon: Guten Tag, hier ist ...",
+      "translation": "On the phone: Good day, this is ..."
+    },
+    {
+      "expression": "Auf Wiederhören.",
+      "translation": "Goodbye (on the phone)."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Noun plurals",
+      "explanation": "German plural forms are varied and must often be learned with the noun. The lesson presents common patterns such as -e, -(e)n, -er, umlaut changes and no ending.",
+      "examples": [
+        {
+          "german": "der Schlüssel – die Schlüssel",
+          "translation": "key – keys"
+        },
+        {
+          "german": "das Formular – die Formulare",
+          "translation": "form – forms"
+        },
+        {
+          "german": "die Briefmarke – die Briefmarken",
+          "translation": "stamp – stamps"
+        },
+        {
+          "german": "das Bild – die Bilder",
+          "translation": "picture – pictures"
+        },
+        {
+          "german": "der Stuhl – die Stühle",
+          "translation": "chair – chairs"
+        }
+      ]
+    },
+    {
+      "title": "Accusative after haben, brauchen and suchen",
+      "explanation": "The direct object is in the accusative. Masculine articles change: der → den, ein → einen, kein → keinen. Neuter, feminine and plural forms shown here do not change in this pattern.",
+      "examples": [
+        {
+          "german": "Ich habe einen Laptop.",
+          "translation": "I have a laptop."
+        },
+        {
+          "german": "Sie sucht den Schlüssel.",
+          "translation": "She is looking for the key."
+        },
+        {
+          "german": "Ich brauche keine Briefmarke.",
+          "translation": "I don't need a stamp."
+        }
+      ]
+    },
+    {
+      "title": "Articles in the accusative",
+      "table": [
+        {
+          "gender": "masculine",
+          "definite": "den",
+          "indefinite": "einen",
+          "negative": "keinen"
+        },
+        {
+          "gender": "neuter",
+          "definite": "das",
+          "indefinite": "ein",
+          "negative": "kein"
+        },
+        {
+          "gender": "feminine",
+          "definite": "die",
+          "indefinite": "eine",
+          "negative": "keine"
+        },
+        {
+          "gender": "plural",
+          "definite": "die",
+          "indefinite": "—",
+          "negative": "keine"
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

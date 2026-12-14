@@ -8,119 +8,136 @@
       "word": "Bauch",
       "translation": "belly; stomach",
       "plural": "die Bäuche",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/der_bauch.png"
     },
     {
       "article": "der",
       "word": "Bart",
       "translation": "beard",
       "plural": "die Bärte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/der_bart.png"
     },
     {
       "article": "die",
       "word": "Brille",
       "translation": "glasses",
       "plural": "die Brillen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_brille.png"
     },
     {
       "article": "das",
       "word": "Haar",
       "translation": "hair",
       "plural": "die Haare",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/das_haar.png"
     },
     {
       "article": "die",
       "word": "Haare",
       "translation": "hair",
       "plural": "die Haare",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_haare.png"
     },
     {
       "article": "die",
       "word": "Party",
       "translation": "party",
       "plural": "die Partys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_party.png"
     },
     {
       "article": "der",
       "word": "Kontakt",
       "translation": "contact",
       "plural": "die Kontakte",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/der_kontakt.png"
     },
     {
       "article": "das",
       "word": "Baby",
       "translation": "baby",
       "plural": "die Babys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/das_baby.png"
     },
     {
       "article": "die",
       "word": "Diskothek",
       "translation": "nightclub; discotheque",
       "plural": "die Diskotheken",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_diskothek.png"
     },
     {
       "article": "der",
       "word": "Nachbar",
       "translation": "neighbour",
       "plural": "die Nachbarn",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/der_nachbar.png"
     },
     {
       "article": "die",
       "word": "Lüge",
       "translation": "lie",
       "plural": "die Lügen",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_luege.png"
     },
     {
       "article": "die",
       "word": "Geschichte",
       "translation": "story",
       "plural": "die Geschichten",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_geschichte.png"
     },
     {
       "article": "der",
       "word": "Beruf",
       "translation": "profession; occupation",
       "plural": "die Berufe",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/der_beruf.png"
     },
     {
       "article": "die",
       "word": "Familie",
       "translation": "family",
       "plural": "die Familien",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/die_familie.png"
     },
     {
       "article": "das",
       "word": "Hobby",
       "translation": "hobby",
       "plural": "die Hobbys",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/das_hobby.png"
     },
     {
       "article": "das",
       "word": "Aussehen",
       "translation": "appearance",
       "plural": null,
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/das_aussehen.png"
     },
     {
       "article": "der",
       "word": "Charakter",
       "translation": "character; personality",
       "plural": "die Charaktere",
-      "part_of_speech": "noun"
+      "part_of_speech": "noun",
+      "image": "/images/a1.2/lektion7/der_charakter.png"
     },
     {
       "article": null,
