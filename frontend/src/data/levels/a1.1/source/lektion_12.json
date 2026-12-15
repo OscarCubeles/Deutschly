@@ -1,0 +1,411 @@
+{
+  "id": 12,
+  "title": "Celebrations and Seasons",
+  "pages": "65–68",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Fest",
+      "translation": "celebration / festival",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/das_fest.png"
+    },
+    {
+      "article": "der",
+      "word": "Geburtstag",
+      "translation": "birthday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_geburtstag.png"
+    },
+    {
+      "article": "die",
+      "word": "Hochzeit",
+      "translation": "wedding",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/die_hochzeit.png"
+    },
+    {
+      "article": "das",
+      "word": "Silvester",
+      "translation": "New Year's Eve",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/das_silvester.png"
+    },
+    {
+      "article": "der",
+      "word": "Karneval",
+      "translation": "carnival",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_karneval.png"
+    },
+    {
+      "article": "das",
+      "word": "Oktoberfest",
+      "translation": "Oktoberfest",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/das_oktoberfest.png"
+    },
+    {
+      "article": "das",
+      "word": "Festival",
+      "translation": "festival",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/das_festival.png"
+    },
+    {
+      "article": "der",
+      "word": "Besucher",
+      "translation": "visitor",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_besucher.png"
+    },
+    {
+      "article": "der",
+      "word": "Monat",
+      "translation": "month",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_monat.png"
+    },
+    {
+      "article": "der",
+      "word": "Januar",
+      "translation": "January",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_januar.png"
+    },
+    {
+      "article": "der",
+      "word": "Februar",
+      "translation": "February",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_februar.png"
+    },
+    {
+      "article": "der",
+      "word": "März",
+      "translation": "March",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_maerz.png"
+    },
+    {
+      "article": "der",
+      "word": "April",
+      "translation": "April",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_april.png"
+    },
+    {
+      "article": "der",
+      "word": "Mai",
+      "translation": "May",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_mai.png"
+    },
+    {
+      "article": "der",
+      "word": "Juni",
+      "translation": "June",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_juni.png"
+    },
+    {
+      "article": "der",
+      "word": "Juli",
+      "translation": "July",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_juli.png"
+    },
+    {
+      "article": "der",
+      "word": "August",
+      "translation": "August",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_august.png"
+    },
+    {
+      "article": "der",
+      "word": "September",
+      "translation": "September",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_september.png"
+    },
+    {
+      "article": "der",
+      "word": "Oktober",
+      "translation": "October",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_oktober.png"
+    },
+    {
+      "article": "der",
+      "word": "November",
+      "translation": "November",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_november.png"
+    },
+    {
+      "article": "der",
+      "word": "Dezember",
+      "translation": "December",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_dezember.png"
+    },
+    {
+      "article": "der",
+      "word": "Frühling",
+      "translation": "spring",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_fruehling.png"
+    },
+    {
+      "article": "der",
+      "word": "Sommer",
+      "translation": "summer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_sommer.png"
+    },
+    {
+      "article": "der",
+      "word": "Herbst",
+      "translation": "autumn",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_herbst.png"
+    },
+    {
+      "article": "der",
+      "word": "Winter",
+      "translation": "winter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion12/der_winter.png"
+    },
+    {
+      "article": null,
+      "word": "feiern",
+      "translation": "to celebrate",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/feiern.png"
+    },
+    {
+      "article": null,
+      "word": "tanzen",
+      "translation": "to dance",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/tanzen.png"
+    },
+    {
+      "article": null,
+      "word": "singen",
+      "translation": "to sing",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/singen.png"
+    },
+    {
+      "article": null,
+      "word": "essen",
+      "translation": "to eat",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/essen.png"
+    },
+    {
+      "article": null,
+      "word": "trinken",
+      "translation": "to drink",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/trinken.png"
+    },
+    {
+      "article": null,
+      "word": "treffen",
+      "translation": "to meet",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/treffen.png"
+    },
+    {
+      "article": null,
+      "word": "fliegen",
+      "translation": "to fly",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/fliegen.png"
+    },
+    {
+      "article": null,
+      "word": "fahren",
+      "translation": "to travel / drive",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/fahren.png"
+    },
+    {
+      "article": null,
+      "word": "kommen",
+      "translation": "to come",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/kommen.png"
+    },
+    {
+      "article": null,
+      "word": "gehen",
+      "translation": "to go",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/gehen.png"
+    },
+    {
+      "article": null,
+      "word": "ankommen",
+      "translation": "to arrive",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/ankommen.png"
+    },
+    {
+      "article": null,
+      "word": "einsteigen",
+      "translation": "to get on / board",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/einsteigen.png"
+    },
+    {
+      "article": null,
+      "word": "seit",
+      "translation": "since / for",
+      "part_of_speech": "preposition"
+    },
+    {
+      "article": null,
+      "word": "vor",
+      "translation": "ago / before",
+      "part_of_speech": "preposition"
+    },
+    {
+      "article": null,
+      "word": "dauern",
+      "translation": "to last",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/dauern.png"
+    },
+    {
+      "article": null,
+      "word": "stattfinden",
+      "translation": "to take place",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion12/stattfinden.png"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was ist denn hier passiert?",
+      "translation": "What happened here?"
+    },
+    {
+      "expression": "Wann haben Sie das letzte Mal gefeiert?",
+      "translation": "When was the last time you celebrated?"
+    },
+    {
+      "expression": "Ich habe letzte Woche Geburtstag gefeiert.",
+      "translation": "I celebrated my birthday last week."
+    },
+    {
+      "expression": "Das Oktoberfest gibt es seit 1810.",
+      "translation": "Oktoberfest has existed since 1810."
+    },
+    {
+      "expression": "Das Fest ist im September/Oktober.",
+      "translation": "The festival is in September/October."
+    },
+    {
+      "expression": "Es dauert zwei Wochen.",
+      "translation": "It lasts two weeks."
+    },
+    {
+      "expression": "Wie viele Besucher hat das Fest?",
+      "translation": "How many visitors does the festival have?"
+    },
+    {
+      "expression": "Ich möchte gern Silvester in Berlin feiern.",
+      "translation": "I would like to celebrate New Year's Eve in Berlin."
+    },
+    {
+      "expression": "Henry ist vor drei Monaten nach Hamburg gekommen.",
+      "translation": "Henry came to Hamburg three months ago."
+    },
+    {
+      "expression": "Letztes Jahr ist er zum Oktoberfest geflogen.",
+      "translation": "Last year he flew to Oktoberfest."
+    },
+    {
+      "expression": "Das Festival hat ihnen gut gefallen.",
+      "translation": "They liked the festival."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Perfekt with sein",
+      "explanation": "Some verbs of movement or change of state form the Perfekt with sein plus the past participle. The lesson includes kommen, fliegen, fahren and gehen, as well as separable movement verbs.",
+      "examples": [
+        {
+          "german": "Er ist nach Hamburg gekommen.",
+          "translation": "He came to Hamburg."
+        },
+        {
+          "german": "Sie ist nach München geflogen.",
+          "translation": "She flew to Munich."
+        },
+        {
+          "german": "Wir sind nach Hause gegangen.",
+          "translation": "We went home."
+        },
+        {
+          "german": "Der Zug ist angekommen.",
+          "translation": "The train arrived."
+        }
+      ]
+    },
+    {
+      "title": "Perfekt with haben or sein",
+      "explanation": "Use haben with many activity verbs, and sein with the movement/change-of-state verbs taught in this lesson. Learn the auxiliary together with each verb.",
+      "examples": [
+        {
+          "german": "Wir haben getanzt.",
+          "translation": "We danced."
+        },
+        {
+          "german": "Er ist geflogen.",
+          "translation": "He flew."
+        }
+      ]
+    },
+    {
+      "title": "Temporal preposition im",
+      "explanation": "Use im with months and seasons to say when an event takes place.",
+      "examples": [
+        {
+          "german": "im Oktober",
+          "translation": "in October"
+        },
+        {
+          "german": "im Herbst",
+          "translation": "in autumn"
+        },
+        {
+          "german": "im März",
+          "translation": "in March"
+        }
+      ]
+    },
+    {
+      "title": "Talking about festivals and duration",
+      "explanation": "Use seit + date/year to say since when something has existed, and dauert to state how long an event lasts.",
+      "examples": [
+        {
+          "german": "Das Oktoberfest gibt es seit 1810.",
+          "translation": "Oktoberfest has existed since 1810."
+        },
+        {
+          "german": "Das Fest dauert zwei Wochen.",
+          "translation": "The festival lasts two weeks."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

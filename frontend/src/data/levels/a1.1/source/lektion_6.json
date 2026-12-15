@@ -1,0 +1,283 @@
+{
+  "id": 6,
+  "title": "Office and Technology",
+  "pages": "33–36",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Laptop",
+      "translation": "laptop",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_laptop.png"
+    },
+    {
+      "article": "das",
+      "word": "Handy",
+      "translation": "mobile phone",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/das_handy.png"
+    },
+    {
+      "article": "das",
+      "word": "Telefon",
+      "translation": "telephone",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/das_telefon.png"
+    },
+    {
+      "article": "der",
+      "word": "Drucker",
+      "translation": "printer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_drucker.png"
+    },
+    {
+      "article": "die",
+      "word": "Maus",
+      "translation": "mouse",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/die_maus.png"
+    },
+    {
+      "article": "der",
+      "word": "Computer",
+      "translation": "computer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_computer.png"
+    },
+    {
+      "article": "der",
+      "word": "Bildschirm",
+      "translation": "screen / monitor",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_bildschirm.png"
+    },
+    {
+      "article": "der",
+      "word": "Schlüssel",
+      "translation": "key",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_schluessel.png"
+    },
+    {
+      "article": "das",
+      "word": "Formular",
+      "translation": "form",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/das_formular.png"
+    },
+    {
+      "article": "die",
+      "word": "Briefmarke",
+      "translation": "stamp",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/die_briefmarke.png"
+    },
+    {
+      "article": "die",
+      "word": "Rechnung",
+      "translation": "bill / invoice",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/die_rechnung.png"
+    },
+    {
+      "article": "der",
+      "word": "Stift",
+      "translation": "pen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_stift.png"
+    },
+    {
+      "article": "das",
+      "word": "Notizbuch",
+      "translation": "notebook",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/das_notizbuch.png"
+    },
+    {
+      "article": "der",
+      "word": "Kalender",
+      "translation": "calendar",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_kalender.png"
+    },
+    {
+      "article": "das",
+      "word": "Büro",
+      "translation": "office",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/das_buero.png"
+    },
+    {
+      "article": "der",
+      "word": "Schrank",
+      "translation": "cupboard",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/der_schrank.png"
+    },
+    {
+      "article": "das",
+      "word": "Sofa",
+      "translation": "sofa",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion6/das_sofa.png"
+    },
+    {
+      "article": null,
+      "word": "brauchen",
+      "translation": "to need",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion6/brauchen.png"
+    },
+    {
+      "article": null,
+      "word": "suchen",
+      "translation": "to look for",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion6/suchen.png"
+    },
+    {
+      "article": null,
+      "word": "haben",
+      "translation": "to have",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion6/haben.png"
+    },
+    {
+      "article": null,
+      "word": "telefonieren",
+      "translation": "to telephone",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion6/telefonieren.png"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion6/schreiben.png"
+    },
+    {
+      "article": null,
+      "word": "praktisch",
+      "translation": "practical",
+      "part_of_speech": "adjective"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Ich brauche kein Büro.",
+      "translation": "I don't need an office."
+    },
+    {
+      "expression": "Wo ist denn der Schlüssel?",
+      "translation": "Where is the key?"
+    },
+    {
+      "expression": "Wo sind die Rechnungen?",
+      "translation": "Where are the invoices?"
+    },
+    {
+      "expression": "Sie haben den Schlüssel doch auch.",
+      "translation": "But you have the key too."
+    },
+    {
+      "expression": "Ich habe einen Laptop und zwei Handys.",
+      "translation": "I have a laptop and two mobile phones."
+    },
+    {
+      "expression": "Wie viele Drucker hast du?",
+      "translation": "How many printers do you have?"
+    },
+    {
+      "expression": "Ich habe keinen Drucker.",
+      "translation": "I don't have a printer."
+    },
+    {
+      "expression": "Am Telefon: Guten Tag, hier ist ...",
+      "translation": "On the phone: Good day, this is ..."
+    },
+    {
+      "expression": "Auf Wiederhören.",
+      "translation": "Goodbye (on the phone)."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Noun plurals",
+      "explanation": "German plural forms are varied and must often be learned with the noun. The lesson presents common patterns such as -e, -(e)n, -er, umlaut changes and no ending.",
+      "examples": [
+        {
+          "german": "der Schlüssel – die Schlüssel",
+          "translation": "key – keys"
+        },
+        {
+          "german": "das Formular – die Formulare",
+          "translation": "form – forms"
+        },
+        {
+          "german": "die Briefmarke – die Briefmarken",
+          "translation": "stamp – stamps"
+        },
+        {
+          "german": "das Bild – die Bilder",
+          "translation": "picture – pictures"
+        },
+        {
+          "german": "der Stuhl – die Stühle",
+          "translation": "chair – chairs"
+        }
+      ]
+    },
+    {
+      "title": "Accusative after haben, brauchen and suchen",
+      "explanation": "The direct object is in the accusative. Masculine articles change: der → den, ein → einen, kein → keinen. Neuter, feminine and plural forms shown here do not change in this pattern.",
+      "examples": [
+        {
+          "german": "Ich habe einen Laptop.",
+          "translation": "I have a laptop."
+        },
+        {
+          "german": "Sie sucht den Schlüssel.",
+          "translation": "She is looking for the key."
+        },
+        {
+          "german": "Ich brauche keine Briefmarke.",
+          "translation": "I don't need a stamp."
+        }
+      ]
+    },
+    {
+      "title": "Articles in the accusative",
+      "table": [
+        {
+          "gender": "masculine",
+          "definite": "den",
+          "indefinite": "einen",
+          "negative": "keinen"
+        },
+        {
+          "gender": "neuter",
+          "definite": "das",
+          "indefinite": "ein",
+          "negative": "kein"
+        },
+        {
+          "gender": "feminine",
+          "definite": "die",
+          "indefinite": "eine",
+          "negative": "keine"
+        },
+        {
+          "gender": "plural",
+          "definite": "die",
+          "indefinite": "—",
+          "negative": "keine"
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

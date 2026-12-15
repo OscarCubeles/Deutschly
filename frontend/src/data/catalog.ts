@@ -1,3 +1,15 @@
+import a1_1Lektion1 from './levels/a1.1/source/lektion_1.json'
+import a1_1Lektion2 from './levels/a1.1/source/lektion_2.json'
+import a1_1Lektion3 from './levels/a1.1/source/lektion_3.json'
+import a1_1Lektion4 from './levels/a1.1/source/lektion_4.json'
+import a1_1Lektion5 from './levels/a1.1/source/lektion_5.json'
+import a1_1Lektion6 from './levels/a1.1/source/lektion_6.json'
+import a1_1Lektion7 from './levels/a1.1/source/lektion_7.json'
+import a1_1Lektion8 from './levels/a1.1/source/lektion_8.json'
+import a1_1Lektion9 from './levels/a1.1/source/lektion_9.json'
+import a1_1Lektion10 from './levels/a1.1/source/lektion_10.json'
+import a1_1Lektion11 from './levels/a1.1/source/lektion_11.json'
+import a1_1Lektion12 from './levels/a1.1/source/lektion_12.json'
 import lektion1 from './levels/a1.2/source/lektion_1.json'
 import lektion2 from './levels/a1.2/source/lektion_2.json'
 import lektion3 from './levels/a1.2/source/lektion_3.json'
@@ -59,6 +71,13 @@ export interface GermanLevel {
 }
 
 const asLecture = (lecture: unknown) => lecture as LectureContent
+const a1_1Lectures: LectureContent[] = [
+  asLecture(a1_1Lektion1), asLecture(a1_1Lektion2), asLecture(a1_1Lektion3),
+  asLecture(a1_1Lektion4), asLecture(a1_1Lektion5), asLecture(a1_1Lektion6),
+  asLecture(a1_1Lektion7), asLecture(a1_1Lektion8), asLecture(a1_1Lektion9),
+  asLecture(a1_1Lektion10), asLecture(a1_1Lektion11), asLecture(a1_1Lektion12),
+]
+
 const a1_2Lectures: LectureContent[] = [
   asLecture(lektion1),
   asLecture(lektion2),
@@ -74,7 +93,7 @@ const a1_2Lectures: LectureContent[] = [
   asLecture(lektion12),
 ]
 
-const lectureTopics: Topic[] = a1_2Lectures.map((lecture, index) => {
+const createLectureTopics = (lectures: LectureContent[], icons: string[]): Topic[] => lectures.map((lecture, index) => {
   const shortTitle = lecture.title
   const sectionCounts = [
     lecture.vocab.length ? `${lecture.vocab.length} words` : '',
@@ -86,11 +105,14 @@ const lectureTopics: Topic[] = a1_2Lectures.map((lecture, index) => {
     id: `lektion-${lecture.id}`,
     title: shortTitle,
     description: 'Study this lecture’s vocabulary, useful expressions, and grammar.',
-    icon: ['⌖', '⌂', '◈', '✳', '♫', '☕', '☺', '↕', '🚦', '◉', '≋', '✦'][index],
+    icon: icons[index],
     contentSummary: sectionCounts.join(' · '),
     lecture,
   }
 })
+
+const a1_1Topics = createLectureTopics(a1_1Lectures, ['✦', '◉', '♡', '⌂', '◈', '▣', '♫', '☕', '♨', '↗', '◷', '✳'])
+const a1_2Topics = createLectureTopics(a1_2Lectures, ['⌖', '⌂', '◈', '✳', '♫', '☕', '☺', '↕', '🚦', '◉', '≋', '✦'])
 
 export const levels: GermanLevel[] = [
   {
@@ -98,17 +120,14 @@ export const levels: GermanLevel[] = [
     label: 'A1.1',
     name: 'First steps',
     description: 'Start with everyday words and simple phrases.',
-    topics: [
-      { id: 'colors', title: 'Colors', description: 'Name the colors around you.', icon: '◉' },
-      { id: 'weather', title: 'Weather', description: 'Talk about the weather and seasons.', icon: '☼' },
-    ],
+    topics: a1_1Topics,
   },
   {
     id: 'a1-2',
     label: 'A1.2',
     name: 'Growing confidence',
     description: 'Build on the basics with useful everyday German.',
-    topics: lectureTopics,
+    topics: a1_2Topics,
   },
   {
     id: 'a2-1',

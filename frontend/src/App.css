@@ -2,6 +2,7 @@
   display: flex;
   min-height: 100vh;
   flex-direction: column;
+  background: #f1f2ff;
 }
 
 .site-header {
@@ -21,18 +22,25 @@
 }
 
 .brand {
-  display: block;
-  width: 160px;
-  height: 54px;
-  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   text-decoration: none;
 }
 
 .brand img {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
   object-fit: contain;
+}
+
+.brand-name {
+  color: #7255c6;
+  font-size: 22px;
+  font-weight: 760;
+  letter-spacing: -0.6px;
 }
 
 .top-nav {
@@ -69,6 +77,34 @@
   color: #585a6d;
   font-size: 11px;
   font-weight: 750;
+}
+
+.theme-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid #e6e7f2;
+  border-radius: 999px;
+  background: #fbfaff;
+}
+
+.theme-choice {
+  min-height: 29px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #77798b;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.theme-choice.is-active {
+  background: #eeeaff;
+  color: #6344c5;
 }
 
 .header-practice-link {
@@ -1219,8 +1255,17 @@ p {
   }
 
   .brand {
-    width: 116px;
-    height: 42px;
+    gap: 7px;
+  }
+
+  .brand img {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+  }
+
+  .brand-name {
+    font-size: 18px;
   }
 
   .top-nav {
@@ -1848,6 +1893,266 @@ p {
 
 .level-prep-card:hover .level-card-action span {
   transform: translate(2px, -2px);
+}
+
+/* German flag inspired option; the default purple theme remains intact. */
+.app-shell[data-theme="german"] {
+  background: #fff1f2;
+  color: #1d1d1b;
+}
+
+.app-shell[data-theme="german"] .site-header {
+  border-bottom: 3px solid #d94b5a;
+}
+
+.app-shell[data-theme="german"] .top-nav-link:hover,
+.app-shell[data-theme="german"] .top-nav-link:focus-visible,
+.app-shell[data-theme="german"] .top-nav-current,
+.app-shell[data-theme="german"] .breadcrumbs a:hover {
+  color: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .header-practice-link {
+  border-color: #e7b6bc;
+  background: #fff0f1;
+  color: #202020;
+}
+
+.app-shell[data-theme="german"] .header-practice-link:hover {
+  border-color: #d94b5a;
+  background: #fbdde0;
+}
+
+.app-shell[data-theme="german"] .theme-switcher {
+  border-color: #e7c2c6;
+  background: #fffafa;
+}
+
+.app-shell[data-theme="german"] .theme-choice {
+  color: #5e5945;
+}
+
+.app-shell[data-theme="german"] .theme-choice.is-active {
+  background: #d94b5a;
+  color: #fff;
+}
+
+.app-shell[data-theme="german"] .eyebrow,
+.app-shell[data-theme="german"] .section-kicker,
+.app-shell[data-theme="german"] .topic-overline,
+.app-shell[data-theme="german"] .section-aside,
+.app-shell[data-theme="german"] .topic-data-note,
+.app-shell[data-theme="german"] .card-arrow,
+.app-shell[data-theme="german"] .vocabulary-plural,
+.app-shell[data-theme="german"] .vocabulary-plural b {
+  color: #cd4654;
+}
+
+.app-shell[data-theme="german"] .eyebrow-line {
+  background: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .explore-main,
+.app-shell[data-theme="german"] .page-main {
+  color: #1d1d1b;
+}
+
+.app-shell[data-theme="german"] .explore-hero,
+.app-shell[data-theme="german"] .level-prep-card,
+.app-shell[data-theme="german"] .topic-card,
+.app-shell[data-theme="german"] .exercise-card,
+.app-shell[data-theme="german"] .lecture-section,
+.app-shell[data-theme="german"] .grammar-card {
+  border-color: #e7c2c6;
+}
+
+.app-shell[data-theme="german"] .explore-hero {
+  background: #fffafa;
+}
+
+.app-shell[data-theme="german"] .explore-hero-copy h1 span {
+  color: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .explore-hero-art {
+  background:
+    radial-gradient(circle at 75% 21%, rgb(255 255 255 / 28%) 0 2px, transparent 3px),
+    radial-gradient(circle at 18% 82%, rgb(255 255 255 / 24%) 0 2px, transparent 3px),
+    linear-gradient(140deg, #f08a94 0%, #d94b5a 58%, #b93645 100%);
+  background-size: 36px 36px, 31px 31px, auto;
+}
+
+.app-shell[data-theme="german"] .certificate-mark {
+  background: #fbdde0;
+  color: #161616;
+}
+
+.app-shell[data-theme="german"] .certificate-mark span,
+.app-shell[data-theme="german"] .certificate-card > strong i,
+.app-shell[data-theme="german"] .hero-sun {
+  color: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .hero-sun {
+  background: #fff0f1;
+}
+
+.app-shell[data-theme="german"] .hero-spark {
+  color: #fff;
+}
+
+.app-shell[data-theme="german"] .certificate-track span {
+  background: linear-gradient(90deg, #161616, #d94b5a);
+}
+
+.app-shell[data-theme="german"] .floating-word strong {
+  color: #161616;
+}
+
+.app-shell[data-theme="german"] .hero-cta,
+.app-shell[data-theme="german"] .primary-link {
+  background: #d94b5a;
+  color: #fff;
+  box-shadow: 0 6px 16px rgb(143 15 35 / 18%);
+}
+
+.app-shell[data-theme="german"] .hero-cta:hover,
+.app-shell[data-theme="german"] .primary-link:hover {
+  background: #c23e4d;
+}
+
+.app-shell[data-theme="german"] .hero-assurance span,
+.app-shell[data-theme="german"] .bottomline-icon {
+  color: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .topic-card,
+.app-shell[data-theme="german"] .exercise-card,
+.app-shell[data-theme="german"] .level-prep-card,
+.app-shell[data-theme="german"] .vocabulary-card {
+  background-color: #fffefa;
+}
+
+.app-shell[data-theme="german"] .topic-card:hover,
+.app-shell[data-theme="german"] .exercise-card:hover {
+  border-color: #d94b5a;
+  box-shadow: 0 9px 22px rgb(143 15 35 / 10%);
+}
+
+.app-shell[data-theme="german"] .topic-icon,
+.app-shell[data-theme="german"] .placeholder-icon {
+  background: #fbdde0;
+  color: #171717;
+}
+
+.app-shell[data-theme="german"] .topic-icon-2 {
+  background: #252525;
+  color: #fff;
+}
+
+.app-shell[data-theme="german"] .content-summary,
+.app-shell[data-theme="german"] .coming-soon-badge,
+.app-shell[data-theme="german"] .level-coming-soon-badge {
+  background: #fbdde0;
+  color: #b93645;
+}
+
+.app-shell[data-theme="german"] .level-prep-card::before,
+.app-shell[data-theme="german"] .level-prep-card-2::before,
+.app-shell[data-theme="german"] .level-prep-card-3::before,
+.app-shell[data-theme="german"] .level-prep-card-4::before {
+  background: #f0c400;
+}
+
+.app-shell[data-theme="german"] .level-prep-card-4::before {
+  background: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .level-prep-card-2::before {
+  background: #1d1d1b;
+}
+
+.app-shell[data-theme="german"] .level-card-code,
+.app-shell[data-theme="german"] .level-prep-card-2 .level-card-code,
+.app-shell[data-theme="german"] .level-prep-card-3 .level-card-code,
+.app-shell[data-theme="german"] .level-prep-card-4 .level-card-code {
+  background: #fbdde0;
+  color: #242018;
+}
+
+.app-shell[data-theme="german"] .level-card-action,
+.app-shell[data-theme="german"] .level-card-title {
+  color: #242018;
+}
+
+.app-shell[data-theme="german"] .level-topic-chip {
+  background: #fce8ea;
+  color: #4a2025;
+}
+
+.app-shell[data-theme="german"] .site-footer {
+  border-color: #e7c2c6;
+}
+
+.app-shell[data-theme="german"] .level-heading-decoration {
+  background: #fbdde0;
+  color: #d94b5a;
+}
+
+.app-shell[data-theme="german"] .vocabulary-image-slot {
+  border-color: #e7b6bc;
+  background: #fff5f6;
+}
+
+.app-shell[data-theme="german"] .level-prep-card-soon {
+  background: #fffafa;
+}
+
+.app-shell[data-theme="german"] .site-footer span:first-child {
+  color: #cd4654;
+}
+
+.app-shell[data-theme="german"] .brand-name {
+  color: #1d1d1b;
+}
+
+.app-shell[data-theme="german"] :focus-visible {
+  outline-color: #d94b5a;
+}
+
+@media (max-width: 560px) {
+  .header-inner {
+    flex-wrap: wrap;
+    column-gap: 4px;
+    row-gap: 5px;
+    min-height: 0;
+    padding-block: 5px;
+  }
+
+  .brand {
+    order: 1;
+  }
+
+  .language-pill {
+    order: 2;
+  }
+
+  .top-nav {
+    order: 3;
+    margin-right: auto;
+  }
+
+  .theme-switcher {
+    order: 4;
+    gap: 1px;
+    padding: 2px;
+  }
+
+  .theme-choice {
+    min-height: 27px;
+    padding-inline: 6px;
+    font-size: 9px;
+  }
 }
 
 @media (max-width: 1050px) {

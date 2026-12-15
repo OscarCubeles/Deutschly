@@ -1,0 +1,311 @@
+{
+  "id": 11,
+  "title": "Everyday Activities",
+  "pages": "61–64",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Terminkalender",
+      "translation": "calendar / schedule",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/der_terminkalender.png"
+    },
+    {
+      "article": "die",
+      "word": "E-Mail",
+      "translation": "email",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/die_e_mail.png"
+    },
+    {
+      "article": "die",
+      "word": "Hausaufgabe",
+      "translation": "homework assignment",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/die_hausaufgabe.png"
+    },
+    {
+      "article": "die",
+      "word": "Pause",
+      "translation": "break",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/die_pause.png"
+    },
+    {
+      "article": "die",
+      "word": "Zeitung",
+      "translation": "newspaper",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/die_zeitung.png"
+    },
+    {
+      "article": "das",
+      "word": "Orchester",
+      "translation": "orchestra",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/das_orchester.png"
+    },
+    {
+      "article": "die",
+      "word": "Probe",
+      "translation": "rehearsal",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/die_probe.png"
+    },
+    {
+      "article": "das",
+      "word": "Konzert",
+      "translation": "concert",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/das_konzert.png"
+    },
+    {
+      "article": "der",
+      "word": "Küchenschrank",
+      "translation": "kitchen cupboard",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/der_kuechenschrank.png"
+    },
+    {
+      "article": "das",
+      "word": "Geschenk",
+      "translation": "present",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion11/das_geschenk.png"
+    },
+    {
+      "article": null,
+      "word": "arbeiten",
+      "translation": "to work",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/arbeiten.png"
+    },
+    {
+      "article": null,
+      "word": "eine Pause machen",
+      "translation": "to take a break",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/eine_pause_machen.png"
+    },
+    {
+      "article": null,
+      "word": "Deutsch lernen",
+      "translation": "to learn German",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/deutsch_lernen.png"
+    },
+    {
+      "article": null,
+      "word": "Zeitung lesen",
+      "translation": "to read the newspaper",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/zeitung_lesen.png"
+    },
+    {
+      "article": null,
+      "word": "Kaffee kochen",
+      "translation": "to make coffee",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/kaffee_kochen.png"
+    },
+    {
+      "article": null,
+      "word": "Hausaufgaben machen",
+      "translation": "to do homework",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/hausaufgaben_machen.png"
+    },
+    {
+      "article": null,
+      "word": "E-Mails schreiben",
+      "translation": "to write emails",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/e_mails_schreiben.png"
+    },
+    {
+      "article": null,
+      "word": "fernsehen",
+      "translation": "to watch television",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/fernsehen.png"
+    },
+    {
+      "article": null,
+      "word": "einkaufen",
+      "translation": "to shop",
+      "part_of_speech": "phrase"
+    },
+    {
+      "article": null,
+      "word": "schlafen",
+      "translation": "to sleep",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/schlafen.png"
+    },
+    {
+      "article": null,
+      "word": "aufräumen",
+      "translation": "to tidy up",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/aufraeumen.png"
+    },
+    {
+      "article": null,
+      "word": "anrufen",
+      "translation": "to call",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/anrufen.png"
+    },
+    {
+      "article": null,
+      "word": "einladen",
+      "translation": "to invite",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/einladen.png"
+    },
+    {
+      "article": null,
+      "word": "sprechen",
+      "translation": "to speak",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/sprechen.png"
+    },
+    {
+      "article": null,
+      "word": "denken",
+      "translation": "to think",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/denken.png"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion11/schreiben.png"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was hast du heute gemacht?",
+      "translation": "What did you do today?"
+    },
+    {
+      "expression": "Was machst du gerade?",
+      "translation": "What are you doing right now?"
+    },
+    {
+      "expression": "Von neun bis eins habe ich gearbeitet.",
+      "translation": "I worked from nine until one."
+    },
+    {
+      "expression": "Ich habe eine E-Mail geschrieben.",
+      "translation": "I wrote an email."
+    },
+    {
+      "expression": "Hast du Frau Dr. Weber angerufen?",
+      "translation": "Did you call Dr Weber?"
+    },
+    {
+      "expression": "Was hast du gestern gemacht?",
+      "translation": "What did you do yesterday?"
+    },
+    {
+      "expression": "Ich habe Freunde eingeladen.",
+      "translation": "I invited friends."
+    },
+    {
+      "expression": "Letzten Freitag habe ich Sport gemacht.",
+      "translation": "Last Friday I did sports."
+    },
+    {
+      "expression": "Ich freue mich auf dich!",
+      "translation": "I'm looking forward to seeing you!"
+    },
+    {
+      "expression": "Was hast du sonst noch gemacht?",
+      "translation": "What else did you do?"
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Perfekt with haben",
+      "explanation": "The Perfekt is used to talk about past events. It is formed with the present tense of haben plus the past participle, usually at the end of the clause.",
+      "examples": [
+        {
+          "german": "Ich habe gearbeitet.",
+          "translation": "I worked."
+        },
+        {
+          "german": "Er hat eine E-Mail geschrieben.",
+          "translation": "He wrote an email."
+        },
+        {
+          "german": "Wir haben Freunde eingeladen.",
+          "translation": "We invited friends."
+        }
+      ]
+    },
+    {
+      "title": "Past participle formation",
+      "explanation": "The lesson shows regular participles in -t, irregular participles, separable verbs with ge between prefix and stem, and verbs ending in -ieren without ge-.",
+      "examples": [
+        {
+          "german": "machen – gemacht",
+          "translation": "to do – done"
+        },
+        {
+          "german": "arbeiten – gearbeitet",
+          "translation": "to work – worked"
+        },
+        {
+          "german": "schreiben – geschrieben",
+          "translation": "to write – written"
+        },
+        {
+          "german": "anrufen – angerufen",
+          "translation": "to call – called"
+        },
+        {
+          "german": "einkaufen – eingekauft",
+          "translation": "to shop – shopped"
+        },
+        {
+          "german": "telefonieren – telefoniert",
+          "translation": "to telephone – telephoned"
+        }
+      ]
+    },
+    {
+      "title": "Temporal expressions von ... bis and ab",
+      "explanation": "Use von ... bis to describe a time interval and ab to indicate when something starts.",
+      "examples": [
+        {
+          "german": "Von neun Uhr bis zehn Uhr.",
+          "translation": "From nine until ten."
+        },
+        {
+          "german": "Ab neun Uhr habe ich gearbeitet.",
+          "translation": "I worked from nine o'clock onwards."
+        }
+      ]
+    },
+    {
+      "title": "Word order in the Perfekt",
+      "explanation": "In a main statement, the auxiliary verb is conjugated in position 2 and the past participle goes at the end.",
+      "examples": [
+        {
+          "german": "Ab neun Uhr habe ich gearbeitet.",
+          "translation": "I worked from nine o'clock onwards."
+        },
+        {
+          "german": "Was hast du gemacht?",
+          "translation": "What did you do?"
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

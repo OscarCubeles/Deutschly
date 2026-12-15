@@ -1,19 +1,27 @@
 import { Link, Route, Routes, useParams } from 'react-router-dom'
+import { useEffect, useState } from 'react'
 import type { ReactNode } from 'react'
 import { exerciseTypes, levels } from './data/catalog'
 import './App.css'
 
-function SiteHeader() {
+type ColorTheme = 'purple' | 'german'
+
+function SiteHeader({ theme, onThemeChange }: { theme: ColorTheme; onThemeChange: (theme: ColorTheme) => void }) {
   return (
     <header className="site-header">
       <div className="header-inner">
         <Link className="brand" to="/" aria-label="Deutschly home">
-          <img src="/deutschly-logo-horizontal.png" alt="" />
+          <img src="/deutschly-logo.png" alt="" />
+          <span className="brand-name">Deutschly</span>
         </Link>
         <nav className="top-nav" aria-label="Main navigation">
           <Link className="top-nav-link" to="/">Explore</Link>
           <a className="header-practice-link" href="#levels">Choose a level <span aria-hidden="true">↘</span></a>
         </nav>
+        <div className="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" className={theme === 'purple' ? 'theme-choice is-active' : 'theme-choice'} aria-pressed={theme === 'purple'} onClick={() => onThemeChange('purple')}>Purple</button>
+          <button type="button" className={theme === 'german' ? 'theme-choice is-active' : 'theme-choice'} aria-pressed={theme === 'german'} onClick={() => onThemeChange('german')}>🇩🇪 German</button>
+        </div>
         <span className="language-pill"><span aria-hidden="true">🇩🇪</span> Deutsch</span>
       </div>
     </header>
@@ -399,9 +407,18 @@ function NotFoundPage() {
 }
 
 function App() {
+  const [theme, setTheme] = useState<ColorTheme>(() => {
+    if (typeof window === 'undefined') return 'purple'
+    return window.localStorage.getItem('deutschly-color-theme') === 'german' ? 'german' : 'purple'
+  })
+
+  useEffect(() => {
+    window.localStorage.setItem('deutschly-color-theme', theme)
+  }, [theme])
+
   return (
-    <div className="app-shell">
-      <SiteHeader />
+    <div className="app-shell" data-theme={theme}>
+      <SiteHeader theme={theme} onThemeChange={setTheme} />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/levels/:levelId" element={<LevelPage />} />

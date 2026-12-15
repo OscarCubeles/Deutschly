@@ -1,0 +1,276 @@
+{
+  "id": 3,
+  "title": "Family and Friends",
+  "pages": "17–20",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Vater",
+      "translation": "father",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_vater.png"
+    },
+    {
+      "article": "die",
+      "word": "Mutter",
+      "translation": "mother",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_mutter.png"
+    },
+    {
+      "article": "die",
+      "word": "Eltern",
+      "translation": "parents",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_eltern.png"
+    },
+    {
+      "article": "der",
+      "word": "Sohn",
+      "translation": "son",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_sohn.png"
+    },
+    {
+      "article": "die",
+      "word": "Tochter",
+      "translation": "daughter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_tochter.png"
+    },
+    {
+      "article": "der",
+      "word": "Bruder",
+      "translation": "brother",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_bruder.png"
+    },
+    {
+      "article": "die",
+      "word": "Schwester",
+      "translation": "sister",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_schwester.png"
+    },
+    {
+      "article": "der",
+      "word": "Großvater / Opa",
+      "translation": "grandfather / grandpa",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_grossvater_opa.png"
+    },
+    {
+      "article": "die",
+      "word": "Großmutter / Oma",
+      "translation": "grandmother / grandma",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_grossmutter_oma.png"
+    },
+    {
+      "article": "die",
+      "word": "Großeltern",
+      "translation": "grandparents",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_grosseltern.png"
+    },
+    {
+      "article": "der",
+      "word": "Enkel",
+      "translation": "grandson",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_enkel.png"
+    },
+    {
+      "article": "die",
+      "word": "Enkelin",
+      "translation": "granddaughter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_enkelin.png"
+    },
+    {
+      "article": "der",
+      "word": "Ehemann",
+      "translation": "husband",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_ehemann.png"
+    },
+    {
+      "article": "die",
+      "word": "Ehefrau",
+      "translation": "wife",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_ehefrau.png"
+    },
+    {
+      "article": "die",
+      "word": "Familie",
+      "translation": "family",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_familie.png"
+    },
+    {
+      "article": "der",
+      "word": "Freund",
+      "translation": "friend / boyfriend",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_freund.png"
+    },
+    {
+      "article": "die",
+      "word": "Freundin",
+      "translation": "friend / girlfriend",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_freundin.png"
+    },
+    {
+      "article": "der",
+      "word": "Kollege",
+      "translation": "colleague (male)",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/der_kollege.png"
+    },
+    {
+      "article": "die",
+      "word": "Kollegin",
+      "translation": "colleague (female)",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_kollegin.png"
+    },
+    {
+      "article": "die",
+      "word": "Sprache",
+      "translation": "language",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion3/die_sprache.png"
+    },
+    {
+      "article": null,
+      "word": "sprechen",
+      "translation": "to speak",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion3/sprechen.png"
+    },
+    {
+      "article": null,
+      "word": "studieren",
+      "translation": "to study",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion3/studieren.png"
+    },
+    {
+      "article": null,
+      "word": "verheiratet",
+      "translation": "married",
+      "part_of_speech": "adjective"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Das ist meine Mutter.",
+      "translation": "That is my mother."
+    },
+    {
+      "expression": "Das sind meine Eltern.",
+      "translation": "Those are my parents."
+    },
+    {
+      "expression": "Ist das deine Frau?",
+      "translation": "Is that your wife?"
+    },
+    {
+      "expression": "Nein, das ist meine Mutter.",
+      "translation": "No, that is my mother."
+    },
+    {
+      "expression": "Doch!",
+      "translation": "Yes, actually! (contradicting a negative question/statement)"
+    },
+    {
+      "expression": "Ich bin nicht verheiratet.",
+      "translation": "I am not married."
+    },
+    {
+      "expression": "Welche Sprachen sprechen Sie?",
+      "translation": "Which languages do you speak?"
+    },
+    {
+      "expression": "Ich spreche sehr gut Englisch.",
+      "translation": "I speak English very well."
+    },
+    {
+      "expression": "Ich spreche ein bisschen Deutsch.",
+      "translation": "I speak a little German."
+    },
+    {
+      "expression": "Wer ist das? – Das ist meine Schwester.",
+      "translation": "Who is that? – That is my sister."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Possessive articles mein and dein",
+      "explanation": "Possessive articles agree with the noun's gender and number. In the nominative, masculine uses mein/dein, feminine uses meine/deine, and plural uses meine/deine.",
+      "table": [
+        {
+          "possessor": "ich",
+          "masculine": "mein Bruder",
+          "feminine": "meine Schwester",
+          "plural": "meine Eltern"
+        },
+        {
+          "possessor": "du",
+          "masculine": "dein Bruder",
+          "feminine": "deine Schwester",
+          "plural": "deine Eltern"
+        }
+      ]
+    },
+    {
+      "title": "Yes/no questions and W-questions",
+      "explanation": "In a yes/no question, the conjugated verb comes first. In a W-question, the question word comes first and the verb follows.",
+      "examples": [
+        {
+          "german": "Ist das deine Frau?",
+          "translation": "Is that your wife?"
+        },
+        {
+          "german": "Wer ist das?",
+          "translation": "Who is that?"
+        },
+        {
+          "german": "Das ist meine Frau.",
+          "translation": "That is my wife."
+        }
+      ]
+    },
+    {
+      "title": "Answering negative questions: ja, nein, doch",
+      "explanation": "Ja confirms an affirmative statement; nein rejects it. Doch contradicts a negative question or statement.",
+      "examples": [
+        {
+          "german": "Ist das nicht deine Mutter? – Doch!",
+          "translation": "Isn't that your mother? – Yes, it is!"
+        },
+        {
+          "german": "Ist das deine Frau? – Nein.",
+          "translation": "Is that your wife? – No."
+        }
+      ]
+    },
+    {
+      "title": "Verb sprechen: vowel change",
+      "explanation": "Sprechen changes its stem vowel from e to i in the du and er/sie forms.",
+      "conjugation": {
+        "ich": "spreche",
+        "du": "sprichst",
+        "er/sie": "spricht",
+        "wir": "sprechen",
+        "ihr": "sprecht",
+        "sie/Sie": "sprechen"
+      }
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

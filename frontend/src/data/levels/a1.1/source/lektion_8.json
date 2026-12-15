@@ -1,0 +1,313 @@
+{
+  "id": 8,
+  "title": "Leisure and Making Plans",
+  "pages": "45–48",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Kino",
+      "translation": "cinema",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/das_kino.png"
+    },
+    {
+      "article": "das",
+      "word": "Theater",
+      "translation": "theatre",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/das_theater.png"
+    },
+    {
+      "article": "das",
+      "word": "Museum",
+      "translation": "museum",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/das_museum.png"
+    },
+    {
+      "article": "die",
+      "word": "Ausstellung",
+      "translation": "exhibition",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/die_ausstellung.png"
+    },
+    {
+      "article": "die",
+      "word": "Disco",
+      "translation": "disco",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/die_disco.png"
+    },
+    {
+      "article": "das",
+      "word": "Schwimmbad",
+      "translation": "swimming pool",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/das_schwimmbad.png"
+    },
+    {
+      "article": "das",
+      "word": "Konzert",
+      "translation": "concert",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/das_konzert.png"
+    },
+    {
+      "article": "die",
+      "word": "Kneipe",
+      "translation": "pub",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/die_kneipe.png"
+    },
+    {
+      "article": "das",
+      "word": "Restaurant",
+      "translation": "restaurant",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/das_restaurant.png"
+    },
+    {
+      "article": "die",
+      "word": "Bar",
+      "translation": "bar",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/die_bar.png"
+    },
+    {
+      "article": "der",
+      "word": "Montag",
+      "translation": "Monday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_montag.png"
+    },
+    {
+      "article": "der",
+      "word": "Dienstag",
+      "translation": "Tuesday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_dienstag.png"
+    },
+    {
+      "article": "der",
+      "word": "Mittwoch",
+      "translation": "Wednesday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_mittwoch.png"
+    },
+    {
+      "article": "der",
+      "word": "Donnerstag",
+      "translation": "Thursday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_donnerstag.png"
+    },
+    {
+      "article": "der",
+      "word": "Freitag",
+      "translation": "Friday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_freitag.png"
+    },
+    {
+      "article": "der",
+      "word": "Samstag",
+      "translation": "Saturday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_samstag.png"
+    },
+    {
+      "article": "der",
+      "word": "Sonntag",
+      "translation": "Sunday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_sonntag.png"
+    },
+    {
+      "article": "der",
+      "word": "Morgen",
+      "translation": "morning",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_morgen.png"
+    },
+    {
+      "article": "der",
+      "word": "Vormittag",
+      "translation": "late morning",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_vormittag.png"
+    },
+    {
+      "article": "der",
+      "word": "Mittag",
+      "translation": "midday",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_mittag.png"
+    },
+    {
+      "article": "der",
+      "word": "Nachmittag",
+      "translation": "afternoon",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_nachmittag.png"
+    },
+    {
+      "article": "der",
+      "word": "Abend",
+      "translation": "evening",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/der_abend.png"
+    },
+    {
+      "article": "die",
+      "word": "Nacht",
+      "translation": "night",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion8/die_nacht.png"
+    },
+    {
+      "article": null,
+      "word": "sehen",
+      "translation": "to see",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion8/sehen.png"
+    },
+    {
+      "article": null,
+      "word": "wissen",
+      "translation": "to know",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion8/wissen.png"
+    },
+    {
+      "article": null,
+      "word": "leider",
+      "translation": "unfortunately",
+      "part_of_speech": "adverb"
+    },
+    {
+      "article": null,
+      "word": "vielleicht",
+      "translation": "maybe",
+      "part_of_speech": "adverb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Hast du heute Nachmittag Zeit?",
+      "translation": "Are you free this afternoon?"
+    },
+    {
+      "expression": "Nein, leider nicht.",
+      "translation": "No, unfortunately not."
+    },
+    {
+      "expression": "Ich habe leider keine Zeit.",
+      "translation": "Unfortunately, I don't have time."
+    },
+    {
+      "expression": "Gehen wir ins Kino?",
+      "translation": "Shall we go to the cinema?"
+    },
+    {
+      "expression": "Gute Idee!",
+      "translation": "Good idea!"
+    },
+    {
+      "expression": "Lust auf Schwimmbad?",
+      "translation": "Fancy going to the swimming pool?"
+    },
+    {
+      "expression": "Das weiß ich noch nicht.",
+      "translation": "I don't know yet."
+    },
+    {
+      "expression": "Tut mir leid, ich habe keine Lust.",
+      "translation": "Sorry, I don't feel like it."
+    },
+    {
+      "expression": "Vielleicht können wir morgen Abend ins Theater gehen.",
+      "translation": "Maybe we can go to the theatre tomorrow evening."
+    },
+    {
+      "expression": "Okay. Dann bis vier!",
+      "translation": "Okay. See you at four then!"
+    },
+    {
+      "expression": "Wann denn? – Um vier.",
+      "translation": "When then? – At four."
+    },
+    {
+      "expression": "Ich kann leider doch nicht kommen.",
+      "translation": "Unfortunately, I can't come after all."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Verb position in statements",
+      "explanation": "The conjugated verb is in position 2. A time expression can come first, followed by the verb and then the subject.",
+      "examples": [
+        {
+          "german": "Heute Nachmittag gehe ich ins Museum.",
+          "translation": "This afternoon I'm going to the museum."
+        },
+        {
+          "german": "Leider habe ich keine Zeit.",
+          "translation": "Unfortunately, I don't have time."
+        }
+      ]
+    },
+    {
+      "title": "Temporal prepositions am and um",
+      "explanation": "Use am with days of the week and parts of the day; use um with clock times. In der Nacht is an exception for night.",
+      "examples": [
+        {
+          "german": "am Dienstag",
+          "translation": "on Tuesday"
+        },
+        {
+          "german": "am Abend",
+          "translation": "in the evening"
+        },
+        {
+          "german": "um drei Uhr",
+          "translation": "at three o'clock"
+        },
+        {
+          "german": "in der Nacht",
+          "translation": "at night"
+        }
+      ]
+    },
+    {
+      "title": "Making and responding to suggestions",
+      "explanation": "Use Gehen wir ...? or Lust auf ...? to suggest an activity. Respond with Gute Idee!, Vielleicht, Okay, or a polite refusal.",
+      "examples": [
+        {
+          "german": "Gehen wir ins Kino? – Gute Idee!",
+          "translation": "Shall we go to the cinema? – Good idea!"
+        },
+        {
+          "german": "Tut mir leid, ich habe keine Zeit.",
+          "translation": "Sorry, I don't have time."
+        }
+      ]
+    },
+    {
+      "title": "Telling the time",
+      "explanation": "The lesson practises colloquial clock expressions such as halb sechs, Viertel vor drei and Viertel nach vier.",
+      "examples": [
+        {
+          "german": "Es ist halb sechs.",
+          "translation": "It is half past five."
+        },
+        {
+          "german": "Es ist Viertel vor drei.",
+          "translation": "It is quarter to three."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

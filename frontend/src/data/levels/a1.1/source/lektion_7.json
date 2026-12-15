@@ -1,0 +1,294 @@
+{
+  "id": 7,
+  "title": "Hobbies and Free Time",
+  "pages": "41–44",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "das",
+      "word": "Hobby",
+      "translation": "hobby",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/das_hobby.png"
+    },
+    {
+      "article": "die",
+      "word": "Freizeit",
+      "translation": "free time",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/die_freizeit.png"
+    },
+    {
+      "article": "die",
+      "word": "Musik",
+      "translation": "music",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/die_musik.png"
+    },
+    {
+      "article": "die",
+      "word": "Natur",
+      "translation": "nature",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/die_natur.png"
+    },
+    {
+      "article": "die",
+      "word": "Gitarre",
+      "translation": "guitar",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/die_gitarre.png"
+    },
+    {
+      "article": "das",
+      "word": "Schach",
+      "translation": "chess",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/das_schach.png"
+    },
+    {
+      "article": "der",
+      "word": "Fußball",
+      "translation": "football / soccer",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/der_fussball.png"
+    },
+    {
+      "article": "das",
+      "word": "Tennis",
+      "translation": "tennis",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/das_tennis.png"
+    },
+    {
+      "article": "das",
+      "word": "Klavier",
+      "translation": "piano",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion7/das_klavier.png"
+    },
+    {
+      "article": null,
+      "word": "kochen",
+      "translation": "to cook",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/kochen.png"
+    },
+    {
+      "article": null,
+      "word": "singen",
+      "translation": "to sing",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/singen.png"
+    },
+    {
+      "article": null,
+      "word": "lesen",
+      "translation": "to read",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/lesen.png"
+    },
+    {
+      "article": null,
+      "word": "Freunde treffen",
+      "translation": "to meet friends",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/freunde_treffen.png"
+    },
+    {
+      "article": null,
+      "word": "im Internet surfen",
+      "translation": "to surf the internet",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/im_internet_surfen.png"
+    },
+    {
+      "article": null,
+      "word": "schwimmen",
+      "translation": "to swim",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/schwimmen.png"
+    },
+    {
+      "article": null,
+      "word": "fotografieren",
+      "translation": "to take photographs",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/fotografieren.png"
+    },
+    {
+      "article": null,
+      "word": "tanzen",
+      "translation": "to dance",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/tanzen.png"
+    },
+    {
+      "article": null,
+      "word": "Ski fahren",
+      "translation": "to ski",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/ski_fahren.png"
+    },
+    {
+      "article": null,
+      "word": "Fußball spielen",
+      "translation": "to play football / soccer",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/fussball_spielen.png"
+    },
+    {
+      "article": null,
+      "word": "malen",
+      "translation": "to paint",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/malen.png"
+    },
+    {
+      "article": null,
+      "word": "backen",
+      "translation": "to bake",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/backen.png"
+    },
+    {
+      "article": null,
+      "word": "Musik hören",
+      "translation": "to listen to music",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/musik_hoeren.png"
+    },
+    {
+      "article": null,
+      "word": "spazieren gehen",
+      "translation": "to go for a walk",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/spazieren_gehen.png"
+    },
+    {
+      "article": null,
+      "word": "Rad fahren",
+      "translation": "to ride a bicycle",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion7/rad_fahren.png"
+    },
+    {
+      "article": null,
+      "word": "toll",
+      "translation": "great",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "super",
+      "translation": "super",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "ein bisschen",
+      "translation": "a little",
+      "part_of_speech": "adverb"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Du kannst wirklich toll tanzen!",
+      "translation": "You can dance really well!"
+    },
+    {
+      "expression": "Du kannst ja super Gitarre spielen.",
+      "translation": "You can play the guitar really well."
+    },
+    {
+      "expression": "Deine Augen sind sehr schön.",
+      "translation": "Your eyes are very beautiful."
+    },
+    {
+      "expression": "Vielen Dank! / Oh, danke!",
+      "translation": "Thank you very much! / Oh, thanks!"
+    },
+    {
+      "expression": "Was sind deine Hobbys?",
+      "translation": "What are your hobbies?"
+    },
+    {
+      "expression": "Was machst du in der Freizeit?",
+      "translation": "What do you do in your free time?"
+    },
+    {
+      "expression": "Mein Hobby ist Fußball.",
+      "translation": "My hobby is football."
+    },
+    {
+      "expression": "Ich höre gern Musik.",
+      "translation": "I like listening to music."
+    },
+    {
+      "expression": "Das macht Spaß!",
+      "translation": "That's fun!"
+    },
+    {
+      "expression": "Kann ich telefonieren?",
+      "translation": "May I make a phone call?"
+    },
+    {
+      "expression": "Kann ich das Auto haben?",
+      "translation": "Can I have the car?"
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Modal verb können",
+      "explanation": "Können expresses ability or possibility. It is conjugated, while the second verb remains in the infinitive at the end of the clause.",
+      "conjugation": {
+        "ich": "kann",
+        "du": "kannst",
+        "er/sie": "kann",
+        "wir": "können",
+        "ihr": "könnt",
+        "sie/Sie": "können"
+      },
+      "examples": [
+        {
+          "german": "Du kannst super Gitarre spielen.",
+          "translation": "You can play the guitar really well."
+        },
+        {
+          "german": "Ich kann ein bisschen Schach spielen.",
+          "translation": "I can play a little chess."
+        }
+      ]
+    },
+    {
+      "title": "Sentence bracket with modal verbs",
+      "explanation": "The conjugated modal verb occupies position 2; the infinitive goes to the end of the sentence.",
+      "examples": [
+        {
+          "german": "Ich kann gut kochen.",
+          "translation": "I can cook well."
+        },
+        {
+          "german": "Kannst du Tennis spielen?",
+          "translation": "Can you play tennis?"
+        }
+      ]
+    },
+    {
+      "title": "Talking about abilities",
+      "explanation": "Use expressions such as toll, super, sehr gut, gut, nicht so gut, nicht and gar nicht to describe ability.",
+      "examples": [
+        {
+          "german": "Ich kann sehr gut singen.",
+          "translation": "I can sing very well."
+        },
+        {
+          "german": "Ich kann gar nicht Ski fahren.",
+          "translation": "I cannot ski at all."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}

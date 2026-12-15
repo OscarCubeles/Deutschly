@@ -1,0 +1,266 @@
+{
+  "id": 5,
+  "title": "Colors and Everyday Objects",
+  "pages": "29–32",
+  "level": "A1.1",
+  "vocab": [
+    {
+      "article": "der",
+      "word": "Bleistift",
+      "translation": "pencil",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/der_bleistift.png"
+    },
+    {
+      "article": "die",
+      "word": "Brille",
+      "translation": "glasses",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/die_brille.png"
+    },
+    {
+      "article": "das",
+      "word": "Buch",
+      "translation": "book",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/das_buch.png"
+    },
+    {
+      "article": "das",
+      "word": "Feuerzeug",
+      "translation": "lighter",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/das_feuerzeug.png"
+    },
+    {
+      "article": "die",
+      "word": "Uhr",
+      "translation": "clock / watch",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/die_uhr.png"
+    },
+    {
+      "article": "der",
+      "word": "Fotoapparat",
+      "translation": "camera",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/der_fotoapparat.png"
+    },
+    {
+      "article": "die",
+      "word": "Kette",
+      "translation": "necklace",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/die_kette.png"
+    },
+    {
+      "article": "der",
+      "word": "Kugelschreiber",
+      "translation": "ballpoint pen",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/der_kugelschreiber.png"
+    },
+    {
+      "article": "der",
+      "word": "Schlüssel",
+      "translation": "key",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/der_schluessel.png"
+    },
+    {
+      "article": "die",
+      "word": "Tasche",
+      "translation": "bag",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/die_tasche.png"
+    },
+    {
+      "article": "das",
+      "word": "Papier",
+      "translation": "paper",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/das_papier.png"
+    },
+    {
+      "article": "das",
+      "word": "Plastik",
+      "translation": "plastic",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/das_plastik.png"
+    },
+    {
+      "article": "das",
+      "word": "Glas",
+      "translation": "glass",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/das_glas.png"
+    },
+    {
+      "article": "die",
+      "word": "Farbe",
+      "translation": "colour",
+      "part_of_speech": "noun",
+      "image": "/images/a1.1/lektion5/die_farbe.png"
+    },
+    {
+      "article": null,
+      "word": "blau",
+      "translation": "blue",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "rot",
+      "translation": "red",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "gelb",
+      "translation": "yellow",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "grün",
+      "translation": "green",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "braun",
+      "translation": "brown",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "weiß",
+      "translation": "white",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "schwarz",
+      "translation": "black",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "eckig",
+      "translation": "angular / square",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "rund",
+      "translation": "round",
+      "part_of_speech": "adjective"
+    },
+    {
+      "article": null,
+      "word": "heißen",
+      "translation": "to be called",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion5/heissen.png"
+    },
+    {
+      "article": null,
+      "word": "schreiben",
+      "translation": "to write",
+      "part_of_speech": "verb",
+      "image": "/images/a1.1/lektion5/schreiben.png"
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "Was ist das?",
+      "translation": "What is that?"
+    },
+    {
+      "expression": "Das ist ein Bleistift.",
+      "translation": "That is a pencil."
+    },
+    {
+      "expression": "Ist das eine Uhr?",
+      "translation": "Is that a clock/watch?"
+    },
+    {
+      "expression": "Nein, das ist keine Uhr.",
+      "translation": "No, that is not a clock/watch."
+    },
+    {
+      "expression": "Entschuldigung, wie heißt das auf Deutsch?",
+      "translation": "Excuse me, what is that called in German?"
+    },
+    {
+      "expression": "Wie schreibt man ...?",
+      "translation": "How do you spell ...?"
+    },
+    {
+      "expression": "Noch einmal, bitte.",
+      "translation": "Once again, please."
+    },
+    {
+      "expression": "Kein Problem.",
+      "translation": "No problem."
+    },
+    {
+      "expression": "Danke. – Bitte schön.",
+      "translation": "Thank you. – You're welcome."
+    },
+    {
+      "expression": "Die Brille ist rund/eckig.",
+      "translation": "The glasses are round/angular."
+    }
+  ],
+  "grammar_rules": [
+    {
+      "title": "Indefinite articles: ein and eine",
+      "explanation": "Use ein with masculine and neuter nouns and eine with feminine nouns in the nominative.",
+      "examples": [
+        {
+          "german": "Das ist ein Bleistift.",
+          "translation": "That is a pencil."
+        },
+        {
+          "german": "Das ist ein Buch.",
+          "translation": "That is a book."
+        },
+        {
+          "german": "Das ist eine Brille.",
+          "translation": "Those are glasses."
+        }
+      ]
+    },
+    {
+      "title": "Negation with kein and keine",
+      "explanation": "Kein negates a noun used with an indefinite article or without an article. In the nominative singular: masculine/neuter kein, feminine keine.",
+      "examples": [
+        {
+          "german": "Das ist kein Bleistift.",
+          "translation": "That is not a pencil."
+        },
+        {
+          "german": "Das ist keine Brille.",
+          "translation": "Those are not glasses."
+        }
+      ]
+    },
+    {
+      "title": "Choosing the pronoun er, es or sie",
+      "explanation": "The pronoun agrees with the grammatical gender of the noun: der → er, das → es, die → sie.",
+      "examples": [
+        {
+          "german": "Die Uhr? Sie ist blau.",
+          "translation": "The clock? It is blue."
+        },
+        {
+          "german": "Das Buch? Es ist ...",
+          "translation": "The book? It is ..."
+        }
+      ]
+    }
+  ],
+  "source": "Menschen A1.1 Kursbuch (Hueber)",
+  "note": "Best-effort extraction of the lesson's core vocabulary, expressions and grammar from the coursebook. Vocabulary is not guaranteed to be exhaustive."
+}
